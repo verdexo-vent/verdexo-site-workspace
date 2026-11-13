@@ -1,0 +1,503 @@
+{
+  "url": "https://verdexoventures.com/social-media-marketing-agency-kolkata",
+  "path": "/social-media-marketing-agency-kolkata",
+  "slug": "social-media-marketing-agency-kolkata",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency in Kolkata | Reels | Verdexo",
+  "metaDescription": "Verdexo is a social media marketing agency in Kolkata: Bengali reels, Instagram marketing in Kolkata, Puja calendars, local creators and WhatsApp leads.",
+  "canonical": "https://verdexoventures.com/social-media-marketing-agency-kolkata",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency in Kolkata | Reels | Verdexo",
+  "ogDescription": "Verdexo is a social media marketing agency in Kolkata: Bengali reels, Instagram marketing in Kolkata, Puja calendars, local creators and WhatsApp leads.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#webpage",
+          "url": "https://verdexoventures.com/social-media-marketing-agency-kolkata",
+          "name": "Social Media Marketing Agency in Kolkata | Reels | Verdexo",
+          "description": "Verdexo is a social media marketing agency in Kolkata: Bengali reels, Instagram marketing in Kolkata, Puja calendars, local creators and WhatsApp leads.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#breadcrumb"
+          },
+          "keywords": "social media marketing agency in Kolkata, social media marketing company in Kolkata, social media marketing services in Kolkata, social media management in Kolkata, Instagram marketing in Kolkata"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Social media",
+              "item": "https://verdexoventures.com/social-media-marketing-agency-kolkata"
+            }
+          ],
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#service",
+          "name": "Social media marketing in Kolkata",
+          "serviceType": "Social media marketing",
+          "url": "https://verdexoventures.com/social-media-marketing-agency-kolkata",
+          "description": "Verdexo is a social media marketing agency in Kolkata: Bengali reels, Instagram marketing in Kolkata, Puja calendars, local creators and WhatsApp leads.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Kolkata",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Social media marketing",
+            "url": "https://verdexoventures.com/services/social-media-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-kolkata#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should we post in Bengali or English?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often both. Bengali captions and voiceovers feel closer to local families, while English can work better for offices and younger audiences. We test both as part of our social media marketing services in Kolkata and follow what your followers respond to."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How early should we plan Durga Puja content?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Two to three months ahead for shoots and collaborations, and at least a month ahead for ads. In Instagram marketing in Kolkata, the best creators and slots get booked early."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with Kolkata influencers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Like any good social media marketing company in Kolkata, we look for local creators whose followers match your customers, check their real engagement and handle the brief, so the content still feels like theirs."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will social media bring sales or just followers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We set our social media marketing services in Kolkata up for enquiries: clear calls to message, WhatsApp links and offers. We report on chats and bookings as well as reach."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose a social media marketing company in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Look at their own reels, ask how they report enquiries rather than likes, and check whether they write Bengali content themselves. A good social media marketing agency in Kolkata will show you all three."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does social media management in Kolkata cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on how many posts and reels you need and whether ads are included. We share a fixed monthly quote after the first call."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Instagram marketing in Kolkata better than Facebook?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most consumer brands here, Instagram brings more reach and DMs, while Facebook still works well for older audiences and local groups. We usually run both and put more effort into whichever brings more enquiries."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Social media"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media marketing agency in Kolkata",
+      "level": 1,
+      "eyebrow": "Kolkata",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a social media marketing agency in Kolkata making Instagram and Facebook content people actually stop for, planned around the city’s festivals and food, and set up to turn likes into messages."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "What social media management in Kolkata really involves",
+      "level": 2,
+      "eyebrow": "Social media marketing in Kolkata",
+      "paragraphs": [
+        "A lot of Kolkata’s social media runs on the things the city loves: food, Puja, adda, football and shopping. Content that feels local, with familiar streets, phrases and humour, travels much further here than polished posts that could be from anywhere. That’s the first rule of Instagram marketing in Kolkata.",
+        "The year has a rhythm. Durga Puja is the biggest moment for almost every consumer brand, but Poila Baishakh, Saraswati Puja, Christmas on Park Street and the winter wedding months each bring their own chance to be seen. Any social media marketing company in Kolkata should have that calendar ready before you ask, and we plan yours months ahead.",
+        "Most enquiries from social media in Kolkata end up in DMs or on WhatsApp. So every profile we manage has a clear way to message, quick replies for common questions and a link straight to WhatsApp. That’s what turns our social media marketing services in Kolkata into enquiries, not just followers.",
+        "The full service, wherever you are: Social media marketing."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Kolkata",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Festival content calendar",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "A plan for Puja, Poila Baishakh, Christmas and wedding season, months ahead."
+        },
+        {
+          "title": "Bengali and English reels",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Short videos with local flavour, captions in the language that fits."
+        },
+        {
+          "title": "Local creators",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Kolkata food, fashion and lifestyle creators, picked by a social media marketing agency in Kolkata that follows the local scene."
+        },
+        {
+          "title": "Profile set-up",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Bio, highlights and contact buttons arranged to turn visits into messages: step one of social media management in Kolkata."
+        },
+        {
+          "title": "DM and WhatsApp replies",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Quick replies for prices, timings and directions, so nobody waits."
+        },
+        {
+          "title": "Monthly review",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "What people watched, saved and messaged about, and what we’ll change next, the report a social media marketing agency in Kolkata should send."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Social media management in Kolkata: a month for a Park Street café",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Here’s how our social media marketing agency in Kolkata would plan it. Three reels a week: one showing a dish being made, one with a regular customer, one tied to something happening in the city that week. Stories every day with the specials. A small boost on the best reel to people within a few kilometres. Before Christmas, a countdown series and a reservation link that opens WhatsApp, because December on Park Street books up early.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Should we post in Bengali or English?",
+          "a": "Often both. Bengali captions and voiceovers feel closer to local families, while English can work better for offices and younger audiences. We test both as part of our social media marketing services in Kolkata and follow what your followers respond to."
+        },
+        {
+          "q": "How early should we plan Durga Puja content?",
+          "a": "Two to three months ahead for shoots and collaborations, and at least a month ahead for ads. In Instagram marketing in Kolkata, the best creators and slots get booked early."
+        },
+        {
+          "q": "Do you work with Kolkata influencers?",
+          "a": "Yes. Like any good social media marketing company in Kolkata, we look for local creators whose followers match your customers, check their real engagement and handle the brief, so the content still feels like theirs."
+        },
+        {
+          "q": "Will social media bring sales or just followers?",
+          "a": "We set our social media marketing services in Kolkata up for enquiries: clear calls to message, WhatsApp links and offers. We report on chats and bookings as well as reach."
+        },
+        {
+          "q": "How do I choose a social media marketing company in Kolkata?",
+          "a": "Look at their own reels, ask how they report enquiries rather than likes, and check whether they write Bengali content themselves. A good social media marketing agency in Kolkata will show you all three."
+        },
+        {
+          "q": "How much does social media management in Kolkata cost?",
+          "a": "It depends on how many posts and reels you need and whether ads are included. We share a fixed monthly quote after the first call."
+        },
+        {
+          "q": "Is Instagram marketing in Kolkata better than Facebook?",
+          "a": "For most consumer brands here, Instagram brings more reach and DMs, while Facebook still works well for older audiences and local groups. We usually run both and put more effort into whichever brings more enquiries."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Kolkata",
+      "level": 2,
+      "eyebrow": "More in Kolkata",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Kolkata.",
+        "Social media in other cities: Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/social-media-marketing-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/social-media-marketing"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/social-media-marketing"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we post in Bengali or English?",
+      "a": "Often both. Bengali captions and voiceovers feel closer to local families, while English can work better for offices and younger audiences. We test both as part of our social media marketing services in Kolkata and follow what your followers respond to."
+    },
+    {
+      "q": "How early should we plan Durga Puja content?",
+      "a": "Two to three months ahead for shoots and collaborations, and at least a month ahead for ads. In Instagram marketing in Kolkata, the best creators and slots get booked early."
+    },
+    {
+      "q": "Do you work with Kolkata influencers?",
+      "a": "Yes. Like any good social media marketing company in Kolkata, we look for local creators whose followers match your customers, check their real engagement and handle the brief, so the content still feels like theirs."
+    },
+    {
+      "q": "Will social media bring sales or just followers?",
+      "a": "We set our social media marketing services in Kolkata up for enquiries: clear calls to message, WhatsApp links and offers. We report on chats and bookings as well as reach."
+    },
+    {
+      "q": "How do I choose a social media marketing company in Kolkata?",
+      "a": "Look at their own reels, ask how they report enquiries rather than likes, and check whether they write Bengali content themselves. A good social media marketing agency in Kolkata will show you all three."
+    },
+    {
+      "q": "How much does social media management in Kolkata cost?",
+      "a": "It depends on how many posts and reels you need and whether ads are included. We share a fixed monthly quote after the first call."
+    },
+    {
+      "q": "Is Instagram marketing in Kolkata better than Facebook?",
+      "a": "For most consumer brands here, Instagram brings more reach and DMs, while Facebook still works well for older audiences and local groups. We usually run both and put more effort into whichever brings more enquiries."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/services/social-media-marketing",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/social-media-marketing-agency-delhi",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/pune/social-media-marketing",
+    "/locations/chennai/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/social-media-marketing-agency-kolkata.html"
+}

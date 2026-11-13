@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/pune/google-ads",
+  "path": "/locations/pune/google-ads",
+  "slug": "locations__pune__google-ads",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Google Ads & Meta Ads Agency for Pune | Verdexo",
+  "metaDescription": "Google and Meta ads for Pune businesses: admission-season campaigns, IT-belt targeting, B2B search for manufacturers and leads tracked to the sale.",
+  "canonical": "https://verdexoventures.com/locations/pune/google-ads",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads & Meta Ads Agency for Pune | Verdexo",
+  "ogDescription": "Google and Meta ads for Pune businesses: admission-season campaigns, IT-belt targeting, B2B search for manufacturers and leads tracked to the sale.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune/google-ads#webpage",
+          "url": "https://verdexoventures.com/locations/pune/google-ads",
+          "name": "Google Ads & Meta Ads Agency for Pune | Verdexo",
+          "description": "Google and Meta ads for Pune businesses: admission-season campaigns, IT-belt targeting, B2B search for manufacturers and leads tracked to the sale.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/pune/google-ads#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune/google-ads#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Google & Meta ads",
+              "item": "https://verdexoventures.com/locations/pune/google-ads"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune/google-ads#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune/google-ads#service",
+          "name": "Google Ads and Meta ads in Pune",
+          "serviceType": "Google Ads and Meta ads",
+          "url": "https://verdexoventures.com/locations/pune/google-ads",
+          "description": "Google and Meta ads for Pune businesses: admission-season campaigns, IT-belt targeting, B2B search for manufacturers and leads tracked to the sale.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Performance marketing (PPC)",
+            "url": "https://verdexoventures.com/services/performance-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune/google-ads#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "When should education businesses start ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually from April, before results, with the biggest push in June and July."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do Google Ads work for manufacturers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, especially search ads for specific products and processes. Buyers often find new suppliers that way."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we target all of Pune?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rarely. Most businesses do better targeting the areas their customers come from, like the IT belt, student areas or industrial zones."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Marathi or English ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Marathi often works well for parents and local families, English for students and professionals. We test both."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune",
+      "href": "/locations/pune"
+    },
+    {
+      "label": "Google & Meta ads"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Google Ads and Meta ads in Pune",
+      "level": 1,
+      "eyebrow": "Pune",
+      "id": "hero",
+      "paragraphs": [
+        "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Pune’s year runs on the academic calendar",
+      "level": 2,
+      "eyebrow": "Google Ads and Meta ads in Pune",
+      "paragraphs": [
+        "For education, coaching, PGs and student services, Pune’s year is predictable: enquiries build after board results, peak in June and July as new students arrive, and pick up again before exams. Budgets that follow this pattern go much further than flat monthly spending.",
+        "The IT belt is a different audience. Professionals in Hinjewadi, Kharadi and Baner search on their phones and compare reviews before booking anything from a clinic to a home loan.",
+        "For manufacturers in Pimpri-Chinchwad and Chakan, Google search is where buyers look for suppliers. B2B campaigns need different keywords, longer follow-up and tracking that goes all the way to the quote.",
+        "The full service, wherever you are: Performance marketing (PPC)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Performance marketing (PPC)",
+          "href": "/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Pune",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Season-based budgets",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Spend that rises and falls with admissions and exam seasons."
+        },
+        {
+          "title": "Area targeting",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Student areas, IT parks or industrial belts, depending on your customers."
+        },
+        {
+          "title": "B2B search campaigns",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Supplier and product searches for manufacturers and traders."
+        },
+        {
+          "title": "Lead forms and WhatsApp",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Simple ways for students and parents to ask questions."
+        },
+        {
+          "title": "Quote tracking",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "For B2B, enquiries tracked to the quotes and orders they lead to."
+        },
+        {
+          "title": "Weekly reviews",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Search terms, budgets and bids checked every week."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A first campaign for a coaching institute in Kothrud",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "From April: search ads on specific courses and exams near Kothrud, Karve Nagar and Warje, plus \"online coaching Pune\" for students arriving later. A Meta campaign aimed at parents in the area, in Marathi and English, offering a free counselling session. In June, a second push aimed at new arrivals. Admissions tracked back to each ad, so next year starts with real numbers.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "When should education businesses start ads?",
+          "a": "Usually from April, before results, with the biggest push in June and July."
+        },
+        {
+          "q": "Do Google Ads work for manufacturers?",
+          "a": "Yes, especially search ads for specific products and processes. Buyers often find new suppliers that way."
+        },
+        {
+          "q": "Should we target all of Pune?",
+          "a": "Rarely. Most businesses do better targeting the areas their customers come from, like the IT belt, student areas or industrial zones."
+        },
+        {
+          "q": "Marathi or English ads?",
+          "a": "Marathi often works well for parents and local families, English for students and professionals. We test both."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Pune",
+      "level": 2,
+      "eyebrow": "More in Pune",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Pune.",
+        "Google & Meta ads in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/pune/seo",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/pune/social-media-marketing",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/pune/website-development",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/pune/ai-automation",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Pune",
+          "href": "/locations/pune"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/google-ads-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/google-ads"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/google-ads"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/google-ads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When should education businesses start ads?",
+      "a": "Usually from April, before results, with the biggest push in June and July."
+    },
+    {
+      "q": "Do Google Ads work for manufacturers?",
+      "a": "Yes, especially search ads for specific products and processes. Buyers often find new suppliers that way."
+    },
+    {
+      "q": "Should we target all of Pune?",
+      "a": "Rarely. Most businesses do better targeting the areas their customers come from, like the IT belt, student areas or industrial zones."
+    },
+    {
+      "q": "Marathi or English ads?",
+      "a": "Marathi often works well for parents and local families, English for students and professionals. We test both."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/pune",
+    "/services/performance-marketing",
+    "/locations/pune/seo",
+    "/locations/pune/social-media-marketing",
+    "/locations/pune/website-development",
+    "/locations/pune/ai-automation",
+    "/google-ads-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/mumbai/google-ads",
+    "/locations/hyderabad/google-ads",
+    "/locations/chennai/google-ads"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune__google-ads.html"
+}

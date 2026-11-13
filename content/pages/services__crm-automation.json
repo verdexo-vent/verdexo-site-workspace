@@ -1,0 +1,441 @@
+{
+  "url": "https://verdexoventures.com/services/crm-automation",
+  "path": "/services/crm-automation",
+  "slug": "services__crm-automation",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "CRM Automation Services | Verdexo",
+  "metaDescription": "Capture leads from ads, forms and WhatsApp, assign them automatically and never miss a follow-up. CRM automation built around your sales.",
+  "canonical": "https://verdexoventures.com/services/crm-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "CRM Automation Services | Verdexo",
+  "ogDescription": "Capture leads from ads, forms and WhatsApp, assign them automatically and never miss a follow-up. CRM automation built around your sales.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/crm-automation#service",
+          "name": "CRM automation",
+          "description": "Capture leads from ads, forms and WhatsApp, assign them automatically and never miss a follow-up. CRM automation built around your sales.",
+          "url": "https://verdexoventures.com/services/crm-automation",
+          "serviceType": "CRM automation",
+          "category": "AI automation",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "CRM automation",
+              "item": "https://verdexoventures.com/services/crm-automation"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which CRM do you work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can work with the CRM you already use, or build one that fits you. Tell us what you have and we’ll advise."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a new CRM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not always. Often the one you have can do much more once it’s set up and automated properly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it connect to WhatsApp and my ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Connecting your lead sources is usually the first thing we do."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will my team need training?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We’ll walk them through it and keep things simple, so it fits how they already work."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "CRM automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Every lead followed up, every time.",
+      "level": 1,
+      "eyebrow": "AI automation",
+      "id": "hero",
+      "paragraphs": [
+        "We automate your CRM so every lead is captured, assigned and followed up on time, and you can see where each one stands."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Most lost sales are forgotten follow-ups.",
+      "level": 2,
+      "eyebrow": "CRM automation",
+      "paragraphs": [
+        "Leads arrive from ads, forms, calls and WhatsApp, and end up scattered across inboxes and phones. A few get followed up, and the rest quietly disappear.",
+        "We connect your lead sources to one CRM and automate the routine steps: assigning leads, sending follow-ups, setting reminders and updating stages. Your team spends their time talking to people, not updating spreadsheets.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment",
+            "Follow-ups and reminders",
+            "Pipeline dashboards"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "ads, forms, calls and WhatsApp",
+          "href": "/services/whatsapp-automation"
+        },
+        {
+          "text": "one CRM",
+          "href": "/services/crm-development"
+        },
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "CRM review",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We look at how leads move through your business today."
+        },
+        {
+          "title": "Lead capture",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Ads, website forms, WhatsApp and calls feeding one CRM."
+        },
+        {
+          "title": "Assignment rules",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Leads sent to the right person automatically."
+        },
+        {
+          "title": "Follow-up sequences",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Emails, messages and reminders sent at the right time."
+        },
+        {
+          "title": "Pipeline stages",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Deals moved and updated automatically as things happen."
+        },
+        {
+          "title": "Dashboards",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "A clear view of leads, deals and what’s working."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Map",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We map your sales process and where leads get lost."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We plan the automations, stages and rules with you."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We set up and connect everything, then test it."
+        },
+        {
+          "title": "Train",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We show your team how it works and fine-tune it."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Which CRM do you work with?",
+          "a": "We can work with the CRM you already use, or build one that fits you. Tell us what you have and we’ll advise."
+        },
+        {
+          "q": "Do I need a new CRM?",
+          "a": "Not always. Often the one you have can do much more once it’s set up and automated properly."
+        },
+        {
+          "q": "Can it connect to WhatsApp and my ads?",
+          "a": "Yes. Connecting your lead sources is usually the first thing we do."
+        },
+        {
+          "q": "Will my team need training?",
+          "a": "We’ll walk them through it and keep things simple, so it fits how they already work."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More ai automation services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#automation"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "CRM creation",
+          "titleTag": "h3",
+          "link": "/services/crm-development",
+          "linkLabel": "Explore service",
+          "text": "A CRM built around your sales process, not the other way round.",
+          "items": [
+            "Built around your process",
+            "Custom stages, fields and reports"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        },
+        {
+          "title": "AI chatbots",
+          "titleTag": "h3",
+          "link": "/services/ai-chatbots",
+          "linkLabel": "Explore service",
+          "text": "A chatbot on your website that answers questions and captures leads 24/7.",
+          "items": [
+            "Trained on your own information",
+            "Lead capture and booking"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which CRM do you work with?",
+      "a": "We can work with the CRM you already use, or build one that fits you. Tell us what you have and we’ll advise."
+    },
+    {
+      "q": "Do I need a new CRM?",
+      "a": "Not always. Often the one you have can do much more once it’s set up and automated properly."
+    },
+    {
+      "q": "Can it connect to WhatsApp and my ads?",
+      "a": "Yes. Connecting your lead sources is usually the first thing we do."
+    },
+    {
+      "q": "Will my team need training?",
+      "a": "We’ll walk them through it and keep things simple, so it fits how they already work."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/whatsapp-automation",
+    "/services/crm-development",
+    "/locations",
+    "/about",
+    "/#verdexo-results",
+    "/services#automation",
+    "/services/ai-chatbots"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__crm-automation.html"
+}

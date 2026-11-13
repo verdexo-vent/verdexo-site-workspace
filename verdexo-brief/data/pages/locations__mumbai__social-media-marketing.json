@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai/social-media-marketing",
+  "path": "/locations/mumbai/social-media-marketing",
+  "slug": "locations__mumbai__social-media-marketing",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency for Mumbai | Verdexo",
+  "metaDescription": "Instagram and Facebook marketing for Mumbai brands: commute-friendly reels, Ganeshotsav and monsoon content, local creators and quick DMs.",
+  "canonical": "https://verdexoventures.com/locations/mumbai/social-media-marketing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency for Mumbai | Verdexo",
+  "ogDescription": "Instagram and Facebook marketing for Mumbai brands: commute-friendly reels, Ganeshotsav and monsoon content, local creators and quick DMs.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai/social-media-marketing",
+          "name": "Social Media Marketing Agency for Mumbai | Verdexo",
+          "description": "Instagram and Facebook marketing for Mumbai brands: commute-friendly reels, Ganeshotsav and monsoon content, local creators and quick DMs.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Social media",
+              "item": "https://verdexoventures.com/locations/mumbai/social-media-marketing"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#service",
+          "name": "Social media marketing in Mumbai",
+          "serviceType": "Social media marketing",
+          "url": "https://verdexoventures.com/locations/mumbai/social-media-marketing",
+          "description": "Instagram and Facebook marketing for Mumbai brands: commute-friendly reels, Ganeshotsav and monsoon content, local creators and quick DMs.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Social media marketing",
+            "url": "https://verdexoventures.com/services/social-media-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/social-media-marketing#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do Mumbai food influencers really bring customers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The right ones do. We check where their followers live and how they engage before suggesting a collaboration."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we post during the monsoon?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Delivery, comfort food and indoor plans do well in the rains, and the monsoon gives content a strong local feel."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Marathi or Hindi captions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on your audience. Many brands mix them with English. We test and follow what your followers prefer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How soon will we see results?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Engagement often picks up within weeks. Steady enquiries usually take two to three months of consistent posting."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai",
+      "href": "/locations/mumbai"
+    },
+    {
+      "label": "Social media"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media marketing in Mumbai",
+      "level": 1,
+      "eyebrow": "Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Mumbai scrolls on the move",
+      "level": 2,
+      "eyebrow": "Social media marketing in Mumbai",
+      "paragraphs": [
+        "A big share of Mumbai’s scrolling happens on local trains and in cabs, often with patchy network and the sound off. Content needs to grab attention in the first second, carry captions and load fast.",
+        "The city has a strong personality, and content that leans into it does well: the monsoon, the vada pav, the train rush, the sea face. Ganeshotsav is the year’s biggest moment for many brands, with Navratri and Diwali close behind.",
+        "Mumbai also has one of the deepest creator pools in India, from food and fashion to finance. The right local creator can do more in a week than months of posting alone.",
+        "The full service, wherever you are: Social media marketing."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Mumbai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Commute-ready reels",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Short, captioned videos that make sense with the sound off."
+        },
+        {
+          "title": "Mumbai moments",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Content around Ganeshotsav, monsoon, Navratri and the city’s daily life."
+        },
+        {
+          "title": "Creator partnerships",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Mumbai creators chosen for their followers’ location and engagement."
+        },
+        {
+          "title": "Marathi and Hindi options",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Captions and voiceovers in the language your audience prefers."
+        },
+        {
+          "title": "DM and WhatsApp replies",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Fast answers on price, availability and booking."
+        },
+        {
+          "title": "Performance review",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Monthly look at what drove messages, visits and sales."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A month for a restaurant in Lower Parel",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Three reels a week: a dish being plated, a regular’s order, and something tied to the week, like the first monsoon rain or a match night. Stories with the day’s specials and a WhatsApp reservation link. One collaboration with a Mumbai food creator. A small boost to office-goers in Lower Parel and Worli at lunchtime.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do Mumbai food influencers really bring customers?",
+          "a": "The right ones do. We check where their followers live and how they engage before suggesting a collaboration."
+        },
+        {
+          "q": "Should we post during the monsoon?",
+          "a": "Yes. Delivery, comfort food and indoor plans do well in the rains, and the monsoon gives content a strong local feel."
+        },
+        {
+          "q": "Marathi or Hindi captions?",
+          "a": "It depends on your audience. Many brands mix them with English. We test and follow what your followers prefer."
+        },
+        {
+          "q": "How soon will we see results?",
+          "a": "Engagement often picks up within weeks. Steady enquiries usually take two to three months of consistent posting."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Mumbai",
+      "level": 2,
+      "eyebrow": "More in Mumbai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Mumbai.",
+        "Social media in other cities: Kolkata · Bengaluru · Delhi NCR · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/google-ads",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/seo",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/website-development",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/ai-automation",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Mumbai",
+          "href": "/locations/mumbai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/social-media-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/social-media-marketing-agency-delhi"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/social-media-marketing"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Mumbai food influencers really bring customers?",
+      "a": "The right ones do. We check where their followers live and how they engage before suggesting a collaboration."
+    },
+    {
+      "q": "Should we post during the monsoon?",
+      "a": "Yes. Delivery, comfort food and indoor plans do well in the rains, and the monsoon gives content a strong local feel."
+    },
+    {
+      "q": "Marathi or Hindi captions?",
+      "a": "It depends on your audience. Many brands mix them with English. We test and follow what your followers prefer."
+    },
+    {
+      "q": "How soon will we see results?",
+      "a": "Engagement often picks up within weeks. Steady enquiries usually take two to three months of consistent posting."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/mumbai",
+    "/services/social-media-marketing",
+    "/locations/mumbai/google-ads",
+    "/locations/mumbai/seo",
+    "/locations/mumbai/website-development",
+    "/locations/mumbai/ai-automation",
+    "/social-media-marketing-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/social-media-marketing-agency-delhi",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/pune/social-media-marketing",
+    "/locations/chennai/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai__social-media-marketing.html"
+}

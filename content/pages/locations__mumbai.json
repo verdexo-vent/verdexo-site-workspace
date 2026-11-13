@@ -1,0 +1,581 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai",
+  "path": "/locations/mumbai",
+  "slug": "locations__mumbai",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency for Mumbai Businesses | Verdexo",
+  "metaDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Mumbai, Thane and Navi Mumbai businesses, in English, Hindi, Marathi and Gujarati.",
+  "canonical": "https://verdexoventures.com/locations/mumbai",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency for Mumbai Businesses | Verdexo",
+  "ogDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Mumbai, Thane and Navi Mumbai businesses, in English, Hindi, Marathi and Gujarati.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai",
+          "name": "Digital Marketing Agency for Mumbai Businesses | Verdexo",
+          "description": "Google and Meta ads, SEO, reels, websites and AI replies for Mumbai, Thane and Navi Mumbai businesses, in English, Hindi, Marathi and Gujarati.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai#service",
+          "name": "Digital marketing in Mumbai",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/locations/mumbai",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services in Mumbai",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads and Meta ads",
+                  "url": "https://verdexoventures.com/locations/mumbai/google-ads"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO and local search",
+                  "url": "https://verdexoventures.com/locations/mumbai/seo"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social media marketing",
+                  "url": "https://verdexoventures.com/locations/mumbai/social-media-marketing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development",
+                  "url": "https://verdexoventures.com/locations/mumbai/website-development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI receptionist and WhatsApp automation",
+                  "url": "https://verdexoventures.com/locations/mumbai/ai-automation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Mumbai?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We work from Kolkata and handle Mumbai clients remotely, with regular video calls, WhatsApp and a dashboard you can open whenever you like."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How small should our targeting area be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often smaller than you’d think. For a salon or clinic, a few nearby stations or pin codes usually beat the whole city. We start tight and widen only if the results support it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does the monsoon affect campaigns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Footfall drops in heavy rain, while searches for delivery, indoor activities and home services often go up. We adjust budgets and messages through the season."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we post in Marathi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If many of your customers are Marathi-speaking, yes, at least some of the time. We often run Marathi and English or Hindi versions and see which gets more replies."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you plan Ganeshotsav campaigns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We plan them six to eight weeks ahead, because ad costs rise and the best creators get booked well before the festival starts."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing for Mumbai businesses",
+      "level": 1,
+      "eyebrow": "Mumbai · Thane · Navi Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Mumbai customers are busy, picky and usually on their phones. We help you reach them close to where they live and work, in English, Hindi, Marathi or Gujarati."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "A city where distance is measured in minutes",
+      "level": 2,
+      "eyebrow": "Why Mumbai is different",
+      "paragraphs": [
+        "In Mumbai, ten kilometres can mean an hour in traffic, so people rarely travel far for everyday services. Andheri West and Andheri East can feel like separate towns. We keep targeting tight, often down to a few stations or pin codes.",
+        "Much of the city’s scrolling happens on the commute, on local trains and in cabs. Short videos that make the point in the first second do far better than long posts, and they need to work with the sound off.",
+        "Mumbai’s year has its own rhythm. Ganeshotsav is the biggest moment for many brands, Navratri and Diwali follow, and the monsoon changes footfall and what people search for between June and September."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Our office is in Kolkata. We work with Mumbai businesses over video calls, WhatsApp and shared dashboards, so you get the same team and the same reporting wherever you are.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Mumbai businesses we work with",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Salons, gyms and wellness",
+          "titleTag": "h3",
+          "text": "Neighbourhood businesses in Bandra, Powai and Andheri that live on repeat customers."
+        },
+        {
+          "title": "Restaurants and cafés",
+          "titleTag": "h3",
+          "text": "From Lower Parel to Versova, where a good reel can fill a weekend."
+        },
+        {
+          "title": "Real estate",
+          "titleTag": "h3",
+          "text": "Projects in Thane, Navi Mumbai and the western suburbs, where site visits decide sales."
+        },
+        {
+          "title": "Clinics and specialists",
+          "titleTag": "h3",
+          "text": "Doctors and diagnostic centres competing hard for patients in each suburb."
+        },
+        {
+          "title": "Jewellery and wholesale",
+          "titleTag": "h3",
+          "text": "Traders around Zaveri Bazaar and Crawford Market selling to shops and buyers across India."
+        },
+        {
+          "title": "Finance and professional services",
+          "titleTag": "h3",
+          "text": "CAs, advisers and consultants in BKC, Fort and Lower Parel looking for serious enquiries."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What we do for Mumbai businesses",
+      "level": 2,
+      "eyebrow": "Services in Mumbai",
+      "paragraphs": [
+        "Choose the one you need first. Each page covers how we run it for Mumbai. Or browse all 15 services."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/google-ads",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/seo",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/social-media-marketing",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/website-development",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/ai-automation",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "all 15 services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "English, Hindi, Marathi and Gujarati",
+      "level": 2,
+      "eyebrow": "Languages",
+      "paragraphs": [
+        "Mumbai campaigns usually mix English and Hindi. Marathi matters for many local families and neighbourhood businesses, and Gujarati for trading communities. We write and produce in all of them, and in other Indian languages when your customers need it."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Areas we cover in Mumbai",
+      "level": 2,
+      "eyebrow": "Service areas",
+      "id": "areas",
+      "paragraphs": [
+        "We plan targeting suburb by suburb. Don’t see yours? We almost certainly cover it."
+      ],
+      "lists": [
+        [
+          "Colaba",
+          "Fort",
+          "Churchgate",
+          "Nariman Point",
+          "Marine Lines",
+          "Byculla",
+          "Parel",
+          "Lower Parel",
+          "Worli",
+          "Dadar",
+          "Matunga",
+          "Sion",
+          "Bandra",
+          "Khar",
+          "Santacruz",
+          "Juhu",
+          "Andheri West",
+          "Andheri East",
+          "Versova",
+          "Goregaon",
+          "Malad",
+          "Kandivali",
+          "Borivali",
+          "Mira Road",
+          "Vasai",
+          "BKC",
+          "Kurla",
+          "Chembur",
+          "Ghatkopar",
+          "Powai",
+          "Vikhroli",
+          "Mulund",
+          "Thane",
+          "Vashi",
+          "Kharghar",
+          "Panvel"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions from Mumbai businesses",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you have an office in Mumbai?",
+          "a": "No. We work from Kolkata and handle Mumbai clients remotely, with regular video calls, WhatsApp and a dashboard you can open whenever you like."
+        },
+        {
+          "q": "How small should our targeting area be?",
+          "a": "Often smaller than you’d think. For a salon or clinic, a few nearby stations or pin codes usually beat the whole city. We start tight and widen only if the results support it."
+        },
+        {
+          "q": "Does the monsoon affect campaigns?",
+          "a": "Yes. Footfall drops in heavy rain, while searches for delivery, indoor activities and home services often go up. We adjust budgets and messages through the season."
+        },
+        {
+          "q": "Should we post in Marathi?",
+          "a": "If many of your customers are Marathi-speaking, yes, at least some of the time. We often run Marathi and English or Hindi versions and see which gets more replies."
+        },
+        {
+          "q": "Do you plan Ganeshotsav campaigns?",
+          "a": "Yes. We plan them six to eight weeks ahead, because ad costs rise and the best creators get booked well before the festival starts."
+        }
+      ]
+    },
+    {
+      "heading": "We also work in",
+      "level": 2,
+      "eyebrow": "Other cities",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Kolkata",
+            "href": "/digital-marketing-agency-kolkata"
+          },
+          {
+            "text": "Bengaluru",
+            "href": "/digital-marketing-agency-bangalore"
+          },
+          {
+            "text": "Delhi NCR",
+            "href": "/digital-marketing-agency-delhi"
+          },
+          {
+            "text": "Hyderabad",
+            "href": "/locations/hyderabad"
+          },
+          {
+            "text": "Pune",
+            "href": "/locations/pune"
+          },
+          {
+            "text": "Chennai",
+            "href": "/locations/chennai"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All locations",
+          "eyebrow": "Other cities",
+          "href": "/locations"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have an office in Mumbai?",
+      "a": "No. We work from Kolkata and handle Mumbai clients remotely, with regular video calls, WhatsApp and a dashboard you can open whenever you like."
+    },
+    {
+      "q": "How small should our targeting area be?",
+      "a": "Often smaller than you’d think. For a salon or clinic, a few nearby stations or pin codes usually beat the whole city. We start tight and widen only if the results support it."
+    },
+    {
+      "q": "Does the monsoon affect campaigns?",
+      "a": "Yes. Footfall drops in heavy rain, while searches for delivery, indoor activities and home services often go up. We adjust budgets and messages through the season."
+    },
+    {
+      "q": "Should we post in Marathi?",
+      "a": "If many of your customers are Marathi-speaking, yes, at least some of the time. We often run Marathi and English or Hindi versions and see which gets more replies."
+    },
+    {
+      "q": "Do you plan Ganeshotsav campaigns?",
+      "a": "Yes. We plan them six to eight weeks ahead, because ad costs rise and the best creators get booked well before the festival starts."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/services",
+    "/locations/mumbai/google-ads",
+    "/locations/mumbai/seo",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/mumbai/website-development",
+    "/locations/mumbai/ai-automation",
+    "/digital-marketing-agency-kolkata",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/hyderabad",
+    "/locations/pune",
+    "/locations/chennai",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai.html"
+}

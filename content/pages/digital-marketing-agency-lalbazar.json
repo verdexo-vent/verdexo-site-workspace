@@ -1,0 +1,594 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-lalbazar",
+  "path": "/digital-marketing-agency-lalbazar",
+  "slug": "digital-marketing-agency-lalbazar",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx2",
+  "title": "Digital Marketing Agency in Lalbazar, Kolkata | Verdexo",
+  "metaDescription": "Verdexo is a digital marketing agency near Lalbazar, Kolkata: Google Maps, product search ads and WhatsApp catalogues for shops and traders.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-lalbazar",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Lalbazar, Kolkata | Verdexo",
+  "ogDescription": "Verdexo is a digital marketing agency near Lalbazar, Kolkata: Google Maps, product search ads and WhatsApp catalogues for shops and traders.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-lalbazar",
+          "name": "Digital Marketing Agency in Lalbazar, Kolkata | Verdexo",
+          "description": "Verdexo is a digital marketing agency near Lalbazar, Kolkata: Google Maps, product search ads and WhatsApp catalogues for shops and traders.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Lalbazar, digital marketing company in Lalbazar, digital marketing services in Lalbazar, SEO services in Lalbazar, social media marketing in Lalbazar"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Lalbazar",
+              "item": "https://verdexoventures.com/digital-marketing-agency-lalbazar"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#service",
+          "name": "Digital marketing in Lalbazar",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-lalbazar",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Lalbazar, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-lalbazar#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do I need a website for a shop in Lalbazar?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not always. A complete Google Business Profile and WhatsApp catalogue often bring more customers. If you sell wholesale or want online orders, a simple site helps."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you meet us in person?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Our office is in Bow Barracks, close to Lalbazar. Call or WhatsApp first and we’ll come over or you can visit us."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will SEO services in Lalbazar help a small shop?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, mainly through Google Maps. Most people searching nearby see the map first, and a well-kept profile with reviews can put you in it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is social media marketing in Lalbazar worth it for traders?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For walk-in shops, yes: short reels and WhatsApp updates bring repeat customers. For pure wholesale, Google search and IndiaMART usually matter more."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Lalbazar"
+    }
+  ],
+  "onPageNav": [
+    {
+      "label": "Overview",
+      "href": "#a-overview"
+    },
+    {
+      "label": "Who we help",
+      "href": "#a-who"
+    },
+    {
+      "label": "What works",
+      "href": "#a-works"
+    },
+    {
+      "label": "Starter plan",
+      "href": "#a-plan"
+    },
+    {
+      "label": "Services",
+      "href": "#a-services"
+    },
+    {
+      "label": "FAQ",
+      "href": "#a-faq"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Lalbazar",
+      "level": 1,
+      "eyebrow": "Kolkata · Central",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency in Lalbazar’s neighbourhood, a short walk away in Bow Barracks. We help the shoe shops, electrical traders and offices around Lalbazar Street get found and get calls."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "id": "facts",
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "facts": [
+        {
+          "label": "From our office",
+          "value": "About 1 km, a short walk"
+        },
+        {
+          "label": "Works best",
+          "value": "Google Maps, WhatsApp, search ads"
+        },
+        {
+          "label": "Languages",
+          "value": "Bengali, Hindi, English"
+        },
+        {
+          "label": "Who’s here",
+          "value": "Shoe shops, electrical traders, offices"
+        }
+      ]
+    },
+    {
+      "heading": "Marketing around Lalbazar Street",
+      "level": 2,
+      "eyebrow": "Lalbazar",
+      "id": "a-overview",
+      "paragraphs": [
+        "Lalbazar is best known for the Kolkata Police headquarters, but the streets around it are busy with trade: shoe and leather shops along Bentinck Street, electrical and hardware dealers towards Chandni Chowk, and small offices in older buildings. Most customers walk in from nearby, or search for a specific product before they make the trip. That’s the first thing any digital marketing agency in Lalbazar should look at.",
+        "That makes Google Maps and product-level searches more useful here than broad brand ads. Someone looking for \"leather shoes Bentinck Street\" or \"electrical wholesaler near Lalbazar\" is close to buying. A digital marketing company in Lalbazar should make sure you show up for those exact searches.",
+        "Many businesses here are decades old and have never needed a website. They don’t need a big one now either: an accurate Google Business Profile, photos of the stock, opening hours and a WhatsApp number usually do more than an expensive site. Good SEO services in Lalbazar start with that profile, not with a new logo."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Visit us",
+          "titleTag": "h3",
+          "images": [
+            {
+              "src": "/media/areas/lalbazar-walk-map.svg",
+              "alt": "Walking map from Lalbazar to Verdexo, a digital marketing agency in Lalbazar’s neighbourhood at Bow Barracks"
+            }
+          ],
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012",
+          "text": "Lalbazar is a short walk from our office on Grant Lane, so we can meet in person easily.",
+          "links": [
+            {
+              "label": "Directions",
+              "href": "https://www.google.com/maps/dir/?api=1&origin=Lalbazar%2C%20Kolkata&destination=7%20Grant%20Ln%2C%20Bow%20Barracks%2C%20Kolkata%20700012"
+            },
+            {
+              "label": "WhatsApp",
+              "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20run%20a%20business%20in%20Lalbazar%20and%20would%20like%20to%20know%20more."
+            },
+            {
+              "label": "Call",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Lalbazar are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "id": "a-who",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Shoe and leather shops",
+          "titleTag": "h3",
+          "text": "Bentinck Street stores that want shoppers to find them before heading into the city centre."
+        },
+        {
+          "title": "Electrical and hardware traders",
+          "titleTag": "h3",
+          "text": "Dealers who sell to contractors and retailers and get most orders by phone and WhatsApp."
+        },
+        {
+          "title": "Offices and professionals",
+          "titleTag": "h3",
+          "text": "Lawyers, CAs and agents who serve the courts and offices around BBD Bagh and Lalbazar."
+        },
+        {
+          "title": "Eateries and tea shops",
+          "titleTag": "h3",
+          "text": "Breakfast and lunch spots that office-goers and visitors find on Google Maps."
+        }
+      ],
+      "ctas": [],
+      "images": [
+        {
+          "src": "/media/areas/lalbazar-street-shops.svg",
+          "alt": "Illustration of shoe, electrical, tea and office shops served by our digital marketing services in Lalbazar"
+        }
+      ]
+    },
+    {
+      "heading": "What tends to work in Lalbazar",
+      "level": 2,
+      "eyebrow": "What works",
+      "id": "a-works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Business Profile first",
+          "titleTag": "h3",
+          "text": "Correct category, timings, stock photos and a WhatsApp link. It’s the core of our SEO services in Lalbazar."
+        },
+        {
+          "title": "Product searches, not slogans",
+          "titleTag": "h3",
+          "text": "Search ads and pages built around the exact items people look for."
+        },
+        {
+          "title": "WhatsApp catalogues",
+          "titleTag": "h3",
+          "text": "Share prices and photos in a chat instead of making buyers visit to check."
+        },
+        {
+          "title": "Short reels of the shop",
+          "titleTag": "h3",
+          "text": "Simple social media marketing in Lalbazar: new arrivals, the counter, the owner explaining a product."
+        }
+      ],
+      "ctas": [],
+      "images": [
+        {
+          "src": "/media/areas/lalbazar-phone-listing.svg",
+          "alt": "Example Google Maps listing for a shoe shop, where our SEO services in Lalbazar usually start"
+        }
+      ]
+    },
+    {
+      "heading": "How we’d start for a shoe shop on Bentinck Street",
+      "level": 2,
+      "eyebrow": "Example",
+      "id": "a-plan",
+      "paragraphs": [],
+      "lists": [
+        [
+          "Claim and complete the Business Profile with every category that fits, add photos of the shelves and the sizes in stock, and ask regular customers for reviews.",
+          "Set up a WhatsApp catalogue with prices.",
+          "Then run a small Google search campaign for leather shoes and formal shoes within a few kilometres, with a call button.",
+          "These digital marketing services in Lalbazar cost little to start and show results in calls within weeks.",
+          "It’s the kind of start we’d suggest as a digital marketing company in Lalbazar’s neighbourhood, and a digital marketing agency in Lalbazar should be able to show you every step."
+        ]
+      ],
+      "cards": [
+        {
+          "title": "First 30 days, step by step",
+          "titleTag": "h3",
+          "images": [
+            {
+              "src": "/media/areas/plan-30-days.svg",
+              "alt": "Example 30-day timeline from a digital marketing company in Lalbazar: profile, catalogue, search ads and review"
+            }
+          ],
+          "eyebrow": "Starter plan",
+          "text": "An illustration of how we'd approach it, not a client case study."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Lalbazar",
+      "level": 2,
+      "eyebrow": "Services",
+      "id": "a-services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [
+        [
+          {
+            "text": "Google Ads and Meta ads",
+            "href": "/google-ads-agency-kolkata"
+          },
+          {
+            "text": "SEO and local search",
+            "href": "/seo-company-kolkata"
+          },
+          {
+            "text": "Social media marketing",
+            "href": "/social-media-marketing-agency-kolkata"
+          },
+          {
+            "text": "Website development",
+            "href": "/website-development-company-kolkata"
+          },
+          {
+            "text": "AI receptionist and WhatsApp automation",
+            "href": "/ai-automation-agency-kolkata"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Lalbazar",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "id": "a-faq",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do I need a website for a shop in Lalbazar?",
+          "a": "Not always. A complete Google Business Profile and WhatsApp catalogue often bring more customers. If you sell wholesale or want online orders, a simple site helps."
+        },
+        {
+          "q": "Can you meet us in person?",
+          "a": "Yes. Our office is in Bow Barracks, close to Lalbazar. Call or WhatsApp first and we’ll come over or you can visit us."
+        },
+        {
+          "q": "Will SEO services in Lalbazar help a small shop?",
+          "a": "Yes, mainly through Google Maps. Most people searching nearby see the map first, and a well-kept profile with reviews can put you in it."
+        },
+        {
+          "q": "Is social media marketing in Lalbazar worth it for traders?",
+          "a": "For walk-in shops, yes: short reels and WhatsApp updates bring repeat customers. For pure wholesale, Google search and IndiaMART usually matter more."
+        }
+      ]
+    },
+    {
+      "heading": "Run a business in Lalbazar?",
+      "level": 2,
+      "paragraphs": [
+        "Tell us what you sell and who you sell to. We'll suggest where to start, and you can drop by the office if you're nearby."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "WhatsApp us",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20run%20a%20business%20in%20Lalbazar%20and%20would%20like%20to%20know%20more."
+        },
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Call",
+          "href": "tel:+919830092595"
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a website for a shop in Lalbazar?",
+      "a": "Not always. A complete Google Business Profile and WhatsApp catalogue often bring more customers. If you sell wholesale or want online orders, a simple site helps."
+    },
+    {
+      "q": "Can you meet us in person?",
+      "a": "Yes. Our office is in Bow Barracks, close to Lalbazar. Call or WhatsApp first and we’ll come over or you can visit us."
+    },
+    {
+      "q": "Will SEO services in Lalbazar help a small shop?",
+      "a": "Yes, mainly through Google Maps. Most people searching nearby see the map first, and a well-kept profile with reviews can put you in it."
+    },
+    {
+      "q": "Is social media marketing in Lalbazar worth it for traders?",
+      "a": "For walk-in shops, yes: short reels and WhatsApp updates bring repeat customers. For pure wholesale, Google search and IndiaMART usually matter more."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [
+    {
+      "src": "/media/areas/lalbazar-walk-map.svg",
+      "alt": "Walking map from Lalbazar to Verdexo, a digital marketing agency in Lalbazar’s neighbourhood at Bow Barracks"
+    },
+    {
+      "src": "/media/areas/lalbazar-street-shops.svg",
+      "alt": "Illustration of shoe, electrical, tea and office shops served by our digital marketing services in Lalbazar"
+    },
+    {
+      "src": "/media/areas/lalbazar-phone-listing.svg",
+      "alt": "Example Google Maps listing for a shoe shop, where our SEO services in Lalbazar usually start"
+    },
+    {
+      "src": "/media/areas/plan-30-days.svg",
+      "alt": "Example 30-day timeline from a digital marketing company in Lalbazar: profile, catalogue, search ads and review"
+    }
+  ],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-lalbazar.html"
+}

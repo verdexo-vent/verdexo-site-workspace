@@ -1,0 +1,503 @@
+{
+  "url": "https://verdexoventures.com/website-development-company-kolkata",
+  "path": "/website-development-company-kolkata",
+  "slug": "website-development-company-kolkata",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Website Development Company in Kolkata, Web Design | Verdexo",
+  "metaDescription": "Verdexo is a website development company in Kolkata: fast, mobile-first website design in Kolkata with Bengali pages, WhatsApp buttons and local SEO.",
+  "canonical": "https://verdexoventures.com/website-development-company-kolkata",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development Company in Kolkata, Web Design | Verdexo",
+  "ogDescription": "Verdexo is a website development company in Kolkata: fast, mobile-first website design in Kolkata with Bengali pages, WhatsApp buttons and local SEO.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/website-development-company-kolkata#webpage",
+          "url": "https://verdexoventures.com/website-development-company-kolkata",
+          "name": "Website Development Company in Kolkata, Web Design | Verdexo",
+          "description": "Verdexo is a website development company in Kolkata: fast, mobile-first website design in Kolkata with Bengali pages, WhatsApp buttons and local SEO.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/website-development-company-kolkata#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/website-development-company-kolkata#breadcrumb"
+          },
+          "keywords": "website development company in Kolkata, web design company in Kolkata, website design in Kolkata, web development services in Kolkata, website developer in Kolkata"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/website-development-company-kolkata"
+            }
+          ],
+          "@id": "https://verdexoventures.com/website-development-company-kolkata#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/website-development-company-kolkata#service",
+          "name": "Website development in Kolkata",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/website-development-company-kolkata",
+          "description": "Verdexo is a website development company in Kolkata: fast, mobile-first website design in Kolkata with Bengali pages, WhatsApp buttons and local SEO.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Kolkata",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/website-development-company-kolkata#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can my website be in Bengali?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We write Bengali pages properly, not with automatic translation, and you can have Bengali only, English only, or both with a switch."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need online payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not always. Many Kolkata businesses do well with WhatsApp orders and UPI. If you need a cart and payment gateway, our web development services in Kolkata can add one."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a website take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A small business site usually takes two to four weeks once we have your content. Bigger sites with catalogues or bookings take longer, and we agree the timeline up front, as any website development company in Kolkata should."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will it show up on Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "As a website development company in Kolkata, we set up the basics from day one: page titles, descriptions, a sitemap, structured data and your Business Profile link. Ranking higher takes ongoing SEO, which we can also do."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does a website development company in Kolkata charge?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the number of pages, languages and features like catalogues or bookings. We give a fixed quote after a short call, so you know the full cost before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose a web design company in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Open a few sites they’ve built on your phone, check how fast they load, and ask who will update the site after launch. A good web design company in Kolkata will be happy to show you all three."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I talk to the website developer in Kolkata who builds my site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. You’ll speak to the person working on your site, not just a salesperson, so changes and questions don’t get lost in between."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development company in Kolkata",
+      "level": 1,
+      "eyebrow": "Kolkata",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a website development company in Kolkata building fast, phone-friendly sites, with WhatsApp, call and directions buttons where people expect them, in Bengali, English or both."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Website design in Kolkata starts with the phone",
+      "level": 2,
+      "eyebrow": "Website development in Kolkata",
+      "paragraphs": [
+        "Most people who find a Kolkata business online are on a phone, often on mobile data, standing in a shop or sitting in traffic on the Bypass. A site that takes ages to load or makes them pinch and zoom loses them to the next result. Good website design in Kolkata has to work on a ₹10,000 phone on a weak signal, not just on a designer’s laptop.",
+        "They also want to reach you without filling in a long form. We put WhatsApp, call and directions buttons on every page, and link the site to your Google Business Profile so the details match. It’s a small thing many a web design company in Kolkata still forgets.",
+        "If your customers prefer Bengali, your site can have it. As a website developer in Kolkata, we build pages in Bengali and English, properly written rather than machine-translated, with a simple switch between the two.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Kolkata",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Mobile-first design",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Built for phones first, and still looking right on laptops and tablets."
+        },
+        {
+          "title": "Fast on mobile data",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Light pages and compressed images, so it loads quickly on 4G."
+        },
+        {
+          "title": "Bengali and English",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Pages written in both languages, a standard part of our web development services in Kolkata."
+        },
+        {
+          "title": "WhatsApp, call and maps",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "One-tap buttons to chat, call or get directions to your shop."
+        },
+        {
+          "title": "Local SEO built in",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Titles, structured data and your address set up for Google from day one, included in our web development services in Kolkata."
+        },
+        {
+          "title": "Easy updates",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Change prices, photos and offers yourself, or send them to your website developer in Kolkata on WhatsApp."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How our website development company in Kolkata would build a saree shop’s site",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take a saree shop in Gariahat. A home page with the latest collection and festival offers, a catalogue with prices in rupees, and a WhatsApp button on every product so people can ask about colours and blouse pieces. Store timings, a map, and a page in Bengali for older customers. Built to load quickly on a phone and linked to the shop’s Google Business Profile, which is what website design in Kolkata should look like for a local shop.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can my website be in Bengali?",
+          "a": "Yes. We write Bengali pages properly, not with automatic translation, and you can have Bengali only, English only, or both with a switch."
+        },
+        {
+          "q": "Do I need online payments?",
+          "a": "Not always. Many Kolkata businesses do well with WhatsApp orders and UPI. If you need a cart and payment gateway, our web development services in Kolkata can add one."
+        },
+        {
+          "q": "How long does a website take?",
+          "a": "A small business site usually takes two to four weeks once we have your content. Bigger sites with catalogues or bookings take longer, and we agree the timeline up front, as any website development company in Kolkata should."
+        },
+        {
+          "q": "Will it show up on Google?",
+          "a": "As a website development company in Kolkata, we set up the basics from day one: page titles, descriptions, a sitemap, structured data and your Business Profile link. Ranking higher takes ongoing SEO, which we can also do."
+        },
+        {
+          "q": "How much does a website development company in Kolkata charge?",
+          "a": "It depends on the number of pages, languages and features like catalogues or bookings. We give a fixed quote after a short call, so you know the full cost before we start."
+        },
+        {
+          "q": "How do I choose a web design company in Kolkata?",
+          "a": "Open a few sites they’ve built on your phone, check how fast they load, and ask who will update the site after launch. A good web design company in Kolkata will be happy to show you all three."
+        },
+        {
+          "q": "Can I talk to the website developer in Kolkata who builds my site?",
+          "a": "Yes. You’ll speak to the person working on your site, not just a salesperson, so changes and questions don’t get lost in between."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Kolkata",
+      "level": 2,
+      "eyebrow": "More in Kolkata",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Kolkata.",
+        "Websites in other cities: Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can my website be in Bengali?",
+      "a": "Yes. We write Bengali pages properly, not with automatic translation, and you can have Bengali only, English only, or both with a switch."
+    },
+    {
+      "q": "Do I need online payments?",
+      "a": "Not always. Many Kolkata businesses do well with WhatsApp orders and UPI. If you need a cart and payment gateway, our web development services in Kolkata can add one."
+    },
+    {
+      "q": "How long does a website take?",
+      "a": "A small business site usually takes two to four weeks once we have your content. Bigger sites with catalogues or bookings take longer, and we agree the timeline up front, as any website development company in Kolkata should."
+    },
+    {
+      "q": "Will it show up on Google?",
+      "a": "As a website development company in Kolkata, we set up the basics from day one: page titles, descriptions, a sitemap, structured data and your Business Profile link. Ranking higher takes ongoing SEO, which we can also do."
+    },
+    {
+      "q": "How much does a website development company in Kolkata charge?",
+      "a": "It depends on the number of pages, languages and features like catalogues or bookings. We give a fixed quote after a short call, so you know the full cost before we start."
+    },
+    {
+      "q": "How do I choose a web design company in Kolkata?",
+      "a": "Open a few sites they’ve built on your phone, check how fast they load, and ask who will update the site after launch. A good web design company in Kolkata will be happy to show you all three."
+    },
+    {
+      "q": "Can I talk to the website developer in Kolkata who builds my site?",
+      "a": "Yes. You’ll speak to the person working on your site, not just a salesperson, so changes and questions don’t get lost in between."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/services/website-development",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/website-development-company-kolkata.html"
+}

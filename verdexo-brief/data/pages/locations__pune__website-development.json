@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/pune/website-development",
+  "path": "/locations/pune/website-development",
+  "slug": "locations__pune__website-development",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Website Development for Pune Businesses | Verdexo",
+  "metaDescription": "Websites for Pune businesses: real estate project sites, B2B supplier sites, course and admission pages, built fast and ready for enquiries.",
+  "canonical": "https://verdexoventures.com/locations/pune/website-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development for Pune Businesses | Verdexo",
+  "ogDescription": "Websites for Pune businesses: real estate project sites, B2B supplier sites, course and admission pages, built fast and ready for enquiries.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune/website-development#webpage",
+          "url": "https://verdexoventures.com/locations/pune/website-development",
+          "name": "Website Development for Pune Businesses | Verdexo",
+          "description": "Websites for Pune businesses: real estate project sites, B2B supplier sites, course and admission pages, built fast and ready for enquiries.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/pune/website-development#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune/website-development#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/locations/pune/website-development"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune/website-development#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune/website-development#service",
+          "name": "Website development in Pune",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/locations/pune/website-development",
+          "description": "Websites for Pune businesses: real estate project sites, B2B supplier sites, course and admission pages, built fast and ready for enquiries.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune/website-development#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you build real estate project sites?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes: floor plans, pricing, progress updates and site-visit booking, connected to your sales team or CRM."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you build a B2B catalogue?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with specs and a request-for-quote on every product, and optional IndiaMART-style enquiry forms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does a project site take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually two to three weeks once we have plans, prices and photos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you connect the site to our CRM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Enquiries can go straight into your CRM, a sheet or WhatsApp."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune",
+      "href": "/locations/pune"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development in Pune",
+      "level": 1,
+      "eyebrow": "Pune",
+      "id": "hero",
+      "paragraphs": [
+        "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Each kind of visitor needs different answers",
+      "level": 2,
+      "eyebrow": "Website development in Pune",
+      "paragraphs": [
+        "Home buyers in Wakad or Kharadi want floor plans, prices, location advantages and possession dates. If they can’t find them quickly, they call someone else or never call at all.",
+        "B2B buyers want specs, capabilities, certifications and a fast way to ask for a quote. Students and parents want course details, fees, batch dates and results.",
+        "We plan each site around those questions first, then design it. Every page also has a clear way to get in touch: WhatsApp, call or a short form.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Pune",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Real estate project sites",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Floor plans, pricing, location maps and site-visit booking."
+        },
+        {
+          "title": "B2B supplier sites",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Capabilities, specs, certifications and quote requests."
+        },
+        {
+          "title": "Course and admission pages",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Fees, batches, results and an enquiry form on each course."
+        },
+        {
+          "title": "Fast, mobile-first build",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Pages that load quickly and work well on phones."
+        },
+        {
+          "title": "Marathi or Hindi versions",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Extra languages where your visitors need them."
+        },
+        {
+          "title": "Lead tracking",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "See which pages and sources bring enquiries."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A site for a residential project in Wakad",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A single, fast site with the project’s floor plans and carpet areas, a clear price range, and a location map showing travel times to Hinjewadi, Baner and the expressway. A gallery of real construction progress, updated monthly. A site-visit booking form and a WhatsApp button on every screen. Built to work well for IT families browsing on their phones.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you build real estate project sites?",
+          "a": "Yes: floor plans, pricing, progress updates and site-visit booking, connected to your sales team or CRM."
+        },
+        {
+          "q": "Can you build a B2B catalogue?",
+          "a": "Yes, with specs and a request-for-quote on every product, and optional IndiaMART-style enquiry forms."
+        },
+        {
+          "q": "How long does a project site take?",
+          "a": "Usually two to three weeks once we have plans, prices and photos."
+        },
+        {
+          "q": "Can you connect the site to our CRM?",
+          "a": "Yes. Enquiries can go straight into your CRM, a sheet or WhatsApp."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Pune",
+      "level": 2,
+      "eyebrow": "More in Pune",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Pune.",
+        "Websites in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/pune/google-ads",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/pune/seo",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/pune/social-media-marketing",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/pune/ai-automation",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Pune",
+          "href": "/locations/pune"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you build real estate project sites?",
+      "a": "Yes: floor plans, pricing, progress updates and site-visit booking, connected to your sales team or CRM."
+    },
+    {
+      "q": "Can you build a B2B catalogue?",
+      "a": "Yes, with specs and a request-for-quote on every product, and optional IndiaMART-style enquiry forms."
+    },
+    {
+      "q": "How long does a project site take?",
+      "a": "Usually two to three weeks once we have plans, prices and photos."
+    },
+    {
+      "q": "Can you connect the site to our CRM?",
+      "a": "Yes. Enquiries can go straight into your CRM, a sheet or WhatsApp."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/pune",
+    "/services/website-development",
+    "/locations/pune/google-ads",
+    "/locations/pune/seo",
+    "/locations/pune/social-media-marketing",
+    "/locations/pune/ai-automation",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune__website-development.html"
+}

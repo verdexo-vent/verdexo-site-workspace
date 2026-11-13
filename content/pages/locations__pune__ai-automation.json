@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/pune/ai-automation",
+  "path": "/locations/pune/ai-automation",
+  "slug": "locations__pune__ai-automation",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "AI Receptionist & WhatsApp Automation for Pune | Verdexo",
+  "metaDescription": "AI receptionists and WhatsApp automation for Pune: instant replies in English, Marathi and Hindi for student, clinic and real estate enquiries.",
+  "canonical": "https://verdexoventures.com/locations/pune/ai-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Receptionist & WhatsApp Automation for Pune | Verdexo",
+  "ogDescription": "AI receptionists and WhatsApp automation for Pune: instant replies in English, Marathi and Hindi for student, clinic and real estate enquiries.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune/ai-automation#webpage",
+          "url": "https://verdexoventures.com/locations/pune/ai-automation",
+          "name": "AI Receptionist & WhatsApp Automation for Pune | Verdexo",
+          "description": "AI receptionists and WhatsApp automation for Pune: instant replies in English, Marathi and Hindi for student, clinic and real estate enquiries.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/pune/ai-automation#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune/ai-automation#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & WhatsApp automation",
+              "item": "https://verdexoventures.com/locations/pune/ai-automation"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune/ai-automation#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune/ai-automation#service",
+          "name": "AI receptionist and WhatsApp automation in Pune",
+          "serviceType": "AI receptionist and WhatsApp automation",
+          "url": "https://verdexoventures.com/locations/pune/ai-automation",
+          "description": "AI receptionists and WhatsApp automation for Pune: instant replies in English, Marathi and Hindi for student, clinic and real estate enquiries.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "AI customer support",
+            "url": "https://verdexoventures.com/services/ai-customer-support"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune/ai-automation#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can it handle hundreds of messages a day?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Volume isn’t a problem, and every message gets an instant reply."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it send photos and price lists?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It sends the right photos, brochures or price lists based on what people ask."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it reply in Marathi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, along with English and Hindi, matched to the customer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if parents want to talk to a person?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It books a callback or passes the chat to your team straight away."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune",
+      "href": "/locations/pune"
+    },
+    {
+      "label": "AI & WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "AI receptionist and WhatsApp automation in Pune",
+      "level": 1,
+      "eyebrow": "Pune",
+      "id": "hero",
+      "paragraphs": [
+        "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Peak seasons bring more messages than people",
+      "level": 2,
+      "eyebrow": "AI receptionist and WhatsApp automation in Pune",
+      "paragraphs": [
+        "Every June and July, student housing, coaching and colleges in Pune get a flood of WhatsApp messages about rooms, fees, batches and availability. Small teams can’t answer them all quickly, and students move on to whoever replies first.",
+        "An AI receptionist answers every message straight away, in English, Marathi or Hindi, with prices, photos and availability, and books a visit or a call.",
+        "Outside the peak, the same set-up handles clinic bookings, real estate enquiries and follow-ups, so your team spends time with people who are ready to decide.",
+        "The full service, wherever you are: AI customer support."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "AI customer support",
+          "href": "/services/ai-customer-support"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Pune",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Peak-season replies",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Instant answers when enquiries spike at the start of the academic year."
+        },
+        {
+          "title": "English, Marathi and Hindi",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Replies in the language each person uses."
+        },
+        {
+          "title": "Visit and call booking",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Room viewings, site visits or counselling calls booked automatically."
+        },
+        {
+          "title": "Photos and price lists",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Sent instantly when people ask, so they don’t wait."
+        },
+        {
+          "title": "Follow-ups",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Reminders for people who asked but didn’t book."
+        },
+        {
+          "title": "Team hand-off",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Serious or complex enquiries passed on with the full chat."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "For a student PG chain near Viman Nagar",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Students and parents message about room types, rent, food and distance to colleges. The AI replies instantly with photos and prices for each property, asks about move-in date and budget, and books a viewing. Parents who prefer to talk get a callback slot. During July, it handles hundreds of conversations a day while the team focuses on showing rooms.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can it handle hundreds of messages a day?",
+          "a": "Yes. Volume isn’t a problem, and every message gets an instant reply."
+        },
+        {
+          "q": "Can it send photos and price lists?",
+          "a": "Yes. It sends the right photos, brochures or price lists based on what people ask."
+        },
+        {
+          "q": "Does it reply in Marathi?",
+          "a": "Yes, along with English and Hindi, matched to the customer."
+        },
+        {
+          "q": "What if parents want to talk to a person?",
+          "a": "It books a callback or passes the chat to your team straight away."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Pune",
+      "level": 2,
+      "eyebrow": "More in Pune",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Pune.",
+        "AI & WhatsApp automation in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/pune/google-ads",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/pune/seo",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/pune/social-media-marketing",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/pune/website-development",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Pune",
+          "href": "/locations/pune"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it handle hundreds of messages a day?",
+      "a": "Yes. Volume isn’t a problem, and every message gets an instant reply."
+    },
+    {
+      "q": "Can it send photos and price lists?",
+      "a": "Yes. It sends the right photos, brochures or price lists based on what people ask."
+    },
+    {
+      "q": "Does it reply in Marathi?",
+      "a": "Yes, along with English and Hindi, matched to the customer."
+    },
+    {
+      "q": "What if parents want to talk to a person?",
+      "a": "It books a callback or passes the chat to your team straight away."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/pune",
+    "/services/ai-customer-support",
+    "/locations/pune/google-ads",
+    "/locations/pune/seo",
+    "/locations/pune/social-media-marketing",
+    "/locations/pune/website-development",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/chennai/ai-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune__ai-automation.html"
+}

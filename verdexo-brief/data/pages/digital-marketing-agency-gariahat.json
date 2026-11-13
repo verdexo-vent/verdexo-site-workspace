@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-gariahat",
+  "path": "/digital-marketing-agency-gariahat",
+  "slug": "digital-marketing-agency-gariahat",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Gariahat, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in Gariahat, Kolkata, for saree, jewellery and clothing shops: Bengali reels, Puja plans and WhatsApp shopping.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-gariahat",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Gariahat, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in Gariahat, Kolkata, for saree, jewellery and clothing shops: Bengali reels, Puja plans and WhatsApp shopping.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-gariahat",
+          "name": "Digital Marketing Agency in Gariahat, Kolkata | Verdexo",
+          "description": "Digital marketing agency in Gariahat, Kolkata, for saree, jewellery and clothing shops: Bengali reels, Puja plans and WhatsApp shopping.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Gariahat, digital marketing company in Gariahat, digital marketing services in Gariahat, SEO services in Gariahat, social media marketing in Gariahat"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Gariahat",
+              "item": "https://verdexoventures.com/digital-marketing-agency-gariahat"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#service",
+          "name": "Digital marketing in Gariahat",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-gariahat",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Gariahat, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-gariahat#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "When should Gariahat shops start Puja marketing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By August. Shoppers start browsing well before Mahalaya, and the crowds make it harder to stand out later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should posts be in Bengali?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most Gariahat shops, yes, or Bengali mixed with English. We test which your followers respond to."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do SEO services in Gariahat help with footfall?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. People searching \"saree shop Gariahat\" see the map first, and a complete profile with reviews gets you into it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is social media marketing in Gariahat worth it outside Puja?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Wedding season, Poila Baishakh and Jamai Shashthi all bring shoppers, and steady posting keeps regulars coming back."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Gariahat"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Gariahat",
+      "level": 1,
+      "eyebrow": "Kolkata · South",
+      "id": "hero",
+      "paragraphs": [
+        "Looking for a digital marketing agency in Gariahat? We help the area’s saree, jewellery and clothing shops reach South Kolkata families before they set out to shop, especially around Puja."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing in South Kolkata’s shopping hub",
+      "level": 2,
+      "eyebrow": "Gariahat",
+      "paragraphs": [
+        "Gariahat is one of South Kolkata’s busiest shopping areas, known for sarees, jewellery, clothes and its crowded footpath stalls. Before Durga Puja and through the wedding season, the crossing is packed from morning to night. Every digital marketing agency in Gariahat plans its year around those weeks.",
+        "Shoppers increasingly decide where to go before they leave home. They browse Instagram for new collections, check Google for timings and reviews, and message shops on WhatsApp about colours and prices. A digital marketing company in Gariahat should make sure your shop is on that list.",
+        "Most customers are local Bengali families, so content in Bengali, or Bengali mixed with English, often connects better than English alone. Our SEO services in Gariahat include Bengali search terms for that reason."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Gariahat is about half an hour from our office near Esplanade, and we’re happy to visit.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Gariahat are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Saree and textile shops",
+          "titleTag": "h3",
+          "text": "Stores that want Puja and wedding shoppers to visit them first."
+        },
+        {
+          "title": "Jewellery stores",
+          "titleTag": "h3",
+          "text": "Jewellers competing for festival and bridal buyers from South Kolkata."
+        },
+        {
+          "title": "Clothing and footwear retail",
+          "titleTag": "h3",
+          "text": "Shops that depend on footfall around the busy crossing."
+        },
+        {
+          "title": "Eateries and sweet shops",
+          "titleTag": "h3",
+          "text": "Food businesses that get a festival rush and want steady regulars."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in Gariahat",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Bengali reels of new stock",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Collections shown on real customers: social media marketing in Gariahat that sells."
+        },
+        {
+          "title": "Puja calendars",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Offers and content ready weeks before Mahalaya."
+        },
+        {
+          "title": "WhatsApp shopping",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Video-call and photo enquiries for buyers who want to choose before visiting."
+        },
+        {
+          "title": "Maps and timings",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Accurate hours and photos, the basics of our SEO services in Gariahat."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a saree shop in Gariahat",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Reels three times a week showing new sarees draped on real customers, with price ranges. A WhatsApp catalogue by fabric and occasion. From August, Puja-collection posts and a small boost to women within a few kilometres. A Business Profile with festival hours. These digital marketing services in Gariahat aim to bring shoppers in already knowing what they want to see. As a digital marketing company in Gariahat, we’d measure WhatsApp enquiries and visits, not likes.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Gariahat",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Gariahat",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "When should Gariahat shops start Puja marketing?",
+          "a": "By August. Shoppers start browsing well before Mahalaya, and the crowds make it harder to stand out later."
+        },
+        {
+          "q": "Should posts be in Bengali?",
+          "a": "For most Gariahat shops, yes, or Bengali mixed with English. We test which your followers respond to."
+        },
+        {
+          "q": "Do SEO services in Gariahat help with footfall?",
+          "a": "Yes. People searching \"saree shop Gariahat\" see the map first, and a complete profile with reviews gets you into it."
+        },
+        {
+          "q": "Is social media marketing in Gariahat worth it outside Puja?",
+          "a": "Yes. Wedding season, Poila Baishakh and Jamai Shashthi all bring shoppers, and steady posting keeps regulars coming back."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Ballygunge",
+            "href": "/digital-marketing-agency-ballygunge"
+          },
+          {
+            "text": "Park Street",
+            "href": "/digital-marketing-agency-park-street"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Salt Lake Sector V",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When should Gariahat shops start Puja marketing?",
+      "a": "By August. Shoppers start browsing well before Mahalaya, and the crowds make it harder to stand out later."
+    },
+    {
+      "q": "Should posts be in Bengali?",
+      "a": "For most Gariahat shops, yes, or Bengali mixed with English. We test which your followers respond to."
+    },
+    {
+      "q": "Do SEO services in Gariahat help with footfall?",
+      "a": "Yes. People searching \"saree shop Gariahat\" see the map first, and a complete profile with reviews gets you into it."
+    },
+    {
+      "q": "Is social media marketing in Gariahat worth it outside Puja?",
+      "a": "Yes. Wedding season, Poila Baishakh and Jamai Shashthi all bring shoppers, and steady posting keeps regulars coming back."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-ballygunge",
+    "/digital-marketing-agency-park-street",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-salt-lake",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-gariahat.html"
+}

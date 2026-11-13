@@ -1,0 +1,433 @@
+{
+  "url": "https://verdexoventures.com/services/social-media-automation",
+  "path": "/services/social-media-automation",
+  "slug": "services__social-media-automation",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Social Media Automation Services | Verdexo",
+  "metaDescription": "Automate post scheduling, routine comment and DM replies and lead capture on Instagram and Facebook, without losing the human touch.",
+  "canonical": "https://verdexoventures.com/services/social-media-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Automation Services | Verdexo",
+  "ogDescription": "Automate post scheduling, routine comment and DM replies and lead capture on Instagram and Facebook, without losing the human touch.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/social-media-automation#service",
+          "name": "Social media automation",
+          "description": "Automate post scheduling, routine comment and DM replies and lead capture on Instagram and Facebook, without losing the human touch.",
+          "url": "https://verdexoventures.com/services/social-media-automation",
+          "serviceType": "Social media automation",
+          "category": "AI automation",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Social media automation",
+              "item": "https://verdexoventures.com/services/social-media-automation"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which platforms can you automate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mainly Instagram and Facebook, plus scheduling for other platforms. We’ll check what’s possible for your accounts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will automation hurt my account?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We use official tools and approved integrations, and keep activity natural, so it stays within each platform’s rules."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I still reply myself?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Of course. Automation handles the routine, and you can jump into any conversation."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does this replace social media marketing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Automation saves time; you still need good content. Many clients combine the two."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Social media automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Less time posting, more time running your business.",
+      "level": 1,
+      "eyebrow": "AI automation",
+      "id": "hero",
+      "paragraphs": [
+        "We automate the repetitive parts of social media, like scheduling, routine replies and lead capture from DMs, so it stays active without eating your day."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Social media shouldn’t be a full-time job for you.",
+      "level": 2,
+      "eyebrow": "Social media automation",
+      "paragraphs": [
+        "Posting on time, answering the same comments and replying to every DM adds up to hours each week. When things get busy, it’s the first thing to slip.",
+        "Automation keeps the routine work going: posts go out on schedule, common questions get instant replies and interested people are captured as leads. You step in when a real conversation needs you.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Post scheduling",
+            "Comment and DM auto replies",
+            "Lead capture from DMs",
+            "Automated reports"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Scheduling",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Posts planned and published automatically across platforms."
+        },
+        {
+          "title": "Auto replies",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Instant answers to common comments and messages."
+        },
+        {
+          "title": "DM flows",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Keyword-triggered messages that share details or links on request."
+        },
+        {
+          "title": "Lead capture",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Interested people’s details saved to your CRM or sheet."
+        },
+        {
+          "title": "Alerts",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Notifications when a conversation needs a real person."
+        },
+        {
+          "title": "Reporting",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Regular summaries of reach, engagement and leads."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Review",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We look at your accounts and where time goes."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We plan which tasks to automate and how replies should sound."
+        },
+        {
+          "title": "Set up",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We build the automations and connect your tools."
+        },
+        {
+          "title": "Watch",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We monitor results and adjust so it stays helpful."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Which platforms can you automate?",
+          "a": "Mainly Instagram and Facebook, plus scheduling for other platforms. We’ll check what’s possible for your accounts."
+        },
+        {
+          "q": "Will automation hurt my account?",
+          "a": "We use official tools and approved integrations, and keep activity natural, so it stays within each platform’s rules."
+        },
+        {
+          "q": "Can I still reply myself?",
+          "a": "Of course. Automation handles the routine, and you can jump into any conversation."
+        },
+        {
+          "q": "Does this replace social media marketing?",
+          "a": "No. Automation saves time; you still need good content. Many clients combine the two."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More ai automation services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#automation"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/services/social-media-marketing",
+          "linkLabel": "Explore service",
+          "text": "Profiles and posts that build trust and give people a reason to get in touch.",
+          "items": [
+            "Instagram, Facebook and LinkedIn",
+            "Monthly content plans"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        },
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which platforms can you automate?",
+      "a": "Mainly Instagram and Facebook, plus scheduling for other platforms. We’ll check what’s possible for your accounts."
+    },
+    {
+      "q": "Will automation hurt my account?",
+      "a": "We use official tools and approved integrations, and keep activity natural, so it stays within each platform’s rules."
+    },
+    {
+      "q": "Can I still reply myself?",
+      "a": "Of course. Automation handles the routine, and you can jump into any conversation."
+    },
+    {
+      "q": "Does this replace social media marketing?",
+      "a": "No. Automation saves time; you still need good content. Many clients combine the two."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/locations",
+    "/services/social-media-marketing",
+    "/services/crm-automation",
+    "/about",
+    "/#verdexo-results",
+    "/services#automation",
+    "/services/whatsapp-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__social-media-automation.html"
+}

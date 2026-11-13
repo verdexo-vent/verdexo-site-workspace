@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/hyderabad/website-development",
+  "path": "/locations/hyderabad/website-development",
+  "slug": "locations__hyderabad__website-development",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Website Development for Hyderabad Businesses | Verdexo",
+  "metaDescription": "Websites for Hyderabad businesses: hospital and clinic sites, B2B and pharma supplier sites, Telugu pages and fast enquiry buttons.",
+  "canonical": "https://verdexoventures.com/locations/hyderabad/website-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development for Hyderabad Businesses | Verdexo",
+  "ogDescription": "Websites for Hyderabad businesses: hospital and clinic sites, B2B and pharma supplier sites, Telugu pages and fast enquiry buttons.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/website-development#webpage",
+          "url": "https://verdexoventures.com/locations/hyderabad/website-development",
+          "name": "Website Development for Hyderabad Businesses | Verdexo",
+          "description": "Websites for Hyderabad businesses: hospital and clinic sites, B2B and pharma supplier sites, Telugu pages and fast enquiry buttons.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/website-development#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/website-development#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad",
+              "item": "https://verdexoventures.com/locations/hyderabad"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/locations/hyderabad/website-development"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/hyderabad/website-development#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/hyderabad/website-development#service",
+          "name": "Website development in Hyderabad",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/locations/hyderabad/website-development",
+          "description": "Websites for Hyderabad businesses: hospital and clinic sites, B2B and pharma supplier sites, Telugu pages and fast enquiry buttons.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Telangana"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/website-development#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you build a site for overseas buyers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We focus on clear specs, certifications and a simple quote process, and make sure it loads quickly abroad."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should a hospital site list prices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Where possible, at least ranges. Patients travelling from other states value an idea of cost before they come."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can we have Telugu pages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, written properly, with an easy switch between Telugu and English."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer maintenance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can keep the site updated, secure and backed up after launch."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Hyderabad",
+      "href": "/locations/hyderabad"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development in Hyderabad",
+      "level": 1,
+      "eyebrow": "Hyderabad",
+      "id": "hero",
+      "paragraphs": [
+        "Websites that earn trust quickly, whether you’re a hospital welcoming patients from other states or a supplier selling to manufacturers."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Two kinds of visitors, both checking credibility",
+      "level": 2,
+      "eyebrow": "Website development in Hyderabad",
+      "paragraphs": [
+        "Hospitals and clinics in Hyderabad are often judged online by people who’ve never visited the city. Clear information about doctors, treatments, costs, travel and stay helps them decide to come.",
+        "B2B companies, including pharma, packaging and engineering suppliers, are judged by purchase managers and overseas buyers who want product details, certifications and a quick way to request a quote.",
+        "Both need the same basics: fast pages, real photos, clear contact options and, where it helps, Telugu or Hindi pages for local visitors.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Hyderabad",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Doctor and department pages",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Each specialist’s qualifications, OPD days and languages spoken."
+        },
+        {
+          "title": "Visiting-patient guide",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Airport and station directions, nearby stays and what documents to bring."
+        },
+        {
+          "title": "Compliance-ready B2B pages",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "WHO-GMP, ISO or FDA details shown where pharma buyers expect them."
+        },
+        {
+          "title": "Telugu and Urdu options",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Pages for local visitors who would rather read in their own language."
+        },
+        {
+          "title": "Appointment and quote forms",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "A booking form for patients, a sample-request form for buyers."
+        },
+        {
+          "title": "Search-ready from launch",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Medical and product schema, page titles and a sitemap in place."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A site for a pharma packaging supplier in Jeedimetla",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Blister foils, cartons and labels each get a page with sizes, materials and minimum order quantities, next to the plant’s GMP and ISO certificates. A sample-request form asks for the drug type and pack size, so the sales team can reply with something useful the same day. A short video tour of the clean room answers the question pharma buyers always ask: can we see where it’s made?",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can you build a site for overseas buyers?",
+          "a": "Yes. We focus on clear specs, certifications and a simple quote process, and make sure it loads quickly abroad."
+        },
+        {
+          "q": "Should a hospital site list prices?",
+          "a": "Where possible, at least ranges. Patients travelling from other states value an idea of cost before they come."
+        },
+        {
+          "q": "Can we have Telugu pages?",
+          "a": "Yes, written properly, with an easy switch between Telugu and English."
+        },
+        {
+          "q": "Do you offer maintenance?",
+          "a": "Yes. We can keep the site updated, secure and backed up after launch."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Hyderabad",
+      "level": 2,
+      "eyebrow": "More in Hyderabad",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Hyderabad.",
+        "Websites in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/google-ads",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Campaigns that know which Hyderabad they’re talking to, the IT corridor or the old city, and can reach customers from other towns and states too."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/seo",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Get found by people nearby and by those travelling to Hyderabad for treatment, training or business, on Google, Maps and AI tools."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/social-media-marketing",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Content that tastes like Hyderabad: food, festivals and Telugu or Urdu flavour, planned to turn followers into orders and bookings."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/ai-automation",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Reply to every patient and customer in seconds, in Telugu, Urdu, Hindi or English, and book appointments without tying up your front desk."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Hyderabad",
+          "href": "/locations/hyderabad"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you build a site for overseas buyers?",
+      "a": "Yes. We focus on clear specs, certifications and a simple quote process, and make sure it loads quickly abroad."
+    },
+    {
+      "q": "Should a hospital site list prices?",
+      "a": "Where possible, at least ranges. Patients travelling from other states value an idea of cost before they come."
+    },
+    {
+      "q": "Can we have Telugu pages?",
+      "a": "Yes, written properly, with an easy switch between Telugu and English."
+    },
+    {
+      "q": "Do you offer maintenance?",
+      "a": "Yes. We can keep the site updated, secure and backed up after launch."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/hyderabad",
+    "/services/website-development",
+    "/locations/hyderabad/google-ads",
+    "/locations/hyderabad/seo",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/hyderabad/ai-automation",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__hyderabad__website-development.html"
+}

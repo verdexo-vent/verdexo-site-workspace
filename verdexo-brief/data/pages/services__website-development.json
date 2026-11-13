@@ -1,0 +1,468 @@
+{
+  "url": "https://verdexoventures.com/services/website-development",
+  "path": "/services/website-development",
+  "slug": "services__website-development",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Website Development for Businesses | Verdexo",
+  "metaDescription": "Fast, mobile-friendly business websites and landing pages built to turn visitors into calls, WhatsApp chats and bookings.",
+  "canonical": "https://verdexoventures.com/services/website-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development for Businesses | Verdexo",
+  "ogDescription": "Fast, mobile-friendly business websites and landing pages built to turn visitors into calls, WhatsApp chats and bookings.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/website-development#service",
+          "name": "Website development",
+          "description": "Fast, mobile-friendly business websites and landing pages built to turn visitors into calls, WhatsApp chats and bookings.",
+          "url": "https://verdexoventures.com/services/website-development",
+          "serviceType": "Website development",
+          "category": "Digital marketing",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Website development",
+              "item": "https://verdexoventures.com/services/website-development"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will my website work on phones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We design for phones first, since that’s where most visitors are."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you redesign my existing site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can rebuild it or improve what’s there, depending on what makes more sense for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I be able to update it myself?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We’ll set it up so you can change the basics, and we’re around if you need help with bigger changes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle hosting and domains?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can help you set them up and connect everything, or work with what you already have."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Website development"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "A website built to bring you enquiries.",
+      "level": 1,
+      "eyebrow": "Digital marketing",
+      "id": "hero",
+      "paragraphs": [
+        "We design and build fast, mobile-friendly websites and landing pages that explain what you do clearly and make it easy to get in touch."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Most visitors decide in seconds.",
+      "level": 2,
+      "eyebrow": "Website development",
+      "paragraphs": [
+        "If your site is slow, hard to use on a phone or unclear about what you offer, people leave and try the next result. All the money spent bringing them there is wasted.",
+        "We build websites with that in mind: quick to load, easy to read, and with a clear way to call, chat on WhatsApp or book at every step.",
+        "Website development in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Business websites and landing pages",
+            "Mobile-first design",
+            "Speed and SEO built in",
+            "Contact forms, WhatsApp and booking"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "chat on WhatsApp",
+          "href": "/services/whatsapp-automation"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Planning",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Pages, structure and the actions you want visitors to take, agreed up front."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "A clean layout that fits your brand and looks right on every screen."
+        },
+        {
+          "title": "Development",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Built to load fast and work smoothly on phones, tablets and laptops."
+        },
+        {
+          "title": "Copy and content",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Clear words and images, written or polished by us if you need it."
+        },
+        {
+          "title": "SEO setup",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Titles, descriptions, sitemaps and structured data in place from day one."
+        },
+        {
+          "title": "Enquiry tools",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Contact forms, click-to-call, WhatsApp buttons and booking links that actually work."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn what the site needs to do and who it’s for."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "Page designs shared with you for feedback before we build."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We develop, add content and test on real devices."
+        },
+        {
+          "title": "Launch",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "Final checks, go live, and a walkthrough of how to manage it."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Will my website work on phones?",
+          "a": "Yes. We design for phones first, since that’s where most visitors are."
+        },
+        {
+          "q": "Can you redesign my existing site?",
+          "a": "Yes. We can rebuild it or improve what’s there, depending on what makes more sense for you."
+        },
+        {
+          "q": "Will I be able to update it myself?",
+          "a": "We’ll set it up so you can change the basics, and we’re around if you need help with bigger changes."
+        },
+        {
+          "q": "Do you handle hosting and domains?",
+          "a": "We can help you set them up and connect everything, or work with what you already have."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More digital marketing services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#marketing"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Search engine optimisation (SEO)",
+          "titleTag": "h3",
+          "link": "/services/seo",
+          "linkLabel": "Explore service",
+          "text": "Show up on Google and in AI answers when people search for what you do.",
+          "items": [
+            "Technical SEO and site speed",
+            "Local SEO and Google Business Profile"
+          ]
+        },
+        {
+          "title": "Content creation and copywriting",
+          "titleTag": "h3",
+          "link": "/services/copywriting",
+          "linkLabel": "Explore service",
+          "text": "Words for your website, ads and posts that make people want to reply.",
+          "items": [
+            "Website and landing page copy",
+            "Ad headlines and descriptions"
+          ]
+        },
+        {
+          "title": "AI chatbots",
+          "titleTag": "h3",
+          "link": "/services/ai-chatbots",
+          "linkLabel": "Explore service",
+          "text": "A chatbot on your website that answers questions and captures leads 24/7.",
+          "items": [
+            "Trained on your own information",
+            "Lead capture and booking"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will my website work on phones?",
+      "a": "Yes. We design for phones first, since that’s where most visitors are."
+    },
+    {
+      "q": "Can you redesign my existing site?",
+      "a": "Yes. We can rebuild it or improve what’s there, depending on what makes more sense for you."
+    },
+    {
+      "q": "Will I be able to update it myself?",
+      "a": "We’ll set it up so you can change the basics, and we’re around if you need help with bigger changes."
+    },
+    {
+      "q": "Do you handle hosting and domains?",
+      "a": "We can help you set them up and connect everything, or work with what you already have."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/whatsapp-automation",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development",
+    "/services/copywriting",
+    "/services/seo",
+    "/about",
+    "/#verdexo-results",
+    "/services#marketing",
+    "/services/ai-chatbots"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__website-development.html"
+}

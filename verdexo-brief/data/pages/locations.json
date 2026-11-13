@@ -1,0 +1,436 @@
+{
+  "url": "https://verdexoventures.com/locations",
+  "path": "/locations",
+  "slug": "locations",
+  "type": "Main pages",
+  "template": "static-vx",
+  "title": "Locations | Verdexo Digital Marketing Agency, Kolkata",
+  "metaDescription": "Verdexo works from Kolkata with businesses across India and Australia. See our office, the cities we cover and the local services we offer.",
+  "canonical": "https://verdexoventures.com/locations",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Locations | Verdexo Digital Marketing Agency, Kolkata",
+  "ogDescription": "Verdexo works from Kolkata with businesses across India and Australia. See our office, the cities we cover and the local services we offer.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://verdexoventures.com/locations#webpage",
+          "url": "https://verdexoventures.com/locations",
+          "name": "Locations",
+          "description": "Verdexo works from Kolkata with businesses across India and Australia. See our office, the cities we cover and the local services we offer.",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "hasPart": [
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Kolkata",
+              "url": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Bengaluru",
+              "url": "https://verdexoventures.com/digital-marketing-agency-bangalore"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Delhi NCR",
+              "url": "https://verdexoventures.com/digital-marketing-agency-delhi"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Mumbai",
+              "url": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Hyderabad",
+              "url": "https://verdexoventures.com/locations/hyderabad"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Pune",
+              "url": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "WebPage",
+              "name": "Digital marketing in Chennai",
+              "url": "https://verdexoventures.com/locations/chennai"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Where we work",
+      "level": 1,
+      "eyebrow": "Locations",
+      "id": "hero",
+      "paragraphs": [
+        "Our office is in Kolkata, near Esplanade. From here we run campaigns for businesses across India and in Australia, in English and every major Indian language."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Kolkata office, clients across India and Australia",
+      "level": 2,
+      "eyebrow": "Our base",
+      "paragraphs": [
+        "Most of our work happens over calls, WhatsApp and shared dashboards, so where you are matters less than who your customers are. Where we know a city well, we give it a page of its own with what works there.",
+        "You don’t need to be near us to work with us, but if you’re in Kolkata you’re welcome to drop by the office."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Many owners still like to meet their digital marketing company in Kolkata face to face. We’re on Grant Lane in Bow Barracks, close to Esplanade and Bowbazar, near Esplanade and Chandni Chowk metro. Call or WhatsApp before you come.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Pick your city",
+      "level": 2,
+      "eyebrow": "City pages",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Kolkata",
+          "titleTag": "h3",
+          "link": "/digital-marketing-agency-kolkata",
+          "linkLabel": "Digital marketing in Kolkata",
+          "eyebrow": "Head office",
+          "text": "Our home city and head office. Ads, SEO, video and AI follow-up for Kolkata businesses.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Bengaluru",
+          "titleTag": "h3",
+          "link": "/digital-marketing-agency-bangalore",
+          "linkLabel": "Digital marketing in Bengaluru",
+          "text": "Startups, clinics, cafés and real estate. Ads, SEO and automation in English and Kannada.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Delhi NCR",
+          "titleTag": "h3",
+          "link": "/digital-marketing-agency-delhi",
+          "linkLabel": "Digital marketing in Delhi NCR",
+          "text": "Delhi, Gurugram, Noida and beyond. Hindi and Hinglish campaigns for a very competitive market.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Mumbai",
+          "titleTag": "h3",
+          "link": "/locations/mumbai",
+          "linkLabel": "Digital marketing in Mumbai",
+          "text": "Mumbai, Thane and Navi Mumbai. Hyper-local ads and reels for a city that’s always on the move.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Hyderabad",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad",
+          "linkLabel": "Digital marketing in Hyderabad",
+          "text": "Hospitals, IT firms, food and real estate. Campaigns in Telugu, Urdu, Hindi and English.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Pune",
+          "titleTag": "h3",
+          "link": "/locations/pune",
+          "linkLabel": "Digital marketing in Pune",
+          "text": "Education, IT, manufacturing and cafés. Campaigns in English, Marathi and Hindi.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        },
+        {
+          "title": "Chennai",
+          "titleTag": "h3",
+          "link": "/locations/chennai",
+          "linkLabel": "Digital marketing in Chennai",
+          "text": "Hospitals, textiles, manufacturing and IT. Tamil-first campaigns that feel local.",
+          "items": [
+            "Google & Meta ads",
+            "SEO & local search",
+            "Social media"
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Digital marketing in Kolkata, area by area",
+      "level": 2,
+      "eyebrow": "Kolkata neighbourhoods",
+      "paragraphs": [
+        "Pages for the parts of Kolkata where we know the businesses best, from the lanes around our office to Salt Lake and New Town."
+      ],
+      "lists": [
+        [
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          {
+            "text": "Park Street",
+            "href": "/digital-marketing-agency-park-street"
+          },
+          {
+            "text": "Gariahat",
+            "href": "/digital-marketing-agency-gariahat"
+          },
+          {
+            "text": "Ballygunge",
+            "href": "/digital-marketing-agency-ballygunge"
+          },
+          {
+            "text": "Salt Lake Sector V",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "New Town",
+            "href": "/digital-marketing-agency-new-town"
+          },
+          {
+            "text": "Howrah",
+            "href": "/digital-marketing-agency-howrah"
+          },
+          {
+            "text": "Hatibagan",
+            "href": "/digital-marketing-agency-hatibagan"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "And businesses in these places too",
+      "level": 2,
+      "eyebrow": "Also working with",
+      "paragraphs": [
+        "We already work with businesses in these places, remotely. Pages for them are on the way. Your city not here? We can still help."
+      ],
+      "lists": [
+        [
+          "Ahmedabad",
+          "Jaipur",
+          "Lucknow",
+          "Bhubaneswar",
+          "Guwahati",
+          "Siliguri",
+          "Sydney",
+          "Melbourne",
+          "Brisbane",
+          "Perth"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All 15 services",
+          "eyebrow": "What we do",
+          "href": "/services"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "Book a discovery call",
+          "eyebrow": "Talk to us",
+          "href": "/contact"
+        }
+      ]
+    }
+  ],
+  "faqs": [],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/digital-marketing-agency-kolkata",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/mumbai",
+    "/locations/hyderabad",
+    "/locations/pune",
+    "/locations/chennai",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-park-street",
+    "/digital-marketing-agency-gariahat",
+    "/digital-marketing-agency-ballygunge",
+    "/digital-marketing-agency-salt-lake",
+    "/digital-marketing-agency-new-town",
+    "/digital-marketing-agency-howrah",
+    "/digital-marketing-agency-hatibagan",
+    "/services",
+    "/about"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations.html"
+}

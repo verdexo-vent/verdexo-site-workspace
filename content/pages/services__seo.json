@@ -1,0 +1,472 @@
+{
+  "url": "https://verdexoventures.com/services/seo",
+  "path": "/services/seo",
+  "slug": "services__seo",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "SEO Services & AI Search (GEO) | Verdexo",
+  "metaDescription": "SEO that helps customers find you on Google, Google Maps and in AI tools like ChatGPT. Technical fixes, local SEO, content and GEO.",
+  "canonical": "https://verdexoventures.com/services/seo",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "SEO Services & AI Search (GEO) | Verdexo",
+  "ogDescription": "SEO that helps customers find you on Google, Google Maps and in AI tools like ChatGPT. Technical fixes, local SEO, content and GEO.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/seo#service",
+          "name": "Search engine optimisation (SEO)",
+          "description": "SEO that helps customers find you on Google, Google Maps and in AI tools like ChatGPT. Technical fixes, local SEO, content and GEO.",
+          "url": "https://verdexoventures.com/services/seo",
+          "serviceType": "Search engine optimisation (SEO)",
+          "category": "Digital marketing",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Search engine optimisation (SEO)",
+              "item": "https://verdexoventures.com/services/seo"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long does SEO take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "SEO builds up over months, not days. Technical fixes can help sooner, but new content and authority take time to show. We’ll be honest about what to expect for your market."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is GEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "GEO (generative engine optimisation) is the work of getting your business mentioned when people ask AI tools like ChatGPT or Gemini for recommendations. It overlaps a lot with good SEO."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you do local SEO?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For businesses that serve a city or area, your Google Business Profile, reviews and local listings are often the quickest wins."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you guarantee a number one ranking?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No, and anyone who does is guessing. Google decides rankings. What we can do is fix what’s holding you back and keep improving the things that are proven to help."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Search engine optimisation (SEO)"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Be the business people find first.",
+      "level": 1,
+      "eyebrow": "Digital marketing",
+      "id": "hero",
+      "paragraphs": [
+        "We help you show up on Google, Google Maps and in AI answers from tools like ChatGPT and Gemini, for the searches that lead to customers."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "If they can’t find you, they’ll find someone else.",
+      "level": 2,
+      "eyebrow": "Search engine optimisation (SEO)",
+      "paragraphs": [
+        "Most people check Google, and more and more ask an AI tool, before they pick a clinic, a lawyer or a supplier. If your business doesn’t come up, a better-looking competitor does.",
+        "Good SEO isn’t about tricks. It’s a website that loads fast and makes sense to search engines, pages that answer real questions, and enough trusted mentions around the web that Google and AI tools are happy to recommend you.",
+        "SEO and local search in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Technical SEO and site speed",
+            "Local SEO and Google Business Profile",
+            "Content that answers real questions",
+            "GEO for AI search tools"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "a website that loads fast",
+          "href": "/services/website-development"
+        },
+        {
+          "text": "pages that answer real questions",
+          "href": "/services/content-writing"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/seo-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/seo-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/seo-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/seo"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/seo"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/seo"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/seo"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO audit",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "A clear list of what’s holding your site back, in order of what matters most."
+        },
+        {
+          "title": "Technical fixes",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Speed, mobile layout, indexing, structured data and the other things search engines check."
+        },
+        {
+          "title": "Keyword research",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "The searches your customers actually type, not just the ones with the biggest numbers."
+        },
+        {
+          "title": "Local SEO",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Google Business Profile, reviews and listings, so you show up on Maps for nearby searches."
+        },
+        {
+          "title": "Content",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "New and improved pages that answer the questions people ask before they buy."
+        },
+        {
+          "title": "GEO (AI search)",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Clear answers and trusted signals that help AI tools find, understand and mention your business."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Audit",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We check your site, your rankings and your competitors, and show you what we found."
+        },
+        {
+          "title": "Priorities",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We agree what to fix and build first, based on what’s most likely to bring customers."
+        },
+        {
+          "title": "Fix and build",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "Technical fixes, page improvements, new content and local listings, done in order."
+        },
+        {
+          "title": "Track",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "Rankings, traffic and enquiries from search, reported in plain language."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How long does SEO take?",
+          "a": "SEO builds up over months, not days. Technical fixes can help sooner, but new content and authority take time to show. We’ll be honest about what to expect for your market."
+        },
+        {
+          "q": "What is GEO?",
+          "a": "GEO (generative engine optimisation) is the work of getting your business mentioned when people ask AI tools like ChatGPT or Gemini for recommendations. It overlaps a lot with good SEO."
+        },
+        {
+          "q": "Do you do local SEO?",
+          "a": "Yes. For businesses that serve a city or area, your Google Business Profile, reviews and local listings are often the quickest wins."
+        },
+        {
+          "q": "Can you guarantee a number one ranking?",
+          "a": "No, and anyone who does is guessing. Google decides rankings. What we can do is fix what’s holding you back and keep improving the things that are proven to help."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More digital marketing services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#marketing"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Performance marketing (PPC)",
+          "titleTag": "h3",
+          "link": "/services/performance-marketing",
+          "linkLabel": "Explore service",
+          "text": "Google and Meta ads set up to bring in calls, WhatsApp chats and bookings.",
+          "items": [
+            "Google Search, Performance Max and YouTube ads",
+            "Meta ads on Facebook and Instagram"
+          ]
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/services/website-development",
+          "linkLabel": "Explore service",
+          "text": "Fast, mobile-friendly websites built to turn visits into enquiries.",
+          "items": [
+            "Business websites and landing pages",
+            "Mobile-first design"
+          ]
+        },
+        {
+          "title": "Content creation and copywriting",
+          "titleTag": "h3",
+          "link": "/services/copywriting",
+          "linkLabel": "Explore service",
+          "text": "Words for your website, ads and posts that make people want to reply.",
+          "items": [
+            "Website and landing page copy",
+            "Ad headlines and descriptions"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does SEO take?",
+      "a": "SEO builds up over months, not days. Technical fixes can help sooner, but new content and authority take time to show. We’ll be honest about what to expect for your market."
+    },
+    {
+      "q": "What is GEO?",
+      "a": "GEO (generative engine optimisation) is the work of getting your business mentioned when people ask AI tools like ChatGPT or Gemini for recommendations. It overlaps a lot with good SEO."
+    },
+    {
+      "q": "Do you do local SEO?",
+      "a": "Yes. For businesses that serve a city or area, your Google Business Profile, reviews and local listings are often the quickest wins."
+    },
+    {
+      "q": "Can you guarantee a number one ranking?",
+      "a": "No, and anyone who does is guessing. Google decides rankings. What we can do is fix what’s holding you back and keep improving the things that are proven to help."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/website-development",
+    "/services/content-writing",
+    "/seo-company-kolkata",
+    "/seo-company-bangalore",
+    "/seo-company-delhi",
+    "/locations/mumbai/seo",
+    "/locations/hyderabad/seo",
+    "/locations/pune/seo",
+    "/locations/chennai/seo",
+    "/about",
+    "/#verdexo-results",
+    "/services#marketing",
+    "/services/performance-marketing",
+    "/services/copywriting"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__seo.html"
+}

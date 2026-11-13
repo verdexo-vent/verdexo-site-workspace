@@ -1,0 +1,3 @@
+(() => { const want = ["glass-shadow-effect", "border-gradient", "book-call-button", "animate-marquee", "scrollbar-none", "::selection", "testimonial-stack", "heartSticker", "photoShade", "photoLabel", "playMark", "arrowButton", "dragHint", "stage", "intake"]; const out = [];
+  for (const sh of document.styleSheets) { let rs; try { rs = sh.cssRules; } catch { continue; } const walk = (rs) => { for (const r of rs) { const t = r.cssText || ""; if (want.some((w) => (r.selectorText || "").includes(w))) out.push(t.replace(/\s+/g, " ").slice(0, 700)); if (r.cssRules) walk(r.cssRules); } }; walk(rs); }
+  return out.join("\n"); })()

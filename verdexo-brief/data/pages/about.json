@@ -1,0 +1,457 @@
+{
+  "url": "https://verdexoventures.com/about",
+  "path": "/about",
+  "slug": "about",
+  "type": "Main pages",
+  "template": "static-vx",
+  "title": "About Verdexo | Digital Marketing & AI Automation Team",
+  "metaDescription": "Meet the team behind Verdexo, a digital marketing and AI automation agency for Google and Meta ads, short-form video and AI receptionists.",
+  "canonical": "https://verdexoventures.com/about",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "About Verdexo | Digital Marketing & AI Automation Team",
+  "ogDescription": "Meet the team behind Verdexo, a digital marketing and AI automation agency for Google and Meta ads, short-form video and AI receptionists.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "AboutPage",
+          "@id": "https://verdexoventures.com/about#webpage",
+          "url": "https://verdexoventures.com/about",
+          "name": "About Verdexo",
+          "description": "Meet the team behind Verdexo, a digital marketing and AI automation agency for Google and Meta ads, short-form video and AI receptionists.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://verdexoventures.com/#website"
+          },
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "mainEntity": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/about#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://verdexoventures.com/media/brand/og-image.jpg",
+            "width": 1200,
+            "height": 630
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://verdexoventures.com/about#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About",
+              "item": "https://verdexoventures.com/about"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://verdexoventures.com/#website",
+          "url": "https://verdexoventures.com/",
+          "name": "Verdexo Ventures",
+          "publisher": {
+            "@id": "https://verdexoventures.com/#organization"
+          }
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ],
+          "employee": [
+            {
+              "@id": "https://verdexoventures.com/about#ceo"
+            },
+            {
+              "@id": "https://verdexoventures.com/about#cmo"
+            },
+            {
+              "@id": "https://verdexoventures.com/about#cto"
+            }
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://verdexoventures.com/about#ceo",
+          "name": "Taranveer Singh Bagga",
+          "jobTitle": "Chief Executive Officer",
+          "image": "https://verdexoventures.com/media/team/ceo.jpg",
+          "worksFor": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "url": "https://verdexoventures.com/about"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://verdexoventures.com/about#cmo",
+          "name": "Tejas Singh",
+          "jobTitle": "Chief Marketing Officer",
+          "image": "https://verdexoventures.com/media/team/cmo.jpg",
+          "worksFor": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "url": "https://verdexoventures.com/about"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://verdexoventures.com/about#cto",
+          "name": "Jaskirat Singh Bagga",
+          "jobTitle": "Chief Technology Officer",
+          "image": "https://verdexoventures.com/media/team/cto.jpg",
+          "worksFor": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "url": "https://verdexoventures.com/about"
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": null,
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "The team behind your next enquiry.",
+      "level": 1,
+      "eyebrow": "About Verdexo",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing and AI automation agency. We run Google and Meta ads, make short-form videos and build the AI tools that reply to your leads, for businesses in India and Australia."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Explore Services",
+          "href": "/services"
+        },
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        }
+      ],
+      "inlineLinks": [
+        {
+          "text": "digital marketing and AI automation agency",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "One question behind every campaign.",
+      "level": 2,
+      "eyebrow": "Who we are",
+      "paragraphs": [
+        "Did more people get in touch? That's the question behind everything we do. Likes and views are nice to see, but they don't pay your bills. Calls, WhatsApp chats and bookings do.",
+        "So we look after the whole path a customer takes. Ads that put you in front of the right people. Videos that make them stop scrolling. A website that makes it easy to reach you. And automation that answers them quickly, even when you're busy with other clients.",
+        "Having all of that under one roof means nothing gets lost between agencies, and you have one team to call when you want to know how things are going."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Ads that put you in front of the right people",
+          "href": "/services/performance-marketing"
+        },
+        {
+          "text": "Videos that make them stop scrolling",
+          "href": "/services/video-editing"
+        },
+        {
+          "text": "A website that makes it easy to reach you",
+          "href": "/services/website-development"
+        },
+        {
+          "text": "automation that answers them quickly",
+          "href": "/services/whatsapp-automation"
+        }
+      ],
+      "quotes": [
+        {
+          "text": "We'd rather tell you honestly that something isn't working than send you a report that hides it.",
+          "cite": "How we run every account"
+        }
+      ]
+    },
+    {
+      "heading": "How we like to work",
+      "level": 2,
+      "eyebrow": "What we believe",
+      "paragraphs": [
+        "A few things we hold ourselves to, whether it's a one-off project or a long partnership."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Plain talk",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "No jargon on calls or in reports. If a campaign isn't working, you'll hear it from us first, along with what we're changing."
+        },
+        {
+          "title": "One plan, not five",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Your ads, videos, website and automation are planned together, so each one helps the others do their job."
+        },
+        {
+          "title": "Proof you can check",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "We share real numbers from real ad dashboards. Client names stay private. The results don't."
+        },
+        {
+          "title": "Fit comes first",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "If we're not the right partner for what you need, we'll say so on the first call and point you somewhere better."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Four things, done properly",
+      "level": 2,
+      "eyebrow": "What we do",
+      "paragraphs": [
+        "Pick one, or let us run all four as a single plan."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google & Meta ads",
+          "titleTag": "h3",
+          "link": "/services/performance-marketing",
+          "text": "Campaigns set up to bring in calls, WhatsApp chats and bookings, with spend you can see."
+        },
+        {
+          "title": "Short-form video",
+          "titleTag": "h3",
+          "link": "/services/video-editing",
+          "text": "Reels, Shorts and AI avatar videos built from what you already know, edited to hold attention."
+        },
+        {
+          "title": "AI receptionist & WhatsApp",
+          "titleTag": "h3",
+          "link": "/services/ai-customer-support",
+          "text": "Answers questions and books appointments around the clock, then follows up for you."
+        },
+        {
+          "title": "Websites, SEO & GEO",
+          "titleTag": "h3",
+          "link": "/services/seo",
+          "text": "Fast sites built to convert, and the work that helps Google and AI tools recommend you."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A few numbers from client dashboards",
+      "level": 2,
+      "eyebrow": "Recent results",
+      "paragraphs": [
+        "All figures are taken from client Google Ads and Meta Ads dashboards. See the screenshots."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See the screenshots",
+          "href": "/#verdexo-results"
+        }
+      ],
+      "stats": [
+        {
+          "value": "34.5K",
+          "label": "conversions from a single Google Ads account, April to August 2026"
+        },
+        {
+          "value": "628",
+          "label": "WhatsApp chats from Meta ads for a local business, at ₹86.74 each"
+        },
+        {
+          "value": "13.4M",
+          "label": "impressions on one account between June 2025 and February 2026"
+        },
+        {
+          "value": "2",
+          "label": "countries we run campaigns in: India and Australia"
+        }
+      ]
+    },
+    {
+      "heading": "The people you'll work with",
+      "level": 2,
+      "eyebrow": "Leadership",
+      "id": "team",
+      "paragraphs": [
+        "Want to talk to one of us directly? Book a discovery call, or visit us at 7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012 (directions). See our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Taranveer Singh Bagga",
+          "titleTag": "h3",
+          "images": [
+            {
+              "src": "/media/team/ceo.jpg",
+              "alt": "Taranveer Singh Bagga, CEO of Verdexo"
+            }
+          ],
+          "eyebrow": "Chief Executive Officer",
+          "text": ""
+        },
+        {
+          "title": "Tejas Singh",
+          "titleTag": "h3",
+          "images": [
+            {
+              "src": "/media/team/cmo.jpg",
+              "alt": "Tejas Singh, CMO of Verdexo"
+            }
+          ],
+          "eyebrow": "Chief Marketing Officer",
+          "text": ""
+        },
+        {
+          "title": "Jaskirat Singh Bagga",
+          "titleTag": "h3",
+          "images": [
+            {
+              "src": "/media/team/cto.jpg",
+              "alt": "Jaskirat Singh Bagga, CTO of Verdexo"
+            }
+          ],
+          "eyebrow": "Chief Technology Officer",
+          "text": ""
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "text": "directions",
+          "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+        },
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    }
+  ],
+  "faqs": [],
+  "stats": [
+    {
+      "value": "34.5K",
+      "label": "conversions from a single Google Ads account, April to August 2026"
+    },
+    {
+      "value": "628",
+      "label": "WhatsApp chats from Meta ads for a local business, at ₹86.74 each"
+    },
+    {
+      "value": "13.4M",
+      "label": "impressions on one account between June 2025 and February 2026"
+    },
+    {
+      "value": "2",
+      "label": "countries we run campaigns in: India and Australia"
+    }
+  ],
+  "internalLinks": [
+    "/services",
+    "/contact",
+    "/services/performance-marketing",
+    "/services/video-editing",
+    "/services/website-development",
+    "/services/whatsapp-automation",
+    "/#verdexo-results",
+    "/services/ai-customer-support",
+    "/services/seo",
+    "/digital-marketing-agency-kolkata"
+  ],
+  "images": [
+    {
+      "src": "/media/team/ceo.jpg",
+      "alt": "Taranveer Singh Bagga, CEO of Verdexo"
+    },
+    {
+      "src": "/media/team/cmo.jpg",
+      "alt": "Tejas Singh, CMO of Verdexo"
+    },
+    {
+      "src": "/media/team/cto.jpg",
+      "alt": "Jaskirat Singh Bagga, CTO of Verdexo"
+    }
+  ],
+  "videos": [],
+  "source": "raw/rendered/about.html"
+}

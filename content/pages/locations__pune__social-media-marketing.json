@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/pune/social-media-marketing",
+  "path": "/locations/pune/social-media-marketing",
+  "slug": "locations__pune__social-media-marketing",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency for Pune | Verdexo",
+  "metaDescription": "Instagram and Facebook marketing for Pune: student-focused reels, café and fitness content, Ganeshotsav plans and Marathi or English captions.",
+  "canonical": "https://verdexoventures.com/locations/pune/social-media-marketing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency for Pune | Verdexo",
+  "ogDescription": "Instagram and Facebook marketing for Pune: student-focused reels, café and fitness content, Ganeshotsav plans and Marathi or English captions.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#webpage",
+          "url": "https://verdexoventures.com/locations/pune/social-media-marketing",
+          "name": "Social Media Marketing Agency for Pune | Verdexo",
+          "description": "Instagram and Facebook marketing for Pune: student-focused reels, café and fitness content, Ganeshotsav plans and Marathi or English captions.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Social media",
+              "item": "https://verdexoventures.com/locations/pune/social-media-marketing"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#service",
+          "name": "Social media marketing in Pune",
+          "serviceType": "Social media marketing",
+          "url": "https://verdexoventures.com/locations/pune/social-media-marketing",
+          "description": "Instagram and Facebook marketing for Pune: student-focused reels, café and fitness content, Ganeshotsav plans and Marathi or English captions.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Social media marketing",
+            "url": "https://verdexoventures.com/services/social-media-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune/social-media-marketing#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do we reach new students each year?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "With campaigns timed for June to August, aimed at the areas around colleges and new arrivals in the city."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we post in Marathi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For local families and neighbourhood audiences, sometimes. For students and IT professionals, English usually works better."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How should we handle Ganeshotsav?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Join in genuinely, or stay quiet. Generic festival posts don’t do much; local, respectful content does."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do trial offers work on social media?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, especially for gyms, studios and classes. We set them up with WhatsApp booking so they’re easy to claim."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune",
+      "href": "/locations/pune"
+    },
+    {
+      "label": "Social media"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media marketing in Pune",
+      "level": 1,
+      "eyebrow": "Pune",
+      "id": "hero",
+      "paragraphs": [
+        "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "A young city that changes every year",
+      "level": 2,
+      "eyebrow": "Social media marketing in Pune",
+      "paragraphs": [
+        "With so many students and young professionals, Pune’s audience is young, online and constantly changing. Every academic year brings thousands of new people who don’t yet know where to eat, train or study.",
+        "Cafés in Koregaon Park and on FC Road, gyms in Baner and studios in Viman Nagar live on Instagram. Reels showing the space, the people and the vibe work far better than polished graphics.",
+        "Ganeshotsav is the big local moment. The city slows down for ten days, and content that respects and joins in the festival goes a long way. Diwali and the start of each college year matter too.",
+        "The full service, wherever you are: Social media marketing."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Pune",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "New-student campaigns",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Content and offers aimed at people new to the city each year."
+        },
+        {
+          "title": "Reels of your space",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Short videos that show the place, the people and the vibe."
+        },
+        {
+          "title": "Pune creators",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Local food, fitness and student creators matched to your audience."
+        },
+        {
+          "title": "Ganeshotsav plans",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Respectful, local content planned well ahead of the festival."
+        },
+        {
+          "title": "Marathi or English captions",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Whichever your audience responds to, tested."
+        },
+        {
+          "title": "Enquiries in DMs",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Quick replies on price, timings and trial classes."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A month for a fitness studio in Baner",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Three reels a week: a short class clip, a member’s progress story and a trainer’s tip for desk workers. Stories with the week’s schedule and a free-trial link on WhatsApp. One collaboration with a Pune fitness creator. A small boost to people within a few kilometres of Baner and Balewadi, aimed at IT professionals in the evening.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How do we reach new students each year?",
+          "a": "With campaigns timed for June to August, aimed at the areas around colleges and new arrivals in the city."
+        },
+        {
+          "q": "Should we post in Marathi?",
+          "a": "For local families and neighbourhood audiences, sometimes. For students and IT professionals, English usually works better."
+        },
+        {
+          "q": "How should we handle Ganeshotsav?",
+          "a": "Join in genuinely, or stay quiet. Generic festival posts don’t do much; local, respectful content does."
+        },
+        {
+          "q": "Do trial offers work on social media?",
+          "a": "Yes, especially for gyms, studios and classes. We set them up with WhatsApp booking so they’re easy to claim."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Pune",
+      "level": 2,
+      "eyebrow": "More in Pune",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Pune.",
+        "Social media in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/pune/google-ads",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/pune/seo",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/pune/website-development",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/pune/ai-automation",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Pune",
+          "href": "/locations/pune"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/social-media-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/social-media-marketing-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/social-media-marketing"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we reach new students each year?",
+      "a": "With campaigns timed for June to August, aimed at the areas around colleges and new arrivals in the city."
+    },
+    {
+      "q": "Should we post in Marathi?",
+      "a": "For local families and neighbourhood audiences, sometimes. For students and IT professionals, English usually works better."
+    },
+    {
+      "q": "How should we handle Ganeshotsav?",
+      "a": "Join in genuinely, or stay quiet. Generic festival posts don’t do much; local, respectful content does."
+    },
+    {
+      "q": "Do trial offers work on social media?",
+      "a": "Yes, especially for gyms, studios and classes. We set them up with WhatsApp booking so they’re easy to claim."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/pune",
+    "/services/social-media-marketing",
+    "/locations/pune/google-ads",
+    "/locations/pune/seo",
+    "/locations/pune/website-development",
+    "/locations/pune/ai-automation",
+    "/social-media-marketing-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/social-media-marketing-agency-delhi",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/chennai/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune__social-media-marketing.html"
+}

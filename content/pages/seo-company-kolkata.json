@@ -1,0 +1,503 @@
+{
+  "url": "https://verdexoventures.com/seo-company-kolkata",
+  "path": "/seo-company-kolkata",
+  "slug": "seo-company-kolkata",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "SEO Company in Kolkata | Local SEO & SEO Services | Verdexo",
+  "metaDescription": "Verdexo is an SEO company in Kolkata for local SEO, Google Maps, Bengali keywords and AI search. SEO services in Kolkata that bring real calls.",
+  "canonical": "https://verdexoventures.com/seo-company-kolkata",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "SEO Company in Kolkata | Local SEO & SEO Services | Verdexo",
+  "ogDescription": "Verdexo is an SEO company in Kolkata for local SEO, Google Maps, Bengali keywords and AI search. SEO services in Kolkata that bring real calls.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/seo-company-kolkata#webpage",
+          "url": "https://verdexoventures.com/seo-company-kolkata",
+          "name": "SEO Company in Kolkata | Local SEO & SEO Services | Verdexo",
+          "description": "Verdexo is an SEO company in Kolkata for local SEO, Google Maps, Bengali keywords and AI search. SEO services in Kolkata that bring real calls.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/seo-company-kolkata#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/seo-company-kolkata#breadcrumb"
+          },
+          "keywords": "SEO company in Kolkata, SEO agency in Kolkata, SEO services in Kolkata, local SEO in Kolkata, SEO expert in Kolkata"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "SEO & local search",
+              "item": "https://verdexoventures.com/seo-company-kolkata"
+            }
+          ],
+          "@id": "https://verdexoventures.com/seo-company-kolkata#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/seo-company-kolkata#service",
+          "name": "SEO and local search in Kolkata",
+          "serviceType": "SEO and local search",
+          "url": "https://verdexoventures.com/seo-company-kolkata",
+          "description": "Verdexo is an SEO company in Kolkata for local SEO, Google Maps, Bengali keywords and AI search. SEO services in Kolkata that bring real calls.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Kolkata",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Search engine optimisation (SEO)",
+            "url": "https://verdexoventures.com/services/seo"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/seo-company-kolkata#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How long does local SEO in Kolkata take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Changes to your Business Profile and reviews can show in Google Maps within weeks. Ranking pages for competitive searches takes longer, usually a few months of steady work."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a separate page for every area?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only for areas where you really have customers and something specific to say. Copy-paste pages with just the area name changed can hurt your whole site, so as an SEO company in Kolkata we don’t make them."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Google understand Bengali searches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, including Bengali typed in English letters. We check how your customers search, as any SEO expert in Kolkata should, and make sure your profile and pages use those words naturally."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you help with bad reviews?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can’t remove genuine reviews, but we help you reply calmly and fix what caused them. Fake or abusive reviews can be reported to Google, and we’ll help with that."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose an SEO agency in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask what they’ll change in the first month, how they’ll report rankings and calls, and whether they promise a number one position. A trustworthy SEO agency in Kolkata won’t guarantee rankings, but it will show you exactly what it’s doing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you offer SEO services in Kolkata for small businesses?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Many of our clients are single-location shops, clinics and tutors. We start with the Business Profile and reviews, which cost little and move fastest, and add pages later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I talk to an SEO expert in Kolkata or a call centre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To a person who works on your account. One member of our team is your main contact and explains every change in plain language, on calls or WhatsApp."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "SEO & local search"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "SEO company in Kolkata",
+      "level": 1,
+      "eyebrow": "Kolkata",
+      "id": "hero",
+      "paragraphs": [
+        "We’re an SEO company in Kolkata that helps you show up when people nearby search for what you do, on Google, in Google Maps and in AI answers from ChatGPT and Gemini."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Why local SEO in Kolkata is mostly about Google Maps",
+      "level": 2,
+      "eyebrow": "SEO and local search in Kolkata",
+      "paragraphs": [
+        "When someone in Kolkata searches for a clinic, a caterer or a hardware shop, the first thing they usually see is the map with three businesses on it. Getting into those three spots depends heavily on your Google Business Profile, your reviews and how close you are to the person searching. That’s where our SEO services in Kolkata usually start.",
+        "People here also search in more than one way: in English, in Bengali, and in Bengali typed with English letters. We look at the actual words your customers use and make sure your profile and pages match them. Any SEO expert in Kolkata should know these variations, not just the English keywords.",
+        "Directory listings still matter in India. Justdial, Sulekha and IndiaMART often show up on the first page themselves, and Google checks that your name, address and phone number match everywhere. An SEO agency in Kolkata that skips them leaves easy wins on the table.",
+        "The full service, wherever you are: Search engine optimisation (SEO)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Search engine optimisation (SEO)",
+          "href": "/services/seo"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Kolkata",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Business Profile",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Categories, services, photos and posts set up properly and kept active: the core of local SEO in Kolkata."
+        },
+        {
+          "title": "Reviews",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "A simple way to ask happy customers for reviews, and polite replies to every one."
+        },
+        {
+          "title": "Local listings",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Your details matched on Justdial, Sulekha, IndiaMART and other directories, a basic step any SEO company in Kolkata should cover."
+        },
+        {
+          "title": "Pages for your areas",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Pages for the neighbourhoods you serve, written by an SEO company in Kolkata that knows them."
+        },
+        {
+          "title": "Bengali and English keywords",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Research into the words people really type, in both languages."
+        },
+        {
+          "title": "AI search (GEO)",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Clear answers and trusted mentions, so ChatGPT and Gemini can recommend you."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How our SEO services in Kolkata would start",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "As the SEO company in Kolkata for a coaching centre in Salt Lake, we’d begin with the Business Profile: the right categories, batch timings, photos of the classrooms and answers to the questions parents ask. Then a steady flow of reviews from current students’ families, a page for each course, and listings on the education directories parents check. Map rankings for searches like \"IIT coaching Salt Lake\" are usually the first thing to move. That’s typical of local SEO in Kolkata: the map moves before the pages do.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How long does local SEO in Kolkata take?",
+          "a": "Changes to your Business Profile and reviews can show in Google Maps within weeks. Ranking pages for competitive searches takes longer, usually a few months of steady work."
+        },
+        {
+          "q": "Do I need a separate page for every area?",
+          "a": "Only for areas where you really have customers and something specific to say. Copy-paste pages with just the area name changed can hurt your whole site, so as an SEO company in Kolkata we don’t make them."
+        },
+        {
+          "q": "Does Google understand Bengali searches?",
+          "a": "Yes, including Bengali typed in English letters. We check how your customers search, as any SEO expert in Kolkata should, and make sure your profile and pages use those words naturally."
+        },
+        {
+          "q": "Can you help with bad reviews?",
+          "a": "We can’t remove genuine reviews, but we help you reply calmly and fix what caused them. Fake or abusive reviews can be reported to Google, and we’ll help with that."
+        },
+        {
+          "q": "How do I choose an SEO agency in Kolkata?",
+          "a": "Ask what they’ll change in the first month, how they’ll report rankings and calls, and whether they promise a number one position. A trustworthy SEO agency in Kolkata won’t guarantee rankings, but it will show you exactly what it’s doing."
+        },
+        {
+          "q": "Do you offer SEO services in Kolkata for small businesses?",
+          "a": "Yes. Many of our clients are single-location shops, clinics and tutors. We start with the Business Profile and reviews, which cost little and move fastest, and add pages later."
+        },
+        {
+          "q": "Will I talk to an SEO expert in Kolkata or a call centre?",
+          "a": "To a person who works on your account. One member of our team is your main contact and explains every change in plain language, on calls or WhatsApp."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Kolkata",
+      "level": 2,
+      "eyebrow": "More in Kolkata",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Kolkata.",
+        "SEO & local search in other cities: Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/seo-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/seo-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/seo"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/seo"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/seo"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/seo"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does local SEO in Kolkata take?",
+      "a": "Changes to your Business Profile and reviews can show in Google Maps within weeks. Ranking pages for competitive searches takes longer, usually a few months of steady work."
+    },
+    {
+      "q": "Do I need a separate page for every area?",
+      "a": "Only for areas where you really have customers and something specific to say. Copy-paste pages with just the area name changed can hurt your whole site, so as an SEO company in Kolkata we don’t make them."
+    },
+    {
+      "q": "Does Google understand Bengali searches?",
+      "a": "Yes, including Bengali typed in English letters. We check how your customers search, as any SEO expert in Kolkata should, and make sure your profile and pages use those words naturally."
+    },
+    {
+      "q": "Can you help with bad reviews?",
+      "a": "We can’t remove genuine reviews, but we help you reply calmly and fix what caused them. Fake or abusive reviews can be reported to Google, and we’ll help with that."
+    },
+    {
+      "q": "How do I choose an SEO agency in Kolkata?",
+      "a": "Ask what they’ll change in the first month, how they’ll report rankings and calls, and whether they promise a number one position. A trustworthy SEO agency in Kolkata won’t guarantee rankings, but it will show you exactly what it’s doing."
+    },
+    {
+      "q": "Do you offer SEO services in Kolkata for small businesses?",
+      "a": "Yes. Many of our clients are single-location shops, clinics and tutors. We start with the Business Profile and reviews, which cost little and move fastest, and add pages later."
+    },
+    {
+      "q": "Will I talk to an SEO expert in Kolkata or a call centre?",
+      "a": "To a person who works on your account. One member of our team is your main contact and explains every change in plain language, on calls or WhatsApp."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/services/seo",
+    "/google-ads-agency-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/seo-company-bangalore",
+    "/seo-company-delhi",
+    "/locations/mumbai/seo",
+    "/locations/hyderabad/seo",
+    "/locations/pune/seo",
+    "/locations/chennai/seo"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/seo-company-kolkata.html"
+}

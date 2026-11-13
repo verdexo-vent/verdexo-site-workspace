@@ -1,0 +1,1525 @@
+{
+  "url": "https://verdexoventures.com/",
+  "path": "/",
+  "slug": "home",
+  "type": "Main pages",
+  "template": "framer",
+  "title": "Google Ads, Video & AI Automation Agency | Verdexo",
+  "metaDescription": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+  "canonical": "https://verdexoventures.com/",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads, Video & AI Automation Agency | Verdexo",
+  "ogDescription": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ],
+          "description": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+          "knowsAbout": [
+            "Google Ads",
+            "Meta Ads",
+            "Short-form video",
+            "AI avatar videos",
+            "AI receptionists",
+            "WhatsApp automation",
+            "AI agents",
+            "Search engine optimisation",
+            "Generative engine optimisation",
+            "Website development"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://verdexoventures.com/#website",
+          "url": "https://verdexoventures.com/",
+          "name": "Verdexo Ventures",
+          "publisher": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/#webpage",
+          "url": "https://verdexoventures.com/",
+          "name": "Google Ads, Video & AI Automation Agency | Verdexo",
+          "description": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+          "isPartOf": {
+            "@id": "https://verdexoventures.com/#website"
+          },
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "primaryImageOfPage": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How soon will I see results?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a big ad budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is an AI receptionist?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who do you work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I start with one service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What will reports look like?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": null,
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Turn your marketing into calls and bookings.",
+      "level": 1,
+      "eyebrow": "Digital marketing & AI automation agency",
+      "framerName": "Hero section",
+      "paragraphs": [
+        "We run your Google and Meta ads, make videos people watch, and set up AI that replies to every lead."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Explore Services",
+          "href": "/services"
+        },
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        }
+      ],
+      "inlineLinks": [
+        {
+          "text": "Google and Meta ads",
+          "href": "/services/performance-marketing"
+        },
+        {
+          "text": "make videos people watch",
+          "href": "/services/video-editing"
+        },
+        {
+          "text": "AI that replies to every lead",
+          "href": "/services/ai-customer-support"
+        }
+      ],
+      "uiLabels": [
+        "Content by Verdexo",
+        "AI workflows by Verdexo"
+      ]
+    },
+    {
+      "id": "verdexo-proof",
+      "heading": null,
+      "level": null,
+      "paragraphs": [
+        "All figures are taken from client Google Ads and Meta Ads dashboards."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "stats": [
+        {
+          "value": "34.5K",
+          "label": "conversions from a single Google Ads account, April to August 2026"
+        },
+        {
+          "value": "₹4.77",
+          "label": "average cost per click, across 20.5K clicks"
+        },
+        {
+          "value": "13.4M",
+          "label": "impressions on one account between June 2025 and February 2026"
+        },
+        {
+          "value": "2",
+          "label": "countries we run campaigns in: India and Australia"
+        }
+      ]
+    },
+    {
+      "heading": "Results from our recent campaigns.",
+      "level": 2,
+      "eyebrow": "Results",
+      "id": "verdexo-results",
+      "paragraphs": [
+        "We’ve hidden client names, but every number here is copied from their Google Ads and Meta Ads dashboards. Keep scrolling and you’ll see the screenshots too.",
+        "Screenshots and figures taken from each client’s Google Ads or Meta Ads dashboard."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "eyebrow": "Google Ads",
+          "title": "114 conversions",
+          "text": "A fitness studio showing up when people nearby looked for somewhere to train.",
+          "items": [
+            "30 days",
+            "$15.36 per conversion",
+            "Fitness studio · Australia"
+          ],
+          "result": {
+            "platform": "Google Ads",
+            "value": "114",
+            "unit": "conversions",
+            "cost": "$15.36 per conversion",
+            "client": "Fitness studio · Australia",
+            "period": "30 days"
+          }
+        },
+        {
+          "eyebrow": "Google Ads",
+          "title": "25 enquiries",
+          "text": "Security jobs are high value. Twenty-five people asking for a quote goes a long way.",
+          "items": [
+            "1 month",
+            "$51.04 per enquiry",
+            "Security company · Australia"
+          ],
+          "result": {
+            "platform": "Google Ads",
+            "value": "25",
+            "unit": "enquiries",
+            "cost": "$51.04 per enquiry",
+            "client": "Security company · Australia",
+            "period": "1 month"
+          }
+        },
+        {
+          "eyebrow": "Meta Ads",
+          "title": "628 WhatsApp chats",
+          "text": "Tapping the ad opened a WhatsApp chat, so people could ask their question there and then instead of filling in a form.",
+          "items": [
+            "30 days",
+            "₹86.74 per chat",
+            "Local business · India"
+          ],
+          "result": {
+            "platform": "Meta Ads",
+            "value": "628",
+            "unit": "WhatsApp chats",
+            "cost": "₹86.74 per chat",
+            "client": "Local business · India",
+            "period": "30 days"
+          }
+        },
+        {
+          "eyebrow": "Google Ads",
+          "title": "26 conversions",
+          "text": "Ads aimed at business buyers searching for packaging suppliers.",
+          "items": [
+            "1 month",
+            "$2.15K total spend",
+            "Packaging supplier · Australia"
+          ],
+          "result": {
+            "platform": "Google Ads",
+            "value": "26",
+            "unit": "conversions",
+            "cost": "$2.15K total spend",
+            "client": "Packaging supplier · Australia",
+            "period": "1 month"
+          }
+        },
+        {
+          "title": "34.5K conversions",
+          "text": "26.3K clicks · ₹8.62 avg. CPC",
+          "items": [
+            "Apr–Aug 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-34k-conversions.jpg",
+              "alt": "Google Ads dashboard: 34.5K conversions, 26.3K clicks · ₹8.62 avg. CPC"
+            }
+          ],
+          "link": "/media/results/google-34k-conversions.jpg"
+        },
+        {
+          "title": "28.9K conversions",
+          "text": "20.5K clicks · ₹4.77 avg. CPC",
+          "items": [
+            "Apr–Aug 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-29k-conversions.jpg",
+              "alt": "Google Ads dashboard: 28.9K conversions, 20.5K clicks · ₹4.77 avg. CPC"
+            }
+          ],
+          "link": "/media/results/google-29k-conversions.jpg"
+        },
+        {
+          "title": "628 WhatsApp chats",
+          "text": "₹86.74 per conversation",
+          "items": [
+            "Jul–Aug 2026"
+          ],
+          "eyebrow": "Meta Ads",
+          "images": [
+            {
+              "src": "/media/results/meta-628-conversations.jpg",
+              "alt": "Meta Ads dashboard: 628 WhatsApp chats, ₹86.74 per conversation"
+            }
+          ],
+          "link": "/media/results/meta-628-conversations.jpg"
+        },
+        {
+          "title": "13.4M impressions",
+          "text": "31.1K clicks",
+          "items": [
+            "Jun 2025–Feb 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-13m-impressions.jpg",
+              "alt": "Google Ads dashboard: 13.4M impressions, 31.1K clicks"
+            }
+          ],
+          "link": "/media/results/google-13m-impressions.jpg"
+        },
+        {
+          "title": "511 conversions",
+          "text": "3.83K clicks · 1.73M impressions",
+          "items": [
+            "Jul–Aug 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-511-conversions.jpg",
+              "alt": "Google Ads dashboard: 511 conversions, 3.83K clicks · 1.73M impressions"
+            }
+          ],
+          "link": "/media/results/google-511-conversions.jpg"
+        },
+        {
+          "title": "220 WhatsApp chats",
+          "text": "₹71.98 per conversation",
+          "items": [
+            "May 2026"
+          ],
+          "eyebrow": "Meta Ads",
+          "images": [
+            {
+              "src": "/media/results/meta-220-conversations.jpg",
+              "alt": "Meta Ads dashboard: 220 WhatsApp chats, ₹71.98 per conversation"
+            }
+          ],
+          "link": "/media/results/meta-220-conversations.jpg"
+        },
+        {
+          "title": "114 conversions",
+          "text": "Fitness studio · Australia · $15.36 each",
+          "items": [
+            "Jan–Feb 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-fitness-114.jpg",
+              "alt": "Google Ads dashboard: 114 conversions, Fitness studio · Australia · $15.36 each"
+            }
+          ],
+          "link": "/media/results/google-fitness-114.jpg"
+        },
+        {
+          "title": "26 conversions",
+          "text": "Packaging supplier · Australia",
+          "items": [
+            "Dec 2025–Jan 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-packaging-26.jpg",
+              "alt": "Google Ads dashboard: 26 conversions, Packaging supplier · Australia"
+            }
+          ],
+          "link": "/media/results/google-packaging-26.jpg"
+        },
+        {
+          "title": "25 enquiries",
+          "text": "Security company · Australia · $51.04 each",
+          "items": [
+            "Dec 2025–Jan 2026"
+          ],
+          "eyebrow": "Google Ads",
+          "images": [
+            {
+              "src": "/media/results/google-security-25.jpg",
+              "alt": "Google Ads dashboard: 25 enquiries, Security company · Australia · $51.04 each"
+            }
+          ],
+          "link": "/media/results/google-security-25.jpg"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Get results like these",
+          "href": "/contact"
+        }
+      ],
+      "subheadings": [
+        "Straight from the ad dashboards"
+      ],
+      "inlineLinks": [
+        {
+          "text": "Google Ads and Meta Ads",
+          "href": "/services/performance-marketing"
+        }
+      ],
+      "stats": [
+        {
+          "value": "114",
+          "label": "conversions · $15.36 per conversion · Fitness studio · Australia · Google Ads"
+        },
+        {
+          "value": "25",
+          "label": "enquiries · $51.04 per enquiry · Security company · Australia · Google Ads"
+        },
+        {
+          "value": "628",
+          "label": "WhatsApp chats · ₹86.74 per chat · Local business · India · Meta Ads"
+        },
+        {
+          "value": "26",
+          "label": "conversions · $2.15K total spend · Packaging supplier · Australia · Google Ads"
+        }
+      ]
+    },
+    {
+      "heading": "We measure our success by the enquiries you receive.",
+      "level": 2,
+      "eyebrow": "Why Verdexo?",
+      "framerName": "Features",
+      "paragraphs": [
+        "Whether it’s your first reel or a new website, we’ll pick up from where you are."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Everything joined up",
+          "text": "Your ads, videos and website are planned together, so they back each other up."
+        },
+        {
+          "title": "Ideas from real questions",
+          "text": "We write hooks and scripts around the things your customers keep asking you."
+        },
+        {
+          "title": "No lost leads",
+          "text": "When someone gets in touch, they hear back quickly, from your team or an AI receptionist.",
+          "uiLabels": [
+            "Content that connects",
+            "Smarter workflows",
+            "A stronger presence"
+          ]
+        },
+        {
+          "title": "Reports you can read",
+          "text": "Each report shows what you spent and how many people got in touch."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Explore Our Work",
+          "href": "/#our-work"
+        }
+      ],
+      "subheadings": [
+        "We’ll start from where you are"
+      ]
+    },
+    {
+      "heading": "We help businesses get found, get chosen and get booked.",
+      "level": 4,
+      "eyebrow": "About Us",
+      "id": "about",
+      "framerName": "About",
+      "paragraphs": [
+        "Verdexo is a digital marketing and AI automation agency. We handle Google and Meta ads, short-form video, AI agents, websites, SEO and GEO in one place, so you’re not juggling different suppliers."
+      ],
+      "lists": [
+        [
+          {
+            "text": "AI receptionists & agents",
+            "href": "/services/ai-customer-support"
+          },
+          {
+            "text": "Content & AI avatars",
+            "href": "/services/video-editing"
+          },
+          {
+            "text": "Ads, SEO & GEO",
+            "href": "/services/performance-marketing"
+          },
+          {
+            "text": "Websites & apps",
+            "href": "/services/website-development"
+          },
+          "Packaging design"
+        ]
+      ],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team behind Verdexo →",
+          "href": "/about"
+        },
+        {
+          "label": "Explore Our Work",
+          "href": "/#our-work"
+        },
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "heading": "How we help your business grow.",
+      "level": 2,
+      "eyebrow": "Our Focus",
+      "framerName": "Clients results",
+      "paragraphs": [
+        "Videos get people to notice you. Ads bring them to your page. Then automation makes sure nobody who reaches out gets ignored."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Video",
+          "text": "Reels and AI avatar videos that people don’t scroll past.",
+          "items": [
+            "Content & AI"
+          ]
+        },
+        {
+          "title": "AI",
+          "text": "",
+          "items": [
+            "Web"
+          ],
+          "video": "/media/loops/seo.mp4"
+        },
+        {
+          "title": "Apps",
+          "text": "",
+          "items": [
+            "AI"
+          ],
+          "video": "/media/loops/social.mp4"
+        },
+        {
+          "title": "SEO",
+          "text": "Websites and ads set up so a visit turns into a call or a message.",
+          "items": [
+            "Web & Growth"
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What working with us looks like.",
+      "level": 2,
+      "eyebrow": "Our Process",
+      "id": "process",
+      "framerName": "Process",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Book your discovery call",
+          "text": "Tell us about your business and who you want to reach. We’ll say what we’d do, and if we’re not the right fit, we’ll tell you that too.",
+          "items": [
+            "Your Goals",
+            "Discovery"
+          ],
+          "eyebrow": "01"
+        },
+        {
+          "title": "Get a plan",
+          "text": "You’ll see which channels we’d use, what we’d make, what it costs and what to expect.",
+          "items": [
+            "Strategy",
+            "Content Roadmap"
+          ],
+          "eyebrow": "02"
+        },
+        {
+          "title": "We build it",
+          "text": "We set up the ads, videos, site or automation. Nothing goes live until you’ve signed off.",
+          "items": [
+            "Live Deployment",
+            "Presence"
+          ],
+          "eyebrow": "03"
+        },
+        {
+          "title": "Review and improve",
+          "text": "Once things are running, we look at the numbers with you, drop what isn’t working and spend more on what is.",
+          "items": [
+            "Scaling",
+            "Analytics"
+          ],
+          "eyebrow": "04"
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Everything we offer, in one place.",
+      "level": 2,
+      "eyebrow": "Our Services",
+      "id": "services",
+      "framerName": "Service",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Short-form Content & AI Avatars",
+          "text": "Reels, Shorts and AI avatar videos built from what you already know. We write the hook and script, edit, add captions and motion graphics, and you sign off before anything is posted.",
+          "items": [
+            "Short-form Video Editing",
+            "AI Avatar Content",
+            "Scripts & Content Planning"
+          ],
+          "eyebrow": "Short-form Content",
+          "uiLabels": [
+            "Content that connects",
+            "Explore short-form content",
+            "Watch Now",
+            "Stories",
+            "New"
+          ]
+        },
+        {
+          "title": "AI Receptionist, Automation & Web",
+          "text": "An AI receptionist can answer questions and book appointments when you’re closed. WhatsApp automation follows up with leads for you. We also build the websites and apps all of this plugs into.",
+          "items": [
+            "Websites & Landing Pages",
+            "Apps & Custom Software",
+            "AI Receptionist & WhatsApp"
+          ],
+          "eyebrow": "Web & AI Automation",
+          "uiLabels": [
+            "Connect your digital tools",
+            "Simplify your workflows",
+            "Book a discovery call",
+            "Instagram",
+            "Facebook",
+            "Youtube",
+            "Threads",
+            "WhatsApp",
+            "Tiktok",
+            "Twitter",
+            "Pinterest",
+            "Telegram"
+          ]
+        },
+        {
+          "title": "Ads, SEO, GEO & SMO",
+          "text": "Google and Meta campaigns set up to get calls, WhatsApp chats and bookings. We also handle SEO and GEO, which helps you turn up on Google and in AI answers.",
+          "items": [
+            "Paid Advertising Campaigns",
+            "SEO & AI Search (GEO)",
+            "Social Media Optimisation"
+          ],
+          "eyebrow": "Digital Marketing",
+          "uiLabels": [
+            "Scaling results",
+            "Active Campaign",
+            "Scale your sales",
+            "Paid ads",
+            "SEO",
+            "Search visibility",
+            "SMO",
+            "Social presence"
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Explore Our Work",
+          "href": "/#our-work"
+        }
+      ]
+    },
+    {
+      "note": "service link strip (injected by verdexo-content.js)",
+      "heading": null,
+      "level": null,
+      "paragraphs": [
+        "Jump straight to a service",
+        "Based in Kolkata · Digital marketing agency in Kolkata · All locations"
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Google & Meta ads",
+          "href": "/services/performance-marketing"
+        },
+        {
+          "label": "SEO & GEO",
+          "href": "/services/seo"
+        },
+        {
+          "label": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        },
+        {
+          "label": "Website development",
+          "href": "/services/website-development"
+        },
+        {
+          "label": "Video editing",
+          "href": "/services/video-editing"
+        },
+        {
+          "label": "Content writing",
+          "href": "/services/content-writing"
+        },
+        {
+          "label": "AI chatbots",
+          "href": "/services/ai-chatbots"
+        },
+        {
+          "label": "AI receptionist",
+          "href": "/services/ai-customer-support"
+        },
+        {
+          "label": "WhatsApp automation",
+          "href": "/services/whatsapp-automation"
+        },
+        {
+          "label": "CRM automation",
+          "href": "/services/crm-automation"
+        },
+        {
+          "label": "Custom software",
+          "href": "/services/custom-software"
+        },
+        {
+          "label": "See all 15 services →",
+          "href": "/services"
+        }
+      ],
+      "inlineLinks": [
+        {
+          "text": "Digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        },
+        {
+          "text": "All locations",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "Is ChatGPT recommending you?",
+      "level": 2,
+      "eyebrow": "AI search",
+      "id": "ai-search",
+      "paragraphs": [
+        "Plenty of people now type questions like “best skin clinic near me” or “visa consultant for Canada” into ChatGPT or Gemini, and they get back a short list of names. If your business isn’t one of them, a great website won’t help. GEO (generative engine optimisation) is the work of getting onto that list."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Answers AI can quote",
+          "titleTag": "h3",
+          "eyebrow": "01",
+          "text": "We rewrite and structure your pages so an AI tool can pull a clear answer from them."
+        },
+        {
+          "title": "Proof you exist",
+          "titleTag": "h3",
+          "eyebrow": "02",
+          "text": "Reviews, directory listings and mentions on other sites. AI tools lean on these when deciding who to trust."
+        },
+        {
+          "title": "Content that answers questions",
+          "titleTag": "h3",
+          "eyebrow": "03",
+          "text": "Pages and short videos built around the questions your customers type in."
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Find out if AI mentions you",
+          "href": "/contact"
+        }
+      ],
+      "inlineLinks": [
+        {
+          "text": "GEO (generative engine optimisation)",
+          "href": "/services/seo"
+        }
+      ]
+    },
+    {
+      "heading": "Content that puts your brand in focus.",
+      "level": 2,
+      "eyebrow": "Made by Verdexo",
+      "id": "our-work",
+      "paragraphs": [
+        "A glimpse of what we’ve made: reels, AI avatar videos and brand stories."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "eyebrow": "AI avatar ad",
+          "title": "Let’s get you found",
+          "text": "",
+          "video": "/media/previews/get-found.mp4"
+        },
+        {
+          "eyebrow": "Brand storytelling",
+          "title": "ImmunityWize",
+          "text": "",
+          "video": "/media/previews/immunitywize.mp4"
+        },
+        {
+          "eyebrow": "AI avatar explainer",
+          "title": "The billboard story",
+          "text": "",
+          "video": "/media/previews/billboard.mp4"
+        },
+        {
+          "eyebrow": "Personal brand",
+          "title": "Prachi",
+          "text": "",
+          "video": "/media/previews/prachi.mp4"
+        },
+        {
+          "eyebrow": "AI avatar ad",
+          "title": "Why they get the calls",
+          "text": "",
+          "video": "/media/previews/same.mp4"
+        },
+        {
+          "eyebrow": "Agency content",
+          "title": "Verdexo",
+          "text": "",
+          "video": "/media/previews/verdexo.mp4"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Let’s create your next reel",
+          "href": "/contact"
+        }
+      ]
+    },
+    {
+      "heading": "Two ways to work with us.",
+      "level": 2,
+      "eyebrow": "Work With Us",
+      "id": "pricing",
+      "framerName": "Work With Us",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Project",
+          "eyebrow": "One-off",
+          "price": "Custom",
+          "term": "/project",
+          "text": "Good for one job, like a new website, a launch campaign, a batch of videos or a single automation.",
+          "items": [
+            {
+              "title": "Getting to know you",
+              "text": "We start by learning how your business makes money."
+            },
+            {
+              "title": "The build",
+              "text": "Only the work you actually need."
+            },
+            {
+              "title": "A written plan",
+              "text": "What you’ll get, and when."
+            },
+            {
+              "title": "Regular updates",
+              "text": "You’ll hear from us as the work moves along."
+            }
+          ],
+          "ctas": [
+            {
+              "label": "Book a discovery call",
+              "href": "/contact"
+            }
+          ]
+        },
+        {
+          "title": "Ongoing",
+          "eyebrow": "Monthly",
+          "price": "Custom",
+          "term": "/scope",
+          "text": "We look after your ads, videos and automation on an ongoing basis.",
+          "items": [
+            {
+              "title": "One plan",
+              "text": "Ads, content and tech planned as one."
+            },
+            {
+              "title": "Steady work",
+              "text": "A pace we agree on up front."
+            },
+            {
+              "title": "Ongoing tweaks",
+              "text": "We adjust based on what the numbers show."
+            },
+            {
+              "title": "One Team",
+              "text": "The same people handle all of it."
+            }
+          ],
+          "ctas": [
+            {
+              "label": "Book a discovery call",
+              "href": "/contact"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who we usually work with",
+      "level": 2,
+      "eyebrow": "Who We Help",
+      "id": "testimonials",
+      "framerName": "Who We Help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Doctors & Clinics",
+          "text": "Patients look up symptoms before they look up doctors. Short videos from your clinic can be what they find first.",
+          "items": [
+            "Healthcare businesses"
+          ],
+          "video": "/media/loops/whatsapp.mp4",
+          "eyebrow": "Use case"
+        },
+        {
+          "title": "Lawyers & Firms",
+          "text": "People tend to hire a lawyer they feel they already know. Simple videos on common legal questions help with that.",
+          "items": [
+            "Legal services"
+          ],
+          "eyebrow": "Use case"
+        },
+        {
+          "title": "Visa Consultants",
+          "text": "",
+          "items": [
+            "Visa & immigration"
+          ],
+          "video": "/media/previews/prachi.mp4"
+        },
+        {
+          "title": "Growing Businesses",
+          "text": "You want more enquiries without hiring a full marketing team. We can be that team for ads, content and automation.",
+          "items": [
+            "Products & services"
+          ],
+          "eyebrow": "Use case"
+        },
+        {
+          "title": "Independent Experts",
+          "text": "",
+          "items": [
+            "Personal brands"
+          ],
+          "video": "/media/previews/verdexo.mp4"
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions we’re often asked",
+      "level": 2,
+      "eyebrow": "FAQ's",
+      "framerName": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How soon will I see results?",
+          "a": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+        },
+        {
+          "q": "Do I need a big ad budget?",
+          "a": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+        },
+        {
+          "q": "What is an AI receptionist?",
+          "a": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+        },
+        {
+          "q": "Who do you work with?",
+          "a": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+        },
+        {
+          "q": "Can I start with one service?",
+          "a": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+        },
+        {
+          "q": "What will reports look like?",
+          "a": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How soon will I see results?",
+      "a": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+    },
+    {
+      "q": "Do I need a big ad budget?",
+      "a": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+    },
+    {
+      "q": "What is an AI receptionist?",
+      "a": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+    },
+    {
+      "q": "Who do you work with?",
+      "a": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+    },
+    {
+      "q": "Can I start with one service?",
+      "a": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+    },
+    {
+      "q": "What will reports look like?",
+      "a": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+    }
+  ],
+  "stats": [
+    {
+      "value": "34.5K",
+      "label": "conversions from a single Google Ads account, April to August 2026"
+    },
+    {
+      "value": "₹4.77",
+      "label": "average cost per click, across 20.5K clicks"
+    },
+    {
+      "value": "13.4M",
+      "label": "impressions on one account between June 2025 and February 2026"
+    },
+    {
+      "value": "2",
+      "label": "countries we run campaigns in: India and Australia"
+    },
+    {
+      "value": "114",
+      "label": "conversions · $15.36 per conversion · Fitness studio · Australia · Google Ads"
+    },
+    {
+      "value": "25",
+      "label": "enquiries · $51.04 per enquiry · Security company · Australia · Google Ads"
+    },
+    {
+      "value": "628",
+      "label": "WhatsApp chats · ₹86.74 per chat · Local business · India · Meta Ads"
+    },
+    {
+      "value": "26",
+      "label": "conversions · $2.15K total spend · Packaging supplier · Australia · Google Ads"
+    }
+  ],
+  "internalLinks": [
+    "/services/performance-marketing",
+    "/services/video-editing",
+    "/services/ai-customer-support",
+    "/services",
+    "/contact",
+    "/#our-work",
+    "/about",
+    "/services/website-development",
+    "/services/seo",
+    "/services/social-media-marketing",
+    "/services/content-writing",
+    "/services/ai-chatbots",
+    "/services/whatsapp-automation",
+    "/services/crm-automation",
+    "/services/custom-software",
+    "/digital-marketing-agency-kolkata",
+    "/locations"
+  ],
+  "images": [
+    {
+      "src": "/assets/81bbd4dfd85613c6.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/27647e90aa4bacae.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/4e6a13af9719abc0.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/previews/immunitywize.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/assets/778dc90356d4fca4.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/7b98aacaf45358fb.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/78aed6abbb993f91.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/a31d564396f36716.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/verdexo.jpg",
+      "alt": "Verdexo content"
+    },
+    {
+      "src": "/media/prachi.jpg",
+      "alt": "Verdexo creative work"
+    },
+    {
+      "src": "/assets/525b1920d43ecbe0.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/68791d2e9d9416cd.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/779625a6867f203d.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/b18301da0f7b5600.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/2341213f82868774.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/883b41b50513c40f.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/2a0036d7172d49ca.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/ee4cd7effcf1f008.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/d1f4db5c7b6709b1.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/e2782771ac0486e7.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/41a0d3d0f42f881c.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/998061c103348efa.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/c49273d00999467e.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/results/google-34k-conversions.jpg",
+      "alt": "Google Ads dashboard: 34.5K conversions, 26.3K clicks · ₹8.62 avg. CPC"
+    },
+    {
+      "src": "/media/results/google-29k-conversions.jpg",
+      "alt": "Google Ads dashboard: 28.9K conversions, 20.5K clicks · ₹4.77 avg. CPC"
+    },
+    {
+      "src": "/media/results/meta-628-conversations.jpg",
+      "alt": "Meta Ads dashboard: 628 WhatsApp chats, ₹86.74 per conversation"
+    },
+    {
+      "src": "/media/results/google-13m-impressions.jpg",
+      "alt": "Google Ads dashboard: 13.4M impressions, 31.1K clicks"
+    },
+    {
+      "src": "/media/results/google-511-conversions.jpg",
+      "alt": "Google Ads dashboard: 511 conversions, 3.83K clicks · 1.73M impressions"
+    },
+    {
+      "src": "/media/results/meta-220-conversations.jpg",
+      "alt": "Meta Ads dashboard: 220 WhatsApp chats, ₹71.98 per conversation"
+    },
+    {
+      "src": "/media/results/google-fitness-114.jpg",
+      "alt": "Google Ads dashboard: 114 conversions, Fitness studio · Australia · $15.36 each"
+    },
+    {
+      "src": "/media/results/google-packaging-26.jpg",
+      "alt": "Google Ads dashboard: 26 conversions, Packaging supplier · Australia"
+    },
+    {
+      "src": "/media/results/google-security-25.jpg",
+      "alt": "Google Ads dashboard: 25 enquiries, Security company · Australia · $51.04 each"
+    },
+    {
+      "src": "/assets/07df75bd74457fb0.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/d6fb9999290e24c3.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/d57dfcaeac039128.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/9d752353d391f373.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/0807ce5461bd995f.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/visuals/why-billboard.jpg",
+      "alt": "Blank billboard lit up against a city skyline at dusk"
+    },
+    {
+      "src": "/media/about-studio.jpg",
+      "alt": "Modern office overlooking a city skyline at night"
+    },
+    {
+      "src": "/media/loops/seo.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/loops/social.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/visuals/process-call.jpg",
+      "alt": "Office desk by a window overlooking a city skyline at night"
+    },
+    {
+      "src": "/assets/ece8e54610f8a227.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/visuals/process-plan.jpg",
+      "alt": "Content planning board with a YouTube logo in a video studio"
+    },
+    {
+      "src": "/media/visuals/process-create.jpg",
+      "alt": "Video editor cutting a short-form video in a dark studio"
+    },
+    {
+      "src": "/media/visuals/process-results.jpg",
+      "alt": "Phone showing local business listings in Google search results"
+    },
+    {
+      "src": "/assets/81cbb200f86fb694.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/dc83d5ad76e02109.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/fa87d67ce8587455.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/previews/verdexo.jpg",
+      "alt": "Verdexo agency short-form video"
+    },
+    {
+      "src": "/media/previews/get-found.jpg",
+      "alt": "‘Let’s get you found’ AI avatar ad by Verdexo"
+    },
+    {
+      "src": "/media/previews/prachi.jpg",
+      "alt": "Personal brand reel for Prachi by Verdexo"
+    },
+    {
+      "src": "/media/previews/billboard.jpg",
+      "alt": "‘The billboard story’ AI avatar explainer video by Verdexo"
+    },
+    {
+      "src": "/media/previews/immunitywize.jpg",
+      "alt": "ImmunityWize brand story video by Verdexo"
+    },
+    {
+      "src": "/assets/b8ce84a6df02ece6.png",
+      "alt": ""
+    },
+    {
+      "src": "/assets/2a9b30232b3b66be.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/58d16fa82087399a.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/2ce117198d4f595d.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/737be6d48d8647ae.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/014ec999136aca1c.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/cadcde4301a8d07b.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/693252d58cba0c19.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/5af0757d2ecce36b.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/eedc21c9017b5c00.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/08e120526e1e4823.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/c1814b24b75f2f97.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/2e0476c7afdfb601.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/501362d33b5ec5e2.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/40b4dc1ef5094e8e.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/302d6ad117a1335b.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/ff6cfb61317a0e94.svg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/b2f4061fb4d5907c.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/1d928b8a114861d5.svg",
+      "alt": ""
+    },
+    {
+      "src": "/media/previews/same.jpg",
+      "alt": "‘Why they get the calls’ AI avatar ad by Verdexo"
+    },
+    {
+      "src": "/media/previews/get-found.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/previews/billboard.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/previews/prachi.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/previews/same.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/previews/verdexo.jpg",
+      "alt": "",
+      "videoPoster": true
+    },
+    {
+      "src": "/media/brand/icon-round.png",
+      "alt": "Verdexo logo"
+    },
+    {
+      "src": "/media/loops/whatsapp.jpg",
+      "alt": "",
+      "videoPoster": true
+    }
+  ],
+  "videos": [
+    "/media/previews/immunitywize.mp4",
+    "/media/loops/seo.mp4",
+    "/media/loops/social.mp4",
+    "/media/previews/get-found.mp4",
+    "/media/previews/billboard.mp4",
+    "/media/previews/prachi.mp4",
+    "/media/previews/same.mp4",
+    "/media/previews/verdexo.mp4",
+    "/media/loops/whatsapp.mp4"
+  ],
+  "source": "raw/rendered/home.html"
+}

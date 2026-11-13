@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" font-family="Inter,Helvetica,Arial,sans-serif">
+<rect x="0.5" y="0.5" width="299" height="189" rx="18" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".35"/>
+<g fill="#fff" font-size="10.5" font-weight="600"><text x="18" y="30">Week 1</text><text x="18" y="70">Week 2</text><text x="18" y="110">Week 3</text><text x="18" y="150">Week 4</text></g>
+<g fill="#fff" fill-opacity=".22"><rect x="70" y="18" width="210" height="18" rx="9"/><rect x="70" y="58" width="210" height="18" rx="9"/><rect x="70" y="98" width="210" height="18" rx="9"/><rect x="70" y="138" width="210" height="18" rx="9"/></g>
+<g fill="#fff"><rect x="70" y="18" width="110" height="18" rx="9"/><rect x="130" y="58" width="100" height="18" rx="9"/><rect x="170" y="98" width="110" height="18" rx="9"/><rect x="200" y="138" width="80" height="18" rx="9"/></g>
+<g fill="#5c3d8a" font-size="9.5" font-weight="700"><text x="80" y="31">Profile</text><text x="140" y="71">Catalogue</text><text x="180" y="111">Search ads</text><text x="210" y="151">Review</text></g>
+<text x="18" y="178" font-size="9.5" fill="#fff" fill-opacity=".8">Example timeline · illustration</text>
+</svg>

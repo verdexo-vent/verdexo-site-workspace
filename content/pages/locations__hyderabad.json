@@ -1,0 +1,581 @@
+{
+  "url": "https://verdexoventures.com/locations/hyderabad",
+  "path": "/locations/hyderabad",
+  "slug": "locations__hyderabad",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency for Hyderabad Businesses | Verdexo",
+  "metaDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Hyderabad hospitals, IT firms, restaurants and real estate, in Telugu, Urdu, Hindi and English.",
+  "canonical": "https://verdexoventures.com/locations/hyderabad",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency for Hyderabad Businesses | Verdexo",
+  "ogDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Hyderabad hospitals, IT firms, restaurants and real estate, in Telugu, Urdu, Hindi and English.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad#webpage",
+          "url": "https://verdexoventures.com/locations/hyderabad",
+          "name": "Digital Marketing Agency for Hyderabad Businesses | Verdexo",
+          "description": "Google and Meta ads, SEO, reels, websites and AI replies for Hyderabad hospitals, IT firms, restaurants and real estate, in Telugu, Urdu, Hindi and English.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/hyderabad#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad",
+              "item": "https://verdexoventures.com/locations/hyderabad"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/hyderabad#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/hyderabad#service",
+          "name": "Digital marketing in Hyderabad",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/locations/hyderabad",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Telangana"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services in Hyderabad",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads and Meta ads",
+                  "url": "https://verdexoventures.com/locations/hyderabad/google-ads"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO and local search",
+                  "url": "https://verdexoventures.com/locations/hyderabad/seo"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social media marketing",
+                  "url": "https://verdexoventures.com/locations/hyderabad/social-media-marketing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development",
+                  "url": "https://verdexoventures.com/locations/hyderabad/website-development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI receptionist and WhatsApp automation",
+                  "url": "https://verdexoventures.com/locations/hyderabad/ai-automation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Hyderabad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our office is in Kolkata. We work with Hyderabad clients remotely, over video calls and WhatsApp, with a dashboard you can check at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you run ads in Telugu and Urdu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We write ads, posts and video scripts in Telugu and Urdu, and often run them alongside English to see which one your customers respond to."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "We get patients from other states. Can ads reach them?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can target nearby towns and states as well as the city, with messages about travel, stay and appointment booking for people coming from outside."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should restaurants plan for Ramzan?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Several weeks ahead. Searches for Haleem and iftar offers rise early, and the best creators and ad slots fill up quickly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with B2B and pharma companies?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For B2B we focus on search, a clear website and quick follow-up on enquiries, rather than consumer-style social media."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Hyderabad"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing for Hyderabad businesses",
+      "level": 1,
+      "eyebrow": "Hyderabad · Secunderabad",
+      "id": "hero",
+      "paragraphs": [
+        "From HITEC City offices to old-city markets, Hyderabad has very different customers a few kilometres apart. We reach them in Telugu, Urdu, Hindi and English."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Two cities in one",
+      "level": 2,
+      "eyebrow": "Why Hyderabad is different",
+      "paragraphs": [
+        "West Hyderabad, around HITEC City, Gachibowli and the Financial District, is full of young professionals who search in English and expect quick online booking. The older parts of the city and Secunderabad have long-standing families and businesses who often prefer Telugu or Urdu and a phone call. A campaign has to know which side it’s speaking to.",
+        "Healthcare is a big part of the city’s economy, and patients come from across Telangana, Andhra Pradesh and beyond. Hospitals and clinics here need to be found by people searching from other towns, not only by those nearby.",
+        "The calendar is distinctive too. Sankranti, Bonalu, Bathukamma, Ganesh Chaturthi, Diwali and Ramzan each bring their own peaks, and for restaurants the Haleem season is one of the busiest months of the year."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Our office is in Kolkata. We work with Hyderabad businesses over video calls, WhatsApp and shared dashboards, so you get the same team and the same reporting wherever you are.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Hyderabad businesses we work with",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Hospitals and clinics",
+          "titleTag": "h3",
+          "text": "Specialists and hospitals that draw patients from the city and from other states."
+        },
+        {
+          "title": "IT services and training",
+          "titleTag": "h3",
+          "text": "Software firms and the training institutes around Ameerpet and Kukatpally."
+        },
+        {
+          "title": "Restaurants and food brands",
+          "titleTag": "h3",
+          "text": "Biryani houses, cafés and cloud kitchens where reviews and reels matter most."
+        },
+        {
+          "title": "Real estate",
+          "titleTag": "h3",
+          "text": "Projects in Kokapet, Tellapur, Kompally and around the Outer Ring Road."
+        },
+        {
+          "title": "Pharma and manufacturing",
+          "titleTag": "h3",
+          "text": "Suppliers and manufacturers in Jeedimetla, Patancheru and Genome Valley selling B2B."
+        },
+        {
+          "title": "Jewellery and retail",
+          "titleTag": "h3",
+          "text": "Pearl, bangle and jewellery shops around Charminar and Abids, and malls across the city."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What we do for Hyderabad businesses",
+      "level": 2,
+      "eyebrow": "Services in Hyderabad",
+      "paragraphs": [
+        "Start with what you need most. Each page explains our approach for Hyderabad. Or browse all 15 services."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/google-ads",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Campaigns that know which Hyderabad they’re talking to, the IT corridor or the old city, and can reach customers from other towns and states too."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/seo",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Get found by people nearby and by those travelling to Hyderabad for treatment, training or business, on Google, Maps and AI tools."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/social-media-marketing",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Content that tastes like Hyderabad: food, festivals and Telugu or Urdu flavour, planned to turn followers into orders and bookings."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/website-development",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Websites that earn trust quickly, whether you’re a hospital welcoming patients from other states or a supplier selling to manufacturers."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/ai-automation",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Reply to every patient and customer in seconds, in Telugu, Urdu, Hindi or English, and book appointments without tying up your front desk."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "all 15 services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "Telugu, Urdu, Hindi and English",
+      "level": 2,
+      "eyebrow": "Languages",
+      "paragraphs": [
+        "For Hyderabad we usually combine English with Telugu, and add Urdu or Hindi for the old city and many long-standing businesses. For patients and customers from other states we can write in every major Indian language."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Areas we cover in Hyderabad",
+      "level": 2,
+      "eyebrow": "Service areas",
+      "id": "areas",
+      "paragraphs": [
+        "We target by locality, from the IT corridor to the old city. Not listed? Ask us anyway."
+      ],
+      "lists": [
+        [
+          "Banjara Hills",
+          "Jubilee Hills",
+          "Gachibowli",
+          "HITEC City",
+          "Madhapur",
+          "Kondapur",
+          "Financial District",
+          "Nanakramguda",
+          "Kokapet",
+          "Narsingi",
+          "Manikonda",
+          "Tolichowki",
+          "Mehdipatnam",
+          "Attapur",
+          "Kukatpally",
+          "Miyapur",
+          "Ameerpet",
+          "Begumpet",
+          "Somajiguda",
+          "Himayatnagar",
+          "Abids",
+          "Koti",
+          "Charminar",
+          "Dilsukhnagar",
+          "LB Nagar",
+          "Uppal",
+          "Habsiguda",
+          "Tarnaka",
+          "Secunderabad",
+          "Bowenpally",
+          "Kompally",
+          "Malkajgiri",
+          "AS Rao Nagar",
+          "Tellapur",
+          "Shamshabad",
+          "Jeedimetla"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions from Hyderabad businesses",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you have an office in Hyderabad?",
+          "a": "No. Our office is in Kolkata. We work with Hyderabad clients remotely, over video calls and WhatsApp, with a dashboard you can check at any time."
+        },
+        {
+          "q": "Can you run ads in Telugu and Urdu?",
+          "a": "Yes. We write ads, posts and video scripts in Telugu and Urdu, and often run them alongside English to see which one your customers respond to."
+        },
+        {
+          "q": "We get patients from other states. Can ads reach them?",
+          "a": "Yes. We can target nearby towns and states as well as the city, with messages about travel, stay and appointment booking for people coming from outside."
+        },
+        {
+          "q": "When should restaurants plan for Ramzan?",
+          "a": "Several weeks ahead. Searches for Haleem and iftar offers rise early, and the best creators and ad slots fill up quickly."
+        },
+        {
+          "q": "Do you work with B2B and pharma companies?",
+          "a": "Yes. For B2B we focus on search, a clear website and quick follow-up on enquiries, rather than consumer-style social media."
+        }
+      ]
+    },
+    {
+      "heading": "We also work in",
+      "level": 2,
+      "eyebrow": "Other cities",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Kolkata",
+            "href": "/digital-marketing-agency-kolkata"
+          },
+          {
+            "text": "Bengaluru",
+            "href": "/digital-marketing-agency-bangalore"
+          },
+          {
+            "text": "Delhi NCR",
+            "href": "/digital-marketing-agency-delhi"
+          },
+          {
+            "text": "Mumbai",
+            "href": "/locations/mumbai"
+          },
+          {
+            "text": "Pune",
+            "href": "/locations/pune"
+          },
+          {
+            "text": "Chennai",
+            "href": "/locations/chennai"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All locations",
+          "eyebrow": "Other cities",
+          "href": "/locations"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have an office in Hyderabad?",
+      "a": "No. Our office is in Kolkata. We work with Hyderabad clients remotely, over video calls and WhatsApp, with a dashboard you can check at any time."
+    },
+    {
+      "q": "Can you run ads in Telugu and Urdu?",
+      "a": "Yes. We write ads, posts and video scripts in Telugu and Urdu, and often run them alongside English to see which one your customers respond to."
+    },
+    {
+      "q": "We get patients from other states. Can ads reach them?",
+      "a": "Yes. We can target nearby towns and states as well as the city, with messages about travel, stay and appointment booking for people coming from outside."
+    },
+    {
+      "q": "When should restaurants plan for Ramzan?",
+      "a": "Several weeks ahead. Searches for Haleem and iftar offers rise early, and the best creators and ad slots fill up quickly."
+    },
+    {
+      "q": "Do you work with B2B and pharma companies?",
+      "a": "Yes. For B2B we focus on search, a clear website and quick follow-up on enquiries, rather than consumer-style social media."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/services",
+    "/locations/hyderabad/google-ads",
+    "/locations/hyderabad/seo",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/hyderabad/website-development",
+    "/locations/hyderabad/ai-automation",
+    "/digital-marketing-agency-kolkata",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/mumbai",
+    "/locations/pune",
+    "/locations/chennai",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__hyderabad.html"
+}

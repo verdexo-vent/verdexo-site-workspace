@@ -1,0 +1,524 @@
+{
+  "url": "https://verdexoventures.com/services/performance-marketing",
+  "path": "/services/performance-marketing",
+  "slug": "services__performance-marketing",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "PPC & Performance Marketing Agency | Verdexo",
+  "metaDescription": "Google Ads and Meta ads managed for enquiries, not clicks. Clear tracking, plain reports and real results from client dashboards.",
+  "canonical": "https://verdexoventures.com/services/performance-marketing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "PPC & Performance Marketing Agency | Verdexo",
+  "ogDescription": "Google Ads and Meta ads managed for enquiries, not clicks. Clear tracking, plain reports and real results from client dashboards.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/performance-marketing#service",
+          "name": "Performance marketing (PPC)",
+          "description": "Google Ads and Meta ads managed for enquiries, not clicks. Clear tracking, plain reports and real results from client dashboards.",
+          "url": "https://verdexoventures.com/services/performance-marketing",
+          "serviceType": "Performance marketing (PPC)",
+          "category": "Digital marketing",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Performance marketing (PPC)",
+              "item": "https://verdexoventures.com/services/performance-marketing"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How much should I spend on ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on your market and what a customer is worth to you. Some of our results came from small budgets. We’ll suggest a starting budget on the call and adjust it once we see real numbers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the ad budget part of your fee?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Your ad spend is paid straight to Google or Meta. Our fee is separate and agreed before we start."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Google or Meta: which one should I use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google is best when people are already searching for what you offer. Meta is better for reaching people who aren’t searching yet. Many businesses need both, but we’ll tell you honestly if one is enough."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How soon will I see enquiries?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ads can start bringing in enquiries fairly quickly once they’re live, but the first few weeks are about learning what works. We’ll set realistic expectations before we start."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Performance marketing (PPC)"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Ads that bring in enquiries, not just clicks.",
+      "level": 1,
+      "eyebrow": "Digital marketing",
+      "id": "hero",
+      "paragraphs": [
+        "We plan, run and improve Google Ads and Meta ads with one goal in mind: more people calling, messaging or booking with you."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Clicks are easy to buy. Customers aren’t.",
+      "level": 2,
+      "eyebrow": "Performance marketing (PPC)",
+      "paragraphs": [
+        "Most ad accounts we look at have the same problem. Money goes out every day, the dashboard looks busy, and the phone stays quiet. Usually it’s a mix of broad targeting, weak landing pages and tracking that counts the wrong things.",
+        "We start by deciding what a real result is for you: a call, a WhatsApp message, a form or a booking. Then we build the campaigns, the pages and the tracking around that, and judge every rupee or dollar against it.",
+        "How we run Google and Meta ads in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Google Search, Performance Max and YouTube ads",
+            "Meta ads on Facebook and Instagram",
+            "Click-to-WhatsApp and lead form campaigns",
+            "Monthly reports in plain language"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "weak landing pages",
+          "href": "/services/website-development"
+        },
+        {
+          "text": "a WhatsApp message",
+          "href": "/services/whatsapp-automation"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/google-ads-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/google-ads"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/google-ads"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/google-ads"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/google-ads"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Account audit",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We go through what’s running now and show you where money is leaking before we change anything."
+        },
+        {
+          "title": "Conversion tracking",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Calls, WhatsApp chats, forms and bookings tracked properly, so the numbers mean something."
+        },
+        {
+          "title": "Campaign setup",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Search, Performance Max, YouTube and Meta campaigns structured around the customers you want."
+        },
+        {
+          "title": "Ad copy and creatives",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Headlines, images and short videos written and made to stop the scroll and earn the click."
+        },
+        {
+          "title": "Landing pages",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Pages that match the ad and make it easy to call, chat or book."
+        },
+        {
+          "title": "Ongoing optimisation",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Search terms, budgets and bids reviewed regularly, cutting what wastes money and backing what works."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Audit and goals",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We look at your current ads, website and tracking, and agree what counts as a result."
+        },
+        {
+          "title": "Plan",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "Channels, budget split, audiences and the first round of ads, written down so you know what’s coming."
+        },
+        {
+          "title": "Launch",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "Tracking checked, campaigns live and the first results watched closely."
+        },
+        {
+          "title": "Improve",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "Regular reviews where we drop what isn’t working and put more behind what is."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Numbers from real ad dashboards",
+      "level": 2,
+      "eyebrow": "Recent results",
+      "paragraphs": [
+        "All figures are taken from client Google Ads and Meta Ads dashboards. See the screenshots."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See the screenshots",
+          "href": "/#verdexo-results"
+        }
+      ],
+      "stats": [
+        {
+          "value": "34.5K",
+          "label": "conversions from a single Google Ads account, April to August 2026"
+        },
+        {
+          "value": "₹4.77",
+          "label": "average cost per click, across 20.5K clicks"
+        },
+        {
+          "value": "628",
+          "label": "WhatsApp chats from Meta ads for a local business, at ₹86.74 each"
+        },
+        {
+          "value": "$15.36",
+          "label": "per conversion for a fitness studio in Australia, January to February 2026"
+        }
+      ]
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How much should I spend on ads?",
+          "a": "It depends on your market and what a customer is worth to you. Some of our results came from small budgets. We’ll suggest a starting budget on the call and adjust it once we see real numbers."
+        },
+        {
+          "q": "Is the ad budget part of your fee?",
+          "a": "No. Your ad spend is paid straight to Google or Meta. Our fee is separate and agreed before we start."
+        },
+        {
+          "q": "Google or Meta: which one should I use?",
+          "a": "Google is best when people are already searching for what you offer. Meta is better for reaching people who aren’t searching yet. Many businesses need both, but we’ll tell you honestly if one is enough."
+        },
+        {
+          "q": "How soon will I see enquiries?",
+          "a": "Ads can start bringing in enquiries fairly quickly once they’re live, but the first few weeks are about learning what works. We’ll set realistic expectations before we start."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More digital marketing services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#marketing"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Search engine optimisation (SEO)",
+          "titleTag": "h3",
+          "link": "/services/seo",
+          "linkLabel": "Explore service",
+          "text": "Show up on Google and in AI answers when people search for what you do.",
+          "items": [
+            "Technical SEO and site speed",
+            "Local SEO and Google Business Profile"
+          ]
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/services/website-development",
+          "linkLabel": "Explore service",
+          "text": "Fast, mobile-friendly websites built to turn visits into enquiries.",
+          "items": [
+            "Business websites and landing pages",
+            "Mobile-first design"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much should I spend on ads?",
+      "a": "It depends on your market and what a customer is worth to you. Some of our results came from small budgets. We’ll suggest a starting budget on the call and adjust it once we see real numbers."
+    },
+    {
+      "q": "Is the ad budget part of your fee?",
+      "a": "No. Your ad spend is paid straight to Google or Meta. Our fee is separate and agreed before we start."
+    },
+    {
+      "q": "Google or Meta: which one should I use?",
+      "a": "Google is best when people are already searching for what you offer. Meta is better for reaching people who aren’t searching yet. Many businesses need both, but we’ll tell you honestly if one is enough."
+    },
+    {
+      "q": "How soon will I see enquiries?",
+      "a": "Ads can start bringing in enquiries fairly quickly once they’re live, but the first few weeks are about learning what works. We’ll set realistic expectations before we start."
+    }
+  ],
+  "stats": [
+    {
+      "value": "34.5K",
+      "label": "conversions from a single Google Ads account, April to August 2026"
+    },
+    {
+      "value": "₹4.77",
+      "label": "average cost per click, across 20.5K clicks"
+    },
+    {
+      "value": "628",
+      "label": "WhatsApp chats from Meta ads for a local business, at ₹86.74 each"
+    },
+    {
+      "value": "$15.36",
+      "label": "per conversion for a fitness studio in Australia, January to February 2026"
+    }
+  ],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/website-development",
+    "/services/whatsapp-automation",
+    "/google-ads-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/mumbai/google-ads",
+    "/locations/hyderabad/google-ads",
+    "/locations/pune/google-ads",
+    "/locations/chennai/google-ads",
+    "/services/video-editing",
+    "/#verdexo-results",
+    "/about",
+    "/services#marketing",
+    "/services/seo"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__performance-marketing.html"
+}

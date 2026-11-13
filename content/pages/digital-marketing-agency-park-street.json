@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-park-street",
+  "path": "/digital-marketing-agency-park-street",
+  "slug": "digital-marketing-agency-park-street",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Park Street, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in Park Street, Kolkata, for restaurants, cafés and salons: Instagram, reviews and bookings beyond December.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-park-street",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Park Street, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in Park Street, Kolkata, for restaurants, cafés and salons: Instagram, reviews and bookings beyond December.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-park-street",
+          "name": "Digital Marketing Agency in Park Street, Kolkata | Verdexo",
+          "description": "Digital marketing agency in Park Street, Kolkata, for restaurants, cafés and salons: Instagram, reviews and bookings beyond December.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Park Street, digital marketing company in Park Street, digital marketing services in Park Street, SEO services in Park Street, social media marketing in Park Street"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Park Street",
+              "item": "https://verdexoventures.com/digital-marketing-agency-park-street"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#service",
+          "name": "Digital marketing in Park Street",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-park-street",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Park Street, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-park-street#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is December enough to carry the year?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Rarely. Rent and staff costs run all year, so we focus on filling weekdays and the monsoon months too."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do food influencers help on Park Street?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The right ones do. We check their followers’ location and engagement before suggesting anyone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do SEO services in Park Street help a restaurant?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly through Google Maps and reviews, which decide who shows up when people search \"restaurant on Park Street\" or \"café near me\"."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you handle social media marketing in Park Street for salons?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes: before-and-after reels, stylist introductions and easy booking links work well for salons."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Park Street"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Park Street",
+      "level": 1,
+      "eyebrow": "Kolkata · Central",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency for Park Street’s restaurants, cafés, salons and offices, based a short drive away near Esplanade. We help you fill tables and appointments all year, not just in December."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing on Kolkata’s food and nightlife street",
+      "level": 2,
+      "eyebrow": "Park Street",
+      "paragraphs": [
+        "Park Street is the city’s best-known street for eating out, from old restaurants to new cafés and bars. In December it becomes the centre of Kolkata’s Christmas and New Year celebrations, with lights and crowds every evening. Any digital marketing agency in Park Street plans December months ahead.",
+        "That makes the rest of the year the real challenge. Diners compare places on Google, Zomato and Instagram before choosing, and a strong online presence keeps tables full on a Tuesday in July too. A digital marketing company in Park Street should plan for both the rush and the quiet months. That’s where social media marketing in Park Street earns its keep.",
+        "The audience here is more English-speaking and brand-aware than in many parts of the city, and content with personality does well. Our SEO services in Park Street lean into that personality too."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Park Street is a short drive from our office near Esplanade, so in-person meetings are easy.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Park Street are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Restaurants, cafés and bars",
+          "titleTag": "h3",
+          "text": "Places competing for diners every evening, not just in December."
+        },
+        {
+          "title": "Salons and wellness",
+          "titleTag": "h3",
+          "text": "Premium salons and studios that depend on bookings and reviews."
+        },
+        {
+          "title": "Offices and agencies",
+          "titleTag": "h3",
+          "text": "Firms in the Park Street area that want B2B visibility."
+        },
+        {
+          "title": "Boutiques and lifestyle shops",
+          "titleTag": "h3",
+          "text": "Stores that need footfall from people already out in the area."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work on Park Street",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Instagram reels with personality",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Food, music and the room itself: social media marketing in Park Street at its best."
+        },
+        {
+          "title": "Reservation links everywhere",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "WhatsApp or booking buttons on every profile and post."
+        },
+        {
+          "title": "December planned early",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Christmas and New Year offers ready by November."
+        },
+        {
+          "title": "Reviews and listings",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Google and food-app ratings managed, a focus of our SEO services in Park Street."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d plan a year for a Park Street café",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Three reels a week through the year, with weekday offers to fill quiet evenings. A Business Profile kept fresh with the menu and photos. From November, a countdown series and early reservations for Christmas Eve and New Year’s Eve, with a WhatsApp booking link. These digital marketing services in Park Street aim to make July as busy as you can, not only December. As a digital marketing company in Park Street’s area, we’d report bookings every month.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Park Street",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Park Street",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Is December enough to carry the year?",
+          "a": "Rarely. Rent and staff costs run all year, so we focus on filling weekdays and the monsoon months too."
+        },
+        {
+          "q": "Do food influencers help on Park Street?",
+          "a": "The right ones do. We check their followers’ location and engagement before suggesting anyone."
+        },
+        {
+          "q": "How do SEO services in Park Street help a restaurant?",
+          "a": "Mostly through Google Maps and reviews, which decide who shows up when people search \"restaurant on Park Street\" or \"café near me\"."
+        },
+        {
+          "q": "Can you handle social media marketing in Park Street for salons?",
+          "a": "Yes: before-and-after reels, stylist introductions and easy booking links work well for salons."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Ballygunge",
+            "href": "/digital-marketing-agency-ballygunge"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Gariahat",
+            "href": "/digital-marketing-agency-gariahat"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is December enough to carry the year?",
+      "a": "Rarely. Rent and staff costs run all year, so we focus on filling weekdays and the monsoon months too."
+    },
+    {
+      "q": "Do food influencers help on Park Street?",
+      "a": "The right ones do. We check their followers’ location and engagement before suggesting anyone."
+    },
+    {
+      "q": "How do SEO services in Park Street help a restaurant?",
+      "a": "Mostly through Google Maps and reviews, which decide who shows up when people search \"restaurant on Park Street\" or \"café near me\"."
+    },
+    {
+      "q": "Can you handle social media marketing in Park Street for salons?",
+      "a": "Yes: before-and-after reels, stylist introductions and easy booking links work well for salons."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-ballygunge",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-gariahat",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-park-street.html"
+}

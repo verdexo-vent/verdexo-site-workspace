@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-hatibagan",
+  "path": "/digital-marketing-agency-hatibagan",
+  "slug": "digital-marketing-agency-hatibagan",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Hatibagan, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in Hatibagan, Kolkata, for clothing and sweet shops: Bengali reels, festival plans and WhatsApp orders.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-hatibagan",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Hatibagan, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in Hatibagan, Kolkata, for clothing and sweet shops: Bengali reels, festival plans and WhatsApp orders.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-hatibagan",
+          "name": "Digital Marketing Agency in Hatibagan, Kolkata | Verdexo",
+          "description": "Digital marketing agency in Hatibagan, Kolkata, for clothing and sweet shops: Bengali reels, festival plans and WhatsApp orders.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Hatibagan, digital marketing company in Hatibagan, digital marketing services in Hatibagan, SEO services in Hatibagan, social media marketing in Hatibagan"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Hatibagan",
+              "item": "https://verdexoventures.com/digital-marketing-agency-hatibagan"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#service",
+          "name": "Digital marketing in Hatibagan",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-hatibagan",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Hatibagan, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-hatibagan#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can old family shops benefit from going online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Very much. Your reputation already exists; online presence lets younger shoppers and new residents find it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we post in Bengali?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually yes for Hatibagan, with some English for younger audiences. We test what your followers prefer."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do SEO services in Hatibagan help with festival orders?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. People search for sweets and shops before festivals, and a complete profile with reviews gets you found."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should social media marketing in Hatibagan start for Puja?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By August, so your collections or specialities are known before the crowds arrive."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Hatibagan"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Hatibagan",
+      "level": 1,
+      "eyebrow": "Kolkata · North",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency for Hatibagan’s clothing shops, sweet shops and local businesses, working from our office near Esplanade. We help North Kolkata shops reach shoppers before they head out."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing in North Kolkata’s shopping street",
+      "level": 2,
+      "eyebrow": "Hatibagan",
+      "paragraphs": [
+        "Hatibagan, on the stretch around Bidhan Sarani, is one of North Kolkata’s busiest shopping areas, known for clothes, footwear and festival shopping, with long-standing sweet shops and eateries and a history of theatre. Any digital marketing agency in Hatibagan has to respect that loyalty.",
+        "Customers come from across North Kolkata, from Shyambazar to Bagbazar and beyond. Many are families who have shopped here for years, but younger shoppers now check Instagram and Google before deciding where to go. A digital marketing company in Hatibagan should help older, trusted shops reach them too. Good social media marketing in Hatibagan brings those younger shoppers in.",
+        "Bengali content usually connects best here, and festivals, especially Durga Puja and Poila Baishakh, drive the biggest shopping weeks. Our SEO services in Hatibagan include Bengali search terms for that reason."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Hatibagan is about 20 minutes from our office near Esplanade, and we can meet you there.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Hatibagan are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Clothing and saree shops",
+          "titleTag": "h3",
+          "text": "Stores that want Puja and Poila Baishakh shoppers to come to them first."
+        },
+        {
+          "title": "Sweet shops and eateries",
+          "titleTag": "h3",
+          "text": "Old favourites and new places that want regulars and festival orders."
+        },
+        {
+          "title": "Footwear and accessories",
+          "titleTag": "h3",
+          "text": "Shops competing for footfall on a busy street."
+        },
+        {
+          "title": "Local services",
+          "titleTag": "h3",
+          "text": "Clinics, tutors and repair shops serving the neighbourhood."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in Hatibagan",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Bengali reels",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "New stock and festival collections: social media marketing in Hatibagan in the local language."
+        },
+        {
+          "title": "Festival calendars",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Puja and Poila Baishakh offers planned well ahead."
+        },
+        {
+          "title": "Order on WhatsApp",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Sweet shops and clothing stores taking orders and enquiries in chat."
+        },
+        {
+          "title": "Maps and reviews",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Accurate profiles and steady reviews, the base of our SEO services in Hatibagan."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a sweet shop in Hatibagan",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A complete Business Profile with photos of the counter and the specialities, and accurate festival hours. A WhatsApp number for bulk and festival orders, shared on every post. Reels of sweets being made, posted twice a week, with a push before Bijoya and Poila Baishakh. These digital marketing services in Hatibagan aim for more orders, not just more followers. As a digital marketing company in Hatibagan, we’d count orders and visits, not followers.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Hatibagan",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Hatibagan",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can old family shops benefit from going online?",
+          "a": "Very much. Your reputation already exists; online presence lets younger shoppers and new residents find it."
+        },
+        {
+          "q": "Should we post in Bengali?",
+          "a": "Usually yes for Hatibagan, with some English for younger audiences. We test what your followers prefer."
+        },
+        {
+          "q": "Do SEO services in Hatibagan help with festival orders?",
+          "a": "Yes. People search for sweets and shops before festivals, and a complete profile with reviews gets you found."
+        },
+        {
+          "q": "When should social media marketing in Hatibagan start for Puja?",
+          "a": "By August, so your collections or specialities are known before the crowds arrive."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Salt Lake Sector V",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can old family shops benefit from going online?",
+      "a": "Very much. Your reputation already exists; online presence lets younger shoppers and new residents find it."
+    },
+    {
+      "q": "Should we post in Bengali?",
+      "a": "Usually yes for Hatibagan, with some English for younger audiences. We test what your followers prefer."
+    },
+    {
+      "q": "Do SEO services in Hatibagan help with festival orders?",
+      "a": "Yes. People search for sweets and shops before festivals, and a complete profile with reviews gets you found."
+    },
+    {
+      "q": "When should social media marketing in Hatibagan start for Puja?",
+      "a": "By August, so your collections or specialities are known before the crowds arrive."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-salt-lake",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-hatibagan.html"
+}

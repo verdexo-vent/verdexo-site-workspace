@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concept B · Paper and green | Verdexo</title>
+<meta name="theme-color" content="#f1efe8">
+<link rel="icon" href="/media/brand/icon-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* Concept B: warm paper, Verdexo green as the one strong colour, real results as order tickets on a rail. */
+:root {
+  --paper: #f1efe8; --paper-2: #fbfaf6; --line: #dedbd0;
+  --ink: #18201b; --ink-2: #4c544e; --green: #13683d; --green-2: #0e5531; --mint: #dff3e4;
+  --sans: "Schibsted Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); }
+body { margin: 0; color: var(--ink); font: 400 16px/1.6 var(--sans); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+p, h1, h2, ul, dl, dd { margin: 0; padding: 0; }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 8px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 50px; padding: 0 24px; border-radius: 999px; font: 600 15px/1 var(--sans); letter-spacing: -.01em; transition: transform .2s var(--ease), box-shadow .2s, background .2s; }
+.btn:active { transform: scale(.97); }
+.btn-green { background: var(--green); color: #fff; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .22), inset 0 -2px 0 rgba(0, 0, 0, .18), 0 10px 20px -10px rgba(19, 104, 61, .7); }
+.btn-green:hover { background: var(--green-2); transform: translateY(-2px); }
+.btn-line { color: var(--ink); background: var(--paper-2); box-shadow: 0 0 0 1px var(--line), 0 2px 0 var(--line); }
+.btn-line:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px #c9c5b8, 0 4px 0 #d3cfc2; }
+.btn-sm { height: 40px; padding: 0 18px; font-size: 14px; }
+
+/* Header: a plain bar with a hairline, like the top of a letterhead */
+.top { display: flex; align-items: center; gap: 28px; max-width: 1200px; margin: 0 auto; padding: 18px 24px; border-bottom: 1px solid var(--line); }
+.top img { width: 118px; height: auto; }
+.links { display: flex; gap: 26px; margin-left: auto; font-size: 15px; color: var(--ink-2); }
+.links a:hover { color: var(--ink); }
+
+.hero { max-width: 1200px; margin: 0 auto; padding: 72px 24px 0; text-align: center; }
+.tag { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 26px; font: 500 13px/1 var(--mono); color: var(--green); }
+.tag::before { content: ""; width: 7px; height: 7px; border-radius: 2px; background: var(--green); }
+h1 { margin-bottom: 20px; font-weight: 600; font-size: clamp(40px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -.045em; text-wrap: balance; }
+h1 .g { color: var(--green); }
+.sub { max-width: 560px; margin: 0 auto; font-size: 18px; line-height: 1.55; color: var(--ink-2); text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
+
+/* The rail and its tickets */
+.rail-wrap { position: relative; max-width: 1040px; margin: 64px auto 0; padding-top: 6px; }
+.rail { position: relative; z-index: 2; height: 22px; border-radius: 6px;
+  background: linear-gradient(180deg, #f7f7f5 0%, #c9ccca 45%, #9ea3a0 55%, #dfe1df 100%);
+  box-shadow: 0 1px 0 #fff inset, 0 8px 14px -6px rgba(24, 32, 27, .35), 0 0 0 1px rgba(24, 32, 27, .12); }
+.rail::before, .rail::after { content: ""; position: absolute; top: 5px; width: 12px; height: 12px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #fff, #8c918e); box-shadow: 0 1px 2px rgba(0, 0, 0, .3); }
+.rail::before { left: 10px; } .rail::after { right: 10px; }
+.tickets { display: flex; justify-content: center; gap: clamp(16px, 3vw, 40px); margin-top: -10px; }
+.ticket { --r: 0deg; position: relative; width: 290px; flex: none; transform-origin: 50% 0; transform: rotate(var(--r)); }
+.ticket .clip { position: absolute; z-index: 3; top: -4px; left: 50%; width: 46px; height: 26px; margin-left: -23px; border-radius: 4px 4px 8px 8px;
+  background: linear-gradient(180deg, #e9ebea, #a7aca9); box-shadow: inset 0 1px 0 #fff, 0 3px 5px rgba(0, 0, 0, .22); }
+.paper { position: relative; padding: 34px 22px 26px; background: var(--paper-2); font: 400 13px/1.5 var(--mono); color: #2f3631; text-align: left;
+  box-shadow: 0 1px 1px rgba(24, 32, 27, .06), 0 12px 24px -10px rgba(24, 32, 27, .28), 0 30px 50px -30px rgba(24, 32, 27, .3);
+  /* torn bottom edge */
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 8px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 12px 8px repeat-x;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - 8px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 12px 8px repeat-x; }
+.paper header { display: flex; justify-content: space-between; padding-bottom: 12px; border-bottom: 1px dashed #c8c4b7; font-size: 12px; font-weight: 500; letter-spacing: .04em; color: #6a6f69; }
+.big { margin: 16px 0 2px; font: 600 54px/1 var(--sans); letter-spacing: -.05em; color: var(--ink); }
+.what { font: 500 15px/1.35 var(--sans); color: var(--ink); }
+.paper dl { display: grid; gap: 6px; margin: 16px 0 14px; padding: 14px 0; border-block: 1px dashed #c8c4b7; }
+.paper dl div { display: flex; justify-content: space-between; gap: 12px; }
+.paper dt { color: #6a6f69; }
+.paper dd { font-weight: 500; color: var(--ink); }
+.stamp { display: inline-block; padding: 4px 8px; border: 1.5px solid var(--green); border-radius: 4px; font-size: 11px; font-weight: 700; letter-spacing: .08em; color: var(--green); transform: rotate(-3deg); }
+.foot { margin-top: 26px; font-size: 14px; color: #6a6f69; }
+.foot a { color: var(--green); font-weight: 600; }
+
+/* Motion: tickets drop onto the rail, then sway a little; hover lifts one */
+.js .in { opacity: 0; transform: translateY(18px); }
+.ready .in { opacity: 1; transform: none; transition: opacity .7s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.js .ticket { opacity: 0; transform: translateY(-40px) rotate(calc(var(--r) * 3)); }
+.ready .ticket { opacity: 1; transform: rotate(var(--r)); transition: opacity .4s ease var(--d), transform 1.4s cubic-bezier(.34, 1.4, .5, 1) var(--d); }
+.ready .ticket.swaying { animation: sway var(--s, 5s) ease-in-out infinite alternate; transition: transform .35s var(--ease); }
+.ready .ticket.swaying:hover { animation-play-state: paused; transform: rotate(0) translateY(6px); }
+@keyframes sway { from { transform: rotate(calc(var(--r) - .8deg)); } to { transform: rotate(calc(var(--r) + .8deg)); } }
+
+@media (max-width: 960px) {
+  .links { display: none; } .top .btn-sm { margin-left: auto; }
+  .tickets { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; padding: 0 24px 40px; margin-inline: -24px; scrollbar-width: none; }
+  .ticket { scroll-snap-align: center; width: 270px; }
+}
+@media (max-width: 600px) {
+  .top { padding: 14px 18px; } .top img { width: 104px; }
+  .hero { padding: 48px 18px 0; }
+  h1 { font-size: clamp(38px, 10.5vw, 46px); }
+  h1 br { display: none; }
+  .sub { font-size: 17px; }
+  .actions { display: grid; max-width: 320px; margin-inline: auto; margin-top: 28px; }
+  .rail-wrap { margin-top: 48px; }
+  .tickets { padding-inline: 18px; margin-inline: -18px; }
+}
+@media (prefers-reduced-motion: reduce) { .js .in, .js .ticket { opacity: 1; transform: rotate(var(--r)); animation: none !important; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="/" aria-label="Verdexo, home"><img src="/media/brand/logo-dark.png" alt="Verdexo Ventures" width="118" height="21"></a>
+  <nav class="links" aria-label="Main"><a href="/services">Services</a><a href="#results">Results</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
+  <a class="btn btn-green btn-sm" href="/contact">Book a call</a>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="t">
+    <p class="tag in" style="--d:.05s">Digital marketing &amp; AI automation · Kolkata</p>
+    <h1 id="t" class="in" style="--d:.12s">Likes don’t pay the bills.<br> <span class="g">Enquiries do.</span></h1>
+    <p class="sub in" style="--d:.22s">We run your Google and Meta ads, make reels people watch and set up AI that replies to every lead. Then we report the one thing that matters: how many people got in touch.</p>
+    <div class="actions in" style="--d:.32s">
+      <a class="btn btn-green" href="/contact">Book a free call <span aria-hidden="true">→</span></a>
+      <a class="btn btn-line" href="#results">See every result</a>
+    </div>
+
+    <div class="rail-wrap" id="results" aria-label="Three results, copied from client ad dashboards">
+      <div class="rail in" style="--d:.4s" aria-hidden="true"></div>
+      <div class="tickets">
+        <article class="ticket" style="--r:-2.2deg; --d:.55s; --s:5.2s">
+          <span class="clip" aria-hidden="true"></span>
+          <div class="paper">
+            <header><span>META ADS</span><span>INDIA</span></header>
+            <p class="big">628</p>
+            <p class="what">WhatsApp chats in 30 days for a local business</p>
+            <dl><div><dt>Dates</dt><dd>13 Jul–11 Aug 2026</dd></div><div><dt>Spent</dt><dd>₹54,472</dd></div><div><dt>Per chat</dt><dd>₹86.74</dd></div></dl>
+            <span class="stamp">FROM THE DASHBOARD</span>
+          </div>
+        </article>
+        <article class="ticket" style="--r:1.2deg; --d:.7s; --s:6s">
+          <span class="clip" aria-hidden="true"></span>
+          <div class="paper">
+            <header><span>GOOGLE ADS</span><span>INDIA</span></header>
+            <p class="big">34.5K</p>
+            <p class="what">tracked conversions from one account</p>
+            <dl><div><dt>Dates</dt><dd>6 Apr–17 Aug 2026</dd></div><div><dt>Clicks</dt><dd>26.3K</dd></div><div><dt>Per conversion</dt><dd>~₹6.60</dd></div></dl>
+            <span class="stamp">FROM THE DASHBOARD</span>
+          </div>
+        </article>
+        <article class="ticket" style="--r:-.6deg; --d:.85s; --s:5.6s">
+          <span class="clip" aria-hidden="true"></span>
+          <div class="paper">
+            <header><span>GOOGLE ADS</span><span>AUSTRALIA</span></header>
+            <p class="big">114</p>
+            <p class="what">conversions for a fitness studio, at $15.36 each</p>
+            <dl><div><dt>Dates</dt><dd>17 Jan–19 Feb 2026</dd></div><div><dt>Clicks</dt><dd>1,280</dd></div><div><dt>Impressions</dt><dd>13.1K</dd></div></dl>
+            <span class="stamp">FROM THE DASHBOARD</span>
+          </div>
+        </article>
+      </div>
+    </div>
+    <p class="foot in" style="--d:1s">Client names hidden. Every number is copied from their Google Ads or Meta Ads dashboard. <a href="#results">See the screenshots</a></p>
+  </section>
+</main>
+
+<script>
+requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));
+// After the drop settles, let each ticket sway gently on the rail
+setTimeout(() => document.querySelectorAll(".ticket").forEach((t) => t.classList.add("swaying")), 2600);
+</script>
+</body>
+</html>

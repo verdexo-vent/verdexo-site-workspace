@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/hyderabad/google-ads",
+  "path": "/locations/hyderabad/google-ads",
+  "slug": "locations__hyderabad__google-ads",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Google Ads & Meta Ads Agency for Hyderabad | Verdexo",
+  "metaDescription": "Google and Meta ads for Hyderabad: Telugu and English campaigns, IT-corridor and old-city targeting, and patient ads that reach other states.",
+  "canonical": "https://verdexoventures.com/locations/hyderabad/google-ads",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads & Meta Ads Agency for Hyderabad | Verdexo",
+  "ogDescription": "Google and Meta ads for Hyderabad: Telugu and English campaigns, IT-corridor and old-city targeting, and patient ads that reach other states.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#webpage",
+          "url": "https://verdexoventures.com/locations/hyderabad/google-ads",
+          "name": "Google Ads & Meta Ads Agency for Hyderabad | Verdexo",
+          "description": "Google and Meta ads for Hyderabad: Telugu and English campaigns, IT-corridor and old-city targeting, and patient ads that reach other states.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad",
+              "item": "https://verdexoventures.com/locations/hyderabad"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Google & Meta ads",
+              "item": "https://verdexoventures.com/locations/hyderabad/google-ads"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#service",
+          "name": "Google Ads and Meta ads in Hyderabad",
+          "serviceType": "Google Ads and Meta ads",
+          "url": "https://verdexoventures.com/locations/hyderabad/google-ads",
+          "description": "Google and Meta ads for Hyderabad: Telugu and English campaigns, IT-corridor and old-city targeting, and patient ads that reach other states.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Telangana"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Performance marketing (PPC)",
+            "url": "https://verdexoventures.com/services/performance-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/google-ads#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should our ads be in Telugu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For local consumer businesses, often yes, at least alongside English. For IT and corporate audiences, English usually works best."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can we target people outside Hyderabad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can target other towns and states, which works well for hospitals and training institutes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should restaurants start Ramzan ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A couple of weeks before Ramzan begins, so you’re already visible when Haleem searches pick up."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly will enquiries come in?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually within days. The first few weeks are spent learning which searches and areas bring real customers."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Hyderabad",
+      "href": "/locations/hyderabad"
+    },
+    {
+      "label": "Google & Meta ads"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Google Ads and Meta ads in Hyderabad",
+      "level": 1,
+      "eyebrow": "Hyderabad",
+      "id": "hero",
+      "paragraphs": [
+        "Campaigns that know which Hyderabad they’re talking to, the IT corridor or the old city, and can reach customers from other towns and states too."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Different sides of the city, different ads",
+      "level": 2,
+      "eyebrow": "Google Ads and Meta ads in Hyderabad",
+      "paragraphs": [
+        "An ad that works in Gachibowli, in English with online booking, may do nothing in Mehdipatnam, where a Telugu or Urdu message and a phone number feel more trustworthy. We split campaigns by area and audience instead of running one for the whole city.",
+        "For hospitals, clinics and training institutes, many customers come from outside Hyderabad. Ads can target towns across Telangana and Andhra Pradesh with messages about travel and stay, which nearby competitors often ignore.",
+        "Ramzan, Sankranti and Bonalu bring clear peaks in searches and spending. Restaurants, retailers and jewellers need their budgets ready before those weeks, not during them.",
+        "The full service, wherever you are: Performance marketing (PPC)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Performance marketing (PPC)",
+          "href": "/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Hyderabad",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Area-split campaigns",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Separate campaigns for the IT corridor, central areas and the old city."
+        },
+        {
+          "title": "Telugu, Urdu and English ads",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Each tested, so you know which brings more enquiries."
+        },
+        {
+          "title": "Out-of-city targeting",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Reach patients and students from other towns and states."
+        },
+        {
+          "title": "Festival budgets",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Spend planned ahead for Ramzan, Sankranti, Bonalu and Diwali."
+        },
+        {
+          "title": "Lead tracking",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Calls, chats and forms tied back to the ad that brought them."
+        },
+        {
+          "title": "Weekly optimisation",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Search terms and budgets reviewed every week."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A first campaign for an IT training institute in Ameerpet",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Search ads on specific courses, like Java full stack, data science and DevOps, targeted at Hyderabad and at graduates in towns across Telangana and Andhra Pradesh searching for training in the city. A Meta campaign in Telugu and English for the next batch, with a demo-class booking. After three weeks we compare cost per enrolled student by course and region and shift the budget.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Should our ads be in Telugu?",
+          "a": "For local consumer businesses, often yes, at least alongside English. For IT and corporate audiences, English usually works best."
+        },
+        {
+          "q": "Can we target people outside Hyderabad?",
+          "a": "Yes. We can target other towns and states, which works well for hospitals and training institutes."
+        },
+        {
+          "q": "When should restaurants start Ramzan ads?",
+          "a": "A couple of weeks before Ramzan begins, so you’re already visible when Haleem searches pick up."
+        },
+        {
+          "q": "How quickly will enquiries come in?",
+          "a": "Usually within days. The first few weeks are spent learning which searches and areas bring real customers."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Hyderabad",
+      "level": 2,
+      "eyebrow": "More in Hyderabad",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Hyderabad.",
+        "Google & Meta ads in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/seo",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Get found by people nearby and by those travelling to Hyderabad for treatment, training or business, on Google, Maps and AI tools."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/social-media-marketing",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Content that tastes like Hyderabad: food, festivals and Telugu or Urdu flavour, planned to turn followers into orders and bookings."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/website-development",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Websites that earn trust quickly, whether you’re a hospital welcoming patients from other states or a supplier selling to manufacturers."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/ai-automation",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Reply to every patient and customer in seconds, in Telugu, Urdu, Hindi or English, and book appointments without tying up your front desk."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Hyderabad",
+          "href": "/locations/hyderabad"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/google-ads-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/google-ads"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/google-ads"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/google-ads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should our ads be in Telugu?",
+      "a": "For local consumer businesses, often yes, at least alongside English. For IT and corporate audiences, English usually works best."
+    },
+    {
+      "q": "Can we target people outside Hyderabad?",
+      "a": "Yes. We can target other towns and states, which works well for hospitals and training institutes."
+    },
+    {
+      "q": "When should restaurants start Ramzan ads?",
+      "a": "A couple of weeks before Ramzan begins, so you’re already visible when Haleem searches pick up."
+    },
+    {
+      "q": "How quickly will enquiries come in?",
+      "a": "Usually within days. The first few weeks are spent learning which searches and areas bring real customers."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/hyderabad",
+    "/services/performance-marketing",
+    "/locations/hyderabad/seo",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/hyderabad/website-development",
+    "/locations/hyderabad/ai-automation",
+    "/google-ads-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/mumbai/google-ads",
+    "/locations/pune/google-ads",
+    "/locations/chennai/google-ads"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__hyderabad__google-ads.html"
+}

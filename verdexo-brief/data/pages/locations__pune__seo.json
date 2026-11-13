@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/pune/seo",
+  "path": "/locations/pune/seo",
+  "slug": "locations__pune__seo",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "SEO Company for Pune Businesses | Verdexo",
+  "metaDescription": "SEO for Pune businesses: Google Maps for local services, B2B SEO for Pimpri-Chinchwad manufacturers, course pages for institutes and AI search.",
+  "canonical": "https://verdexoventures.com/locations/pune/seo",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "SEO Company for Pune Businesses | Verdexo",
+  "ogDescription": "SEO for Pune businesses: Google Maps for local services, B2B SEO for Pimpri-Chinchwad manufacturers, course pages for institutes and AI search.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune/seo#webpage",
+          "url": "https://verdexoventures.com/locations/pune/seo",
+          "name": "SEO Company for Pune Businesses | Verdexo",
+          "description": "SEO for Pune businesses: Google Maps for local services, B2B SEO for Pimpri-Chinchwad manufacturers, course pages for institutes and AI search.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/pune/seo#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune/seo#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "SEO & local search",
+              "item": "https://verdexoventures.com/locations/pune/seo"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune/seo#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune/seo#service",
+          "name": "SEO and local search in Pune",
+          "serviceType": "SEO and local search",
+          "url": "https://verdexoventures.com/locations/pune/seo",
+          "description": "SEO for Pune businesses: Google Maps for local services, B2B SEO for Pimpri-Chinchwad manufacturers, course pages for institutes and AI search.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Search engine optimisation (SEO)",
+            "url": "https://verdexoventures.com/services/seo"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune/seo#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does SEO work for B2B manufacturers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Buyers search for specific products and processes, and clear product pages rank well for those searches."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do we rank in a different part of Pune?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google Maps strongly favours nearby businesses. If you serve another area, a useful page about it and reviews from customers there help."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should coaching institutes have a page per course?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Students search for specific courses, and a clear page for each one ranks and converts better."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Maps changes can show within weeks. Product and course pages usually take a few months to rank well."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune",
+      "href": "/locations/pune"
+    },
+    {
+      "label": "SEO & local search"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "SEO in Pune",
+      "level": 1,
+      "eyebrow": "Pune",
+      "id": "hero",
+      "paragraphs": [
+        "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Local SEO and B2B SEO are different jobs",
+      "level": 2,
+      "eyebrow": "SEO and local search in Pune",
+      "paragraphs": [
+        "For clinics, cafés, gyms and coaching centres, local SEO is mostly about Google Maps: a complete Business Profile, good reviews and being close to the searcher. Pune’s areas are distinct enough that Google rarely shows a Hadapsar business to someone searching in Aundh.",
+        "For manufacturers and suppliers in Pimpri-Chinchwad, Chakan and Bhosari, SEO is about product and process searches from buyers across India and abroad. Clear product pages with specifications often matter more than anything else.",
+        "Education businesses sit in between: they need local visibility and pages for each course, ready before every admission season.",
+        "The full service, wherever you are: Search engine optimisation (SEO)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Search engine optimisation (SEO)",
+          "href": "/services/seo"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Pune",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Maps for local businesses",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Profiles, photos, services and reviews for each branch."
+        },
+        {
+          "title": "B2B product pages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Specs, materials and capabilities written for buyers’ searches."
+        },
+        {
+          "title": "Course and batch pages",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "One clear page per course, updated before each season."
+        },
+        {
+          "title": "Directory and IndiaMART listings",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Consistent details where Pune buyers and students look."
+        },
+        {
+          "title": "Technical fixes",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Speed, mobile and indexing issues sorted out."
+        },
+        {
+          "title": "AI search (GEO)",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Clear answers and trusted mentions for AI recommendations."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Where we’d start for a manufacturing supplier in Bhosari",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A page for each capability, like CNC machining, sheet metal and fabrication, listing materials, tolerances, industries served and minimum orders. Photos of the shop floor. An updated IndiaMART and directory presence with the same details. A request-for-quote form on every page. Searches for specific processes plus \"Pune\" are usually the first to bring enquiries.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Does SEO work for B2B manufacturers?",
+          "a": "Yes. Buyers search for specific products and processes, and clear product pages rank well for those searches."
+        },
+        {
+          "q": "How do we rank in a different part of Pune?",
+          "a": "Google Maps strongly favours nearby businesses. If you serve another area, a useful page about it and reviews from customers there help."
+        },
+        {
+          "q": "Should coaching institutes have a page per course?",
+          "a": "Yes. Students search for specific courses, and a clear page for each one ranks and converts better."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Maps changes can show within weeks. Product and course pages usually take a few months to rank well."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Pune",
+      "level": 2,
+      "eyebrow": "More in Pune",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Pune.",
+        "SEO & local search in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/pune/google-ads",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/pune/social-media-marketing",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/pune/website-development",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/pune/ai-automation",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Pune",
+          "href": "/locations/pune"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/seo-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/seo-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/seo-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/seo"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/seo"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/seo"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Does SEO work for B2B manufacturers?",
+      "a": "Yes. Buyers search for specific products and processes, and clear product pages rank well for those searches."
+    },
+    {
+      "q": "How do we rank in a different part of Pune?",
+      "a": "Google Maps strongly favours nearby businesses. If you serve another area, a useful page about it and reviews from customers there help."
+    },
+    {
+      "q": "Should coaching institutes have a page per course?",
+      "a": "Yes. Students search for specific courses, and a clear page for each one ranks and converts better."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "Maps changes can show within weeks. Product and course pages usually take a few months to rank well."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/pune",
+    "/services/seo",
+    "/locations/pune/google-ads",
+    "/locations/pune/social-media-marketing",
+    "/locations/pune/website-development",
+    "/locations/pune/ai-automation",
+    "/seo-company-kolkata",
+    "/seo-company-bangalore",
+    "/seo-company-delhi",
+    "/locations/mumbai/seo",
+    "/locations/hyderabad/seo",
+    "/locations/chennai/seo"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune__seo.html"
+}

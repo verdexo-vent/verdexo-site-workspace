@@ -1,0 +1,391 @@
+{
+  "url": "https://verdexoventures.com/contact",
+  "path": "/contact",
+  "slug": "contact",
+  "type": "Main pages",
+  "template": "framer",
+  "title": "Contact Verdexo | Book a Discovery Call",
+  "metaDescription": "Tell Verdexo what you need, from Google and Meta ads to short-form video and AI automation. Send an enquiry and we’ll reply within one working day.",
+  "canonical": "https://verdexoventures.com/contact",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Contact Verdexo | Book a Discovery Call",
+  "ogDescription": "Tell Verdexo what you need, from Google and Meta ads to short-form video and AI automation. Send an enquiry and we’ll reply within one working day.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ],
+          "description": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+          "knowsAbout": [
+            "Google Ads",
+            "Meta Ads",
+            "Short-form video",
+            "AI avatar videos",
+            "AI receptionists",
+            "WhatsApp automation",
+            "AI agents",
+            "Search engine optimisation",
+            "Generative engine optimisation",
+            "Website development"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://verdexoventures.com/#website",
+          "url": "https://verdexoventures.com/",
+          "name": "Verdexo Ventures",
+          "publisher": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/#webpage",
+          "url": "https://verdexoventures.com/",
+          "name": "Google Ads, Video & AI Automation Agency | Verdexo",
+          "description": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+          "isPartOf": {
+            "@id": "https://verdexoventures.com/#website"
+          },
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "primaryImageOfPage": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How soon will I see results?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does it cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need a big ad budget?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is an AI receptionist?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who do you work with?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I start with one service?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What will reports look like?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": null,
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Let’s talk about your business goals.",
+      "level": 1,
+      "eyebrow": "Book a call",
+      "framerName": "Hero section",
+      "paragraphs": [
+        "Tell us what you need and which services interest you. We’ll reply within one working day.",
+        "Prefer to talk?",
+        "Still deciding? Browse all our services, read how we run Google and Meta ads, AI receptionists and websites, or meet the team first."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Visit our Kolkata office",
+          "text": "",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "links": [
+            {
+              "label": "Get directions on Google Maps →",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Digital marketing agency in Kolkata",
+              "href": "/digital-marketing-agency-kolkata"
+            }
+          ]
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Explore Services",
+          "href": "/services"
+        },
+        {
+          "label": "Our Work",
+          "href": "/#our-work"
+        },
+        {
+          "label": "Call +91 98300 92595",
+          "href": "tel:+919830092595"
+        },
+        {
+          "label": "WhatsApp us",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ],
+      "inlineLinks": [
+        {
+          "text": "all our services",
+          "href": "/services"
+        },
+        {
+          "text": "Google and Meta ads",
+          "href": "/services/performance-marketing"
+        },
+        {
+          "text": "AI receptionists",
+          "href": "/services/ai-customer-support"
+        },
+        {
+          "text": "websites",
+          "href": "/services/website-development"
+        },
+        {
+          "text": "meet the team",
+          "href": "/about"
+        }
+      ],
+      "forms": [
+        {
+          "labels": [
+            "Full Name",
+            "Phone Number",
+            "Email Address",
+            "Select Service",
+            "Message",
+            "Request a discovery call"
+          ],
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "Name",
+              "placeholder": "Jane Smith",
+              "required": true
+            },
+            {
+              "tag": "input",
+              "type": "tel",
+              "name": "Phone Number",
+              "placeholder": "+123 456 789 00"
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "name": "Email Address",
+              "placeholder": "test@gmail.com",
+              "required": true
+            },
+            {
+              "tag": "select",
+              "name": "Services",
+              "options": [
+                "Select…",
+                "Short-form Content & AI Avatars",
+                "AI Receptionist, Automation & Web",
+                "Paid Ads, SEO & SMO"
+              ]
+            },
+            {
+              "tag": "textarea",
+              "name": "Message",
+              "placeholder": "Tell us about your bussiness...",
+              "required": true
+            }
+          ],
+          "submit": "Request a discovery call"
+        }
+      ]
+    },
+    {
+      "heading": "Questions we’re often asked",
+      "level": 2,
+      "eyebrow": "FAQ's",
+      "framerName": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How soon will I see results?",
+          "a": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+        },
+        {
+          "q": "How much does it cost?",
+          "a": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+        },
+        {
+          "q": "Do I need a big ad budget?",
+          "a": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+        },
+        {
+          "q": "What is an AI receptionist?",
+          "a": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+        },
+        {
+          "q": "Who do you work with?",
+          "a": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+        },
+        {
+          "q": "Can I start with one service?",
+          "a": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+        },
+        {
+          "q": "What will reports look like?",
+          "a": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How soon will I see results?",
+      "a": "Depends on what we’re doing. Ads can start bringing in enquiries fairly quickly once they’re live. SEO and content are slower and build up over a few months. We’ll give you an honest estimate on the call."
+    },
+    {
+      "q": "How much does it cost?",
+      "a": "That depends on what you need, so we quote each job separately. Your ad budget goes straight to Google or Meta and isn’t part of our fee."
+    },
+    {
+      "q": "Do I need a big ad budget?",
+      "a": "No. Some of our recent results came from small budgets. The packaging supplier spent $2.15K in total, for example. We’ll suggest a budget that makes sense for you."
+    },
+    {
+      "q": "What is an AI receptionist?",
+      "a": "It’s an AI assistant that picks up calls or chats when you can’t. It answers common questions, takes down the person’s details and can book appointments at any time of day. Anything it can’t deal with gets passed to you."
+    },
+    {
+      "q": "Who do you work with?",
+      "a": "Mostly clinics, law firms, visa consultants, growing businesses and people building a personal brand. Our ad clients are in India and Australia."
+    },
+    {
+      "q": "Can I start with one service?",
+      "a": "Yes. Pick ads, content or a website to begin with, and add more later if you want."
+    },
+    {
+      "q": "What will reports look like?",
+      "a": "Simple ones. They show what we worked on, what it cost and how many people got in touch. We’ll agree how often you get them when we plan the work."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/services",
+    "/#our-work",
+    "/services/performance-marketing",
+    "/services/ai-customer-support",
+    "/services/website-development",
+    "/about",
+    "/digital-marketing-agency-kolkata"
+  ],
+  "images": [
+    {
+      "src": "/assets/81bbd4dfd85613c6.jpg",
+      "alt": ""
+    },
+    {
+      "src": "/assets/c49273d00999467e.png",
+      "alt": ""
+    }
+  ],
+  "videos": [],
+  "source": "raw/rendered/contact.html"
+}

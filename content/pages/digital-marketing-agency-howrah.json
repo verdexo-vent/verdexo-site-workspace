@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-howrah",
+  "path": "/digital-marketing-agency-howrah",
+  "slug": "digital-marketing-agency-howrah",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Howrah | Verdexo",
+  "metaDescription": "Digital marketing agency in Howrah for manufacturers, wholesalers and shops: product pages, IndiaMART, WhatsApp and Google Maps.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-howrah",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Howrah | Verdexo",
+  "ogDescription": "Digital marketing agency in Howrah for manufacturers, wholesalers and shops: product pages, IndiaMART, WhatsApp and Google Maps.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-howrah",
+          "name": "Digital Marketing Agency in Howrah | Verdexo",
+          "description": "Digital marketing agency in Howrah for manufacturers, wholesalers and shops: product pages, IndiaMART, WhatsApp and Google Maps.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Howrah, digital marketing company in Howrah, digital marketing services in Howrah, SEO services in Howrah, social media marketing in Howrah"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Howrah",
+              "item": "https://verdexoventures.com/digital-marketing-agency-howrah"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#service",
+          "name": "Digital marketing in Howrah",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-howrah",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Howrah",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-howrah#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do small manufacturers need digital marketing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, increasingly. Buyers search online for new suppliers, and a clear website and listings get you onto their shortlist."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you help clothing wholesalers near Mangla Haat?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes: catalogues, WhatsApp ordering and B2B listings that reach retailers in other districts and states."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do SEO services in Howrah help local shops?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, through Google Maps, reviews and accurate timings, which decide who shows up for nearby searches."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is social media marketing in Howrah useful for factories?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In a practical way: posts of completed work and capabilities build trust with buyers who check you out before calling."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Howrah"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Howrah",
+      "level": 1,
+      "eyebrow": "Howrah · Across the river",
+      "id": "hero",
+      "paragraphs": [
+        "Looking for a digital marketing agency in Howrah? We help the city’s manufacturers, wholesalers, shops and service businesses reach buyers across Bengal and beyond."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing in Howrah’s trade and industry",
+      "level": 2,
+      "eyebrow": "Howrah",
+      "paragraphs": [
+        "Howrah, across the Hooghly from Kolkata, is home to one of India’s busiest railway stations, the famous bridge and a long history of engineering workshops and small factories. It also has big wholesale markets, including Mangla Haat for clothing. A digital marketing agency in Howrah has to work for both factories and shops.",
+        "Many Howrah businesses sell to other businesses: retailers, contractors and factories. Their buyers find suppliers through Google, IndiaMART and WhatsApp rather than Instagram. A digital marketing company in Howrah should build around those channels.",
+        "Local shops and services serve a large residential population too, where Bengali and Hindi both matter and Google Maps drives footfall. Our SEO services in Howrah cover both Bengali and Hindi searches."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Howrah is a short trip across the river from our office near Esplanade, and we can visit you.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Howrah are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Engineering and fabrication units",
+          "titleTag": "h3",
+          "text": "Workshops and small factories selling to industrial buyers."
+        },
+        {
+          "title": "Clothing wholesalers",
+          "titleTag": "h3",
+          "text": "Traders around Mangla Haat selling to retailers across eastern India."
+        },
+        {
+          "title": "Local shops and clinics",
+          "titleTag": "h3",
+          "text": "Neighbourhood businesses serving Howrah’s residential areas."
+        },
+        {
+          "title": "Transport and logistics",
+          "titleTag": "h3",
+          "text": "Businesses serving traders who move goods through Howrah."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in Howrah",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Product and capability pages",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Pages that rank for what you make, the core of our SEO services in Howrah."
+        },
+        {
+          "title": "IndiaMART and directories",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Listings with real photos, specs and minimum orders."
+        },
+        {
+          "title": "WhatsApp catalogues",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Prices and photos shared quickly with buyers anywhere."
+        },
+        {
+          "title": "Practical posts",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Social media marketing in Howrah that shows work done, stock and dispatch."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a fabrication unit in Howrah",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A simple website with a page for each process, the machines you have and the industries you serve, with photos of real work. An updated IndiaMART listing. Google search ads for specific fabrication work in Kolkata and Howrah, aimed at contractors and factories. These digital marketing services in Howrah aim for enquiries with drawings and quantities, not just calls. As a digital marketing company in Howrah, we’d track which enquiries turn into orders.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Howrah",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Howrah",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do small manufacturers need digital marketing?",
+          "a": "Yes, increasingly. Buyers search online for new suppliers, and a clear website and listings get you onto their shortlist."
+        },
+        {
+          "q": "Can you help clothing wholesalers near Mangla Haat?",
+          "a": "Yes: catalogues, WhatsApp ordering and B2B listings that reach retailers in other districts and states."
+        },
+        {
+          "q": "Do SEO services in Howrah help local shops?",
+          "a": "Yes, through Google Maps, reviews and accurate timings, which decide who shows up for nearby searches."
+        },
+        {
+          "q": "Is social media marketing in Howrah useful for factories?",
+          "a": "In a practical way: posts of completed work and capabilities build trust with buyers who check you out before calling."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do small manufacturers need digital marketing?",
+      "a": "Yes, increasingly. Buyers search online for new suppliers, and a clear website and listings get you onto their shortlist."
+    },
+    {
+      "q": "Can you help clothing wholesalers near Mangla Haat?",
+      "a": "Yes: catalogues, WhatsApp ordering and B2B listings that reach retailers in other districts and states."
+    },
+    {
+      "q": "Do SEO services in Howrah help local shops?",
+      "a": "Yes, through Google Maps, reviews and accurate timings, which decide who shows up for nearby searches."
+    },
+    {
+      "q": "Is social media marketing in Howrah useful for factories?",
+      "a": "In a practical way: posts of completed work and capabilities build trust with buyers who check you out before calling."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-howrah.html"
+}

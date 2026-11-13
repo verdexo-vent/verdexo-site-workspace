@@ -1,0 +1,396 @@
+{
+  "url": "https://verdexoventures.com/services",
+  "path": "/services",
+  "slug": "services",
+  "type": "Main pages",
+  "template": "static-vx",
+  "title": "Digital Marketing & AI Automation Services | Verdexo",
+  "metaDescription": "Performance marketing, SEO, social media, websites, personal branding, AI and WhatsApp automation, CRM and custom software from Verdexo.",
+  "canonical": "https://verdexoventures.com/services",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing & AI Automation Services | Verdexo",
+  "ogDescription": "Performance marketing, SEO, social media, websites, personal branding, AI and WhatsApp automation, CRM and custom software from Verdexo.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://verdexoventures.com/services#webpage",
+          "url": "https://verdexoventures.com/services",
+          "name": "Services",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "hasPart": [
+            {
+              "@type": "Service",
+              "name": "Performance marketing (PPC)",
+              "url": "https://verdexoventures.com/services/performance-marketing"
+            },
+            {
+              "@type": "Service",
+              "name": "Search engine optimisation (SEO)",
+              "url": "https://verdexoventures.com/services/seo"
+            },
+            {
+              "@type": "Service",
+              "name": "Social media marketing",
+              "url": "https://verdexoventures.com/services/social-media-marketing"
+            },
+            {
+              "@type": "Service",
+              "name": "Content creation and copywriting",
+              "url": "https://verdexoventures.com/services/copywriting"
+            },
+            {
+              "@type": "Service",
+              "name": "Website development",
+              "url": "https://verdexoventures.com/services/website-development"
+            },
+            {
+              "@type": "Service",
+              "name": "Video editing",
+              "url": "https://verdexoventures.com/services/video-editing"
+            },
+            {
+              "@type": "Service",
+              "name": "Influencer marketing",
+              "url": "https://verdexoventures.com/services/influencer-marketing"
+            },
+            {
+              "@type": "Service",
+              "name": "Content writing",
+              "url": "https://verdexoventures.com/services/content-writing"
+            },
+            {
+              "@type": "Service",
+              "name": "AI chatbots",
+              "url": "https://verdexoventures.com/services/ai-chatbots"
+            },
+            {
+              "@type": "Service",
+              "name": "AI customer support",
+              "url": "https://verdexoventures.com/services/ai-customer-support"
+            },
+            {
+              "@type": "Service",
+              "name": "WhatsApp automation",
+              "url": "https://verdexoventures.com/services/whatsapp-automation"
+            },
+            {
+              "@type": "Service",
+              "name": "Social media automation",
+              "url": "https://verdexoventures.com/services/social-media-automation"
+            },
+            {
+              "@type": "Service",
+              "name": "CRM automation",
+              "url": "https://verdexoventures.com/services/crm-automation"
+            },
+            {
+              "@type": "Service",
+              "name": "CRM creation",
+              "url": "https://verdexoventures.com/services/crm-development"
+            },
+            {
+              "@type": "Service",
+              "name": "Custom software",
+              "url": "https://verdexoventures.com/services/custom-software"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Everything you need to grow, in one place.",
+      "level": 1,
+      "eyebrow": "Our services",
+      "id": "hero",
+      "paragraphs": [
+        "Marketing to bring people in, content to build trust, AI to reply faster and software to keep it all running. Start with one service or combine them into one plan."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Pick a service, or combine a few",
+      "level": 2,
+      "eyebrow": "What we do",
+      "paragraphs": [
+        "Not sure where to start? Book a call and we’ll tell you honestly which of these would make the biggest difference for you.",
+        "Scroll to move through each group, or pick one.",
+        "Want to know who you’d be working with? Meet the team. Want proof first? See results from real ad dashboards."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Digital marketing",
+          "titleTag": "h3",
+          "text": "Get found by the right people and turn their interest into calls, chats and bookings.",
+          "items": [
+            {
+              "title": "Performance marketing (PPC)",
+              "text": "Google and Meta ads set up to bring in calls, WhatsApp chats and bookings.",
+              "link": "/services/performance-marketing"
+            },
+            {
+              "title": "Search engine optimisation (SEO)",
+              "text": "Show up on Google and in AI answers when people search for what you do.",
+              "link": "/services/seo"
+            },
+            {
+              "title": "Social media marketing",
+              "text": "Profiles and posts that build trust and give people a reason to get in touch.",
+              "link": "/services/social-media-marketing"
+            },
+            {
+              "title": "Content creation and copywriting",
+              "text": "Words for your website, ads and posts that make people want to reply.",
+              "link": "/services/copywriting"
+            },
+            {
+              "title": "Website development",
+              "text": "Fast, mobile-friendly websites built to turn visits into enquiries.",
+              "link": "/services/website-development"
+            }
+          ],
+          "panelId": "marketing"
+        },
+        {
+          "title": "Personal branding",
+          "titleTag": "h3",
+          "text": "Turn what you know into content people recognise you for.",
+          "items": [
+            {
+              "title": "Video editing",
+              "text": "Reels, Shorts and AI avatar videos edited to hold attention to the end.",
+              "link": "/services/video-editing"
+            },
+            {
+              "title": "Influencer marketing",
+              "text": "Creators who already have your customers’ attention, working with you.",
+              "link": "/services/influencer-marketing"
+            },
+            {
+              "title": "Content writing",
+              "text": "LinkedIn posts, articles and scripts written in your voice.",
+              "link": "/services/content-writing"
+            }
+          ],
+          "panelId": "branding"
+        },
+        {
+          "title": "AI automation",
+          "titleTag": "h3",
+          "text": "Reply faster, follow up on time and stop doing the same tasks by hand.",
+          "items": [
+            {
+              "title": "AI chatbots",
+              "text": "A chatbot on your website that answers questions and captures leads 24/7.",
+              "link": "/services/ai-chatbots"
+            },
+            {
+              "title": "AI customer support",
+              "text": "An AI receptionist that handles routine questions so your team can focus.",
+              "link": "/services/ai-customer-support"
+            },
+            {
+              "title": "WhatsApp automation",
+              "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+              "link": "/services/whatsapp-automation"
+            },
+            {
+              "title": "Social media automation",
+              "text": "Scheduling, auto-replies and DM flows that save hours every week.",
+              "link": "/services/social-media-automation"
+            },
+            {
+              "title": "CRM automation",
+              "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+              "link": "/services/crm-automation"
+            }
+          ],
+          "panelId": "automation"
+        },
+        {
+          "title": "Software",
+          "titleTag": "h3",
+          "text": "Tools built around the way your business actually works.",
+          "items": [
+            {
+              "title": "CRM creation",
+              "text": "A CRM built around your sales process, not the other way round.",
+              "link": "/services/crm-development"
+            },
+            {
+              "title": "Custom software",
+              "text": "Web apps, dashboards and internal tools built for how you work.",
+              "link": "/services/custom-software"
+            }
+          ],
+          "panelId": "software"
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Book a call",
+          "href": "/contact"
+        },
+        {
+          "text": "Meet the team",
+          "href": "/about"
+        },
+        {
+          "text": "See results from real ad dashboards",
+          "href": "/#verdexo-results"
+        }
+      ],
+      "tabs": [
+        [
+          {
+            "label": "Digital marketing",
+            "note": "5 services",
+            "panel": "marketing"
+          },
+          {
+            "label": "Personal branding",
+            "note": "3 services",
+            "panel": "branding"
+          },
+          {
+            "label": "AI automation",
+            "note": "5 services",
+            "panel": "automation"
+          },
+          {
+            "label": "Software",
+            "note": "2 services",
+            "panel": "software"
+          }
+        ]
+      ]
+    }
+  ],
+  "faqs": [],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services/performance-marketing",
+    "/services/seo",
+    "/services/social-media-marketing",
+    "/services/copywriting",
+    "/services/website-development",
+    "/services/video-editing",
+    "/services/influencer-marketing",
+    "/services/content-writing",
+    "/services/ai-chatbots",
+    "/services/ai-customer-support",
+    "/services/whatsapp-automation",
+    "/services/social-media-automation",
+    "/services/crm-automation",
+    "/services/crm-development",
+    "/services/custom-software",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services.html"
+}

@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/hyderabad/social-media-marketing",
+  "path": "/locations/hyderabad/social-media-marketing",
+  "slug": "locations__hyderabad__social-media-marketing",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency for Hyderabad | Verdexo",
+  "metaDescription": "Instagram and Facebook for Hyderabad brands: food and Ramzan content, Telugu and Urdu reels, local creators and DMs that turn into orders.",
+  "canonical": "https://verdexoventures.com/locations/hyderabad/social-media-marketing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency for Hyderabad | Verdexo",
+  "ogDescription": "Instagram and Facebook for Hyderabad brands: food and Ramzan content, Telugu and Urdu reels, local creators and DMs that turn into orders.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#webpage",
+          "url": "https://verdexoventures.com/locations/hyderabad/social-media-marketing",
+          "name": "Social Media Marketing Agency for Hyderabad | Verdexo",
+          "description": "Instagram and Facebook for Hyderabad brands: food and Ramzan content, Telugu and Urdu reels, local creators and DMs that turn into orders.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad",
+              "item": "https://verdexoventures.com/locations/hyderabad"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Social media",
+              "item": "https://verdexoventures.com/locations/hyderabad/social-media-marketing"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#service",
+          "name": "Social media marketing in Hyderabad",
+          "serviceType": "Social media marketing",
+          "url": "https://verdexoventures.com/locations/hyderabad/social-media-marketing",
+          "description": "Instagram and Facebook for Hyderabad brands: food and Ramzan content, Telugu and Urdu reels, local creators and DMs that turn into orders.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Telangana"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Social media marketing",
+            "url": "https://verdexoventures.com/services/social-media-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/social-media-marketing#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do food influencers work in Hyderabad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Very well, when their followers are local. We check location and engagement before suggesting anyone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we post in Telugu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often a mix works best. Telugu or Urdu lines in captions and voiceovers, with English for wider reach."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should we plan Ramzan content?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Three to four weeks ahead, so shoots, creators and offers are ready from day one."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can social media bring direct orders?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We set up WhatsApp ordering and delivery links, and report on orders, not just likes."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Hyderabad",
+      "href": "/locations/hyderabad"
+    },
+    {
+      "label": "Social media"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media marketing in Hyderabad",
+      "level": 1,
+      "eyebrow": "Hyderabad",
+      "id": "hero",
+      "paragraphs": [
+        "Content that tastes like Hyderabad: food, festivals and Telugu or Urdu flavour, planned to turn followers into orders and bookings."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "A city that scrolls for food",
+      "level": 2,
+      "eyebrow": "Social media marketing in Hyderabad",
+      "paragraphs": [
+        "Hyderabad’s social media is driven by food more than almost anywhere: biryani, Haleem, Irani chai and an endless stream of new cafés. For restaurants and food brands, reels and reviews from local creators can fill tables quickly.",
+        "The festival calendar gives plenty to work with: Sankranti, Bonalu, Bathukamma, Ganesh Chaturthi, Diwali and above all Ramzan, when evenings in the old city and food content everywhere peak.",
+        "Language helps content feel local. Telugu and Dakhini or Urdu lines, used naturally, often get more shares than English-only posts, especially for neighbourhood businesses.",
+        "The full service, wherever you are: Social media marketing."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Hyderabad",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Food-first reels",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Short videos of dishes, kitchens and customers that make people hungry."
+        },
+        {
+          "title": "Ramzan and festival plans",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Content and offers planned weeks ahead of each peak."
+        },
+        {
+          "title": "Telugu and Urdu captions",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Local language used where it helps, not forced."
+        },
+        {
+          "title": "Hyderabad creators",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Food and lifestyle creators matched to your customers."
+        },
+        {
+          "title": "Order-ready profiles",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Menus, delivery links and WhatsApp easy to find."
+        },
+        {
+          "title": "Monthly review",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "What drove orders, visits and messages, and what we’ll change."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Ramzan for a restaurant in Gachibowli",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "From two weeks before Ramzan: reels of the Haleem being prepared through the day, stories with iftar timings and pre-order links on WhatsApp, and two food creators visiting in the first week. Daily posts with the evening’s specials. A small boost to people within a few kilometres between 4 and 7 pm, when people plan their iftar.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do food influencers work in Hyderabad?",
+          "a": "Very well, when their followers are local. We check location and engagement before suggesting anyone."
+        },
+        {
+          "q": "Should we post in Telugu?",
+          "a": "Often a mix works best. Telugu or Urdu lines in captions and voiceovers, with English for wider reach."
+        },
+        {
+          "q": "When should we plan Ramzan content?",
+          "a": "Three to four weeks ahead, so shoots, creators and offers are ready from day one."
+        },
+        {
+          "q": "Can social media bring direct orders?",
+          "a": "Yes. We set up WhatsApp ordering and delivery links, and report on orders, not just likes."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Hyderabad",
+      "level": 2,
+      "eyebrow": "More in Hyderabad",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Hyderabad.",
+        "Social media in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/google-ads",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Campaigns that know which Hyderabad they’re talking to, the IT corridor or the old city, and can reach customers from other towns and states too."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/seo",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Get found by people nearby and by those travelling to Hyderabad for treatment, training or business, on Google, Maps and AI tools."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/website-development",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Websites that earn trust quickly, whether you’re a hospital welcoming patients from other states or a supplier selling to manufacturers."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/ai-automation",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Reply to every patient and customer in seconds, in Telugu, Urdu, Hindi or English, and book appointments without tying up your front desk."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Hyderabad",
+          "href": "/locations/hyderabad"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/social-media-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/social-media-marketing-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/social-media-marketing"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do food influencers work in Hyderabad?",
+      "a": "Very well, when their followers are local. We check location and engagement before suggesting anyone."
+    },
+    {
+      "q": "Should we post in Telugu?",
+      "a": "Often a mix works best. Telugu or Urdu lines in captions and voiceovers, with English for wider reach."
+    },
+    {
+      "q": "When should we plan Ramzan content?",
+      "a": "Three to four weeks ahead, so shoots, creators and offers are ready from day one."
+    },
+    {
+      "q": "Can social media bring direct orders?",
+      "a": "Yes. We set up WhatsApp ordering and delivery links, and report on orders, not just likes."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/hyderabad",
+    "/services/social-media-marketing",
+    "/locations/hyderabad/google-ads",
+    "/locations/hyderabad/seo",
+    "/locations/hyderabad/website-development",
+    "/locations/hyderabad/ai-automation",
+    "/social-media-marketing-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/social-media-marketing-agency-delhi",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/pune/social-media-marketing",
+    "/locations/chennai/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__hyderabad__social-media-marketing.html"
+}

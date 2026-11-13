@@ -1,0 +1,513 @@
+{
+  "_notes": [
+    "Captured from the rendered pages (verdexo-content.js applied), desktop breakpoint.",
+    "Every page shares the same header bar, footer and closing call-to-action band; these are excluded from pages/*.json sections.",
+    "Static pages (all except / and /contact) use a plain-HTML menu (staticMenu). The Framer pages (/ and /contact) use Framer's pop-out menu (framerMenu), read in the browser with the menu open.",
+    "No copyright line, legal links, privacy link or company registration text appears in the header, menus or footer of any extracted page."
+  ],
+  "brand": {
+    "name": "Verdexo",
+    "logoDark": {
+      "src": "/media/brand/logo-dark.png",
+      "alt": "Verdexo Ventures logo"
+    },
+    "logoLight": {
+      "src": "/media/brand/logo-light.png",
+      "alt": "Verdexo Ventures logo",
+      "href": "/"
+    },
+    "logoLinkAriaLabel": "Verdexo, home"
+  },
+  "header": {
+    "logoHref": "/",
+    "menuButton": {
+      "ariaLabel": "Open menu"
+    },
+    "cta": {
+      "label": "Book a call",
+      "href": "/contact"
+    }
+  },
+  "staticMenu": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Process",
+      "href": "/#process"
+    },
+    {
+      "label": "Our work",
+      "href": "/#our-work"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "framerMenu": {
+    "source": "browser, menu opened on / (Framer dropdown; links rewritten by verdexo-content.js)",
+    "columns": [
+      {
+        "heading": "Main Links",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Process",
+            "href": "/#process"
+          },
+          {
+            "label": "Pricing",
+            "href": "/#pricing"
+          },
+          {
+            "label": "Who We Help",
+            "href": "/#testimonials"
+          }
+        ]
+      },
+      {
+        "heading": "Other Pages",
+        "links": [
+          {
+            "label": "Our Work",
+            "href": "/#our-work"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          },
+          {
+            "label": "Locations",
+            "href": "/locations"
+          }
+        ]
+      }
+    ],
+    "followUs": {
+      "label": "Follow us on",
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/verdexomedia/"
+        }
+      ]
+    },
+    "card": {
+      "pill": "Free discovery call",
+      "heading": "Let’s turn your marketing into calls and bookings.",
+      "text": "Tell us where things stand and we’ll show you what we’d change first. We reply within one working day.",
+      "stats": [
+        {
+          "value": "34.5K",
+          "label": "conversions from one Google Ads account"
+        },
+        {
+          "value": "₹4.77",
+          "label": "average cost per click"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    }
+  },
+  "footer": {
+    "logo": {
+      "src": "/media/brand/logo-light.png",
+      "alt": "Verdexo Ventures logo",
+      "href": "/"
+    },
+    "tagline": "We help businesses get more calls, chats and bookings from their marketing.",
+    "getInTouch": {
+      "label": "Get in touch",
+      "links": [
+        {
+          "label": "verdexoworks1@gmail.com",
+          "href": "mailto:verdexoworks1@gmail.com"
+        },
+        {
+          "label": "Call +91 98300 92595",
+          "href": "tel:+919830092595"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        },
+        {
+          "label": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+        }
+      ]
+    },
+    "followUs": {
+      "label": "Follow us on:",
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/verdexomedia/"
+        }
+      ]
+    },
+    "columns": [
+      {
+        "heading": "Main Links",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Process",
+            "href": "/#process"
+          },
+          {
+            "label": "Pricing",
+            "href": "/#pricing"
+          },
+          {
+            "label": "Who We Help",
+            "href": "/#testimonials"
+          }
+        ]
+      },
+      {
+        "heading": "Other Pages",
+        "links": [
+          {
+            "label": "Our Work",
+            "href": "/#our-work"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          },
+          {
+            "label": "Locations",
+            "href": "/locations"
+          }
+        ]
+      },
+      {
+        "heading": "Other Info",
+        "links": [
+          {
+            "label": "Book a call",
+            "href": "/contact"
+          },
+          {
+            "label": "Discuss your project",
+            "href": "/contact"
+          },
+          {
+            "label": "Online discovery call",
+            "href": "/contact"
+          }
+        ]
+      }
+    ],
+    "bottomWordmark": null
+  },
+  "footerOnFramerPages": {
+    "logo": {
+      "src": "/media/brand/logo-light.png",
+      "alt": "",
+      "href": "/"
+    },
+    "tagline": "We help businesses get more calls, chats and bookings from their marketing.",
+    "getInTouch": {
+      "label": "Get in touch",
+      "links": [
+        {
+          "label": "verdexoworks1@gmail.com",
+          "href": "mailto:verdexoworks1@gmail.com"
+        },
+        {
+          "label": "Call +91 98300 92595",
+          "href": "tel:+919830092595"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        },
+        {
+          "label": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+        }
+      ]
+    },
+    "followUs": {
+      "label": "Follow us on:",
+      "links": [
+        {
+          "label": "Instagram",
+          "href": "https://www.instagram.com/verdexomedia/"
+        }
+      ]
+    },
+    "columns": [
+      {
+        "heading": "Main Links",
+        "links": [
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Services",
+            "href": "/services"
+          },
+          {
+            "label": "Process",
+            "href": "/#process"
+          },
+          {
+            "label": "Pricing",
+            "href": "/#pricing"
+          },
+          {
+            "label": "Who We Help",
+            "href": "/#testimonials"
+          }
+        ]
+      },
+      {
+        "heading": "Other Pages",
+        "links": [
+          {
+            "label": "Our Work",
+            "href": "/#our-work"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          },
+          {
+            "label": "Locations",
+            "href": "/locations"
+          }
+        ]
+      },
+      {
+        "heading": "Other Info",
+        "links": [
+          {
+            "label": "Book a call",
+            "href": "/contact"
+          },
+          {
+            "label": "Discuss your project",
+            "href": "/contact"
+          },
+          {
+            "label": "Online discovery call",
+            "href": "/contact"
+          }
+        ]
+      }
+    ],
+    "bottomWordmark": null
+  },
+  "closingCta": {
+    "eyebrow": "Book a call",
+    "heading": "Want to talk it through?",
+    "text": "Book a call and tell us what’s going on with your marketing. We’ll point out where we think the quickest wins are.",
+    "ctas": [
+      {
+        "label": "Explore Services",
+        "href": "/services"
+      },
+      {
+        "label": "Book a call",
+        "href": "/contact"
+      }
+    ],
+    "tileLabels": [
+      "Video",
+      "AI",
+      "Web",
+      "Apps",
+      "Ads",
+      "AI",
+      "SEO",
+      "SMO"
+    ],
+    "videos": [
+      "/media/loops/agents.mp4",
+      "/media/loops/geo.mp4",
+      "/media/loops/web.mp4",
+      "/media/loops/ads.mp4"
+    ],
+    "backgroundImage": {
+      "src": "/assets/aba86dee84a8cb79.jpg",
+      "alt": "Soft gradient background"
+    }
+  },
+  "closingCtaOnFramerPages": {
+    "eyebrow": "Book a call",
+    "heading": "Want to talk it through?",
+    "text": "Book a call and tell us what’s going on with your marketing. We’ll point out where we think the quickest wins are.",
+    "ctas": [
+      {
+        "label": "Explore Services",
+        "href": "/services"
+      },
+      {
+        "label": "Book a call",
+        "href": "/contact"
+      }
+    ],
+    "tileLabels": [
+      "Video",
+      "AI",
+      "Web",
+      "Apps",
+      "Ads",
+      "AI",
+      "SEO",
+      "SMO"
+    ],
+    "videos": [
+      "/media/loops/agents.mp4",
+      "/media/loops/geo.mp4",
+      "/media/loops/web.mp4",
+      "/media/loops/ads.mp4"
+    ],
+    "backgroundImage": {
+      "src": "/assets/aba86dee84a8cb79.jpg",
+      "alt": ""
+    }
+  },
+  "floatingButtons": [
+    {
+      "label": "Call +91 98300 92595",
+      "ariaLabel": "Call Verdexo on +91 98300 92595",
+      "href": "tel:+919830092595"
+    },
+    {
+      "label": "Chat on WhatsApp",
+      "ariaLabel": "Chat with Verdexo on WhatsApp",
+      "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+    }
+  ],
+  "contact": {
+    "phone": "+91 98300 92595",
+    "phoneHref": "tel:+919830092595",
+    "whatsapp": "https://wa.me/919830092595",
+    "whatsappPrefill": "Hi Verdexo, I found you on your website and would like to know more.",
+    "email": "verdexoworks1@gmail.com",
+    "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+    "addressShortVariant": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012",
+    "mapLink": "https://share.google/WbLYNF1B6xNtk5aRm",
+    "replyPromise": "We’ll reply within one working day.",
+    "source": "footer 'Get in touch' block, contact page, verdexo-content.js CONTACT/OFFICE constants"
+  },
+  "social": [
+    {
+      "label": "Instagram",
+      "href": "https://www.instagram.com/verdexomedia/"
+    }
+  ],
+  "socialHiddenByCss": [
+    "Facebook link to https://facebook.com (template placeholder) is hidden with display:none by verdexo-content.css"
+  ],
+  "organizationJsonLd": {
+    "@type": [
+      "Organization",
+      "ProfessionalService"
+    ],
+    "@id": "https://verdexoventures.com/#organization",
+    "name": "Verdexo Ventures",
+    "alternateName": "Verdexo",
+    "url": "https://verdexoventures.com/",
+    "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+    "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+    "email": "verdexoworks1@gmail.com",
+    "telephone": "+91 98300 92595",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+      "addressLocality": "Kolkata",
+      "addressRegion": "West Bengal",
+      "postalCode": "700012",
+      "addressCountry": "IN"
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+    "priceRange": "₹₹",
+    "sameAs": [
+      "https://www.instagram.com/verdexomedia/",
+      "https://share.google/WbLYNF1B6xNtk5aRm",
+      "https://www.google.com/search?kgmid=/g/11m7643bx6"
+    ],
+    "areaServed": [
+      {
+        "@type": "Country",
+        "name": "India"
+      },
+      {
+        "@type": "Country",
+        "name": "Australia"
+      }
+    ],
+    "knowsLanguage": [
+      "English",
+      "Hindi",
+      "Bengali",
+      "Tamil",
+      "Telugu",
+      "Kannada",
+      "Malayalam",
+      "Marathi",
+      "Gujarati",
+      "Punjabi",
+      "Odia",
+      "Assamese",
+      "Urdu"
+    ],
+    "description": "Verdexo runs Google and Meta ads, makes reels and AI avatar videos, and sets up AI receptionists that turn your marketing into calls and bookings.",
+    "knowsAbout": [
+      "Google Ads",
+      "Meta Ads",
+      "Short-form video",
+      "AI avatar videos",
+      "AI receptionists",
+      "WhatsApp automation",
+      "AI agents",
+      "Search engine optimisation",
+      "Generative engine optimisation",
+      "Website development"
+    ]
+  },
+  "legal": null
+}

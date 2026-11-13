@@ -1,0 +1,499 @@
+{
+  "url": "https://verdexoventures.com/social-media-marketing-agency-delhi",
+  "path": "/social-media-marketing-agency-delhi",
+  "slug": "social-media-marketing-agency-delhi",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency in Delhi | Gurgaon | Verdexo",
+  "metaDescription": "Verdexo is a social media marketing agency in Delhi NCR clients work with remotely: Hinglish reels, Instagram marketing in Delhi and wedding-season plans.",
+  "canonical": "https://verdexoventures.com/social-media-marketing-agency-delhi",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency in Delhi | Gurgaon | Verdexo",
+  "ogDescription": "Verdexo is a social media marketing agency in Delhi NCR clients work with remotely: Hinglish reels, Instagram marketing in Delhi and wedding-season plans.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#webpage",
+          "url": "https://verdexoventures.com/social-media-marketing-agency-delhi",
+          "name": "Social Media Marketing Agency in Delhi | Gurgaon | Verdexo",
+          "description": "Verdexo is a social media marketing agency in Delhi NCR clients work with remotely: Hinglish reels, Instagram marketing in Delhi and wedding-season plans.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#breadcrumb"
+          },
+          "keywords": "social media marketing agency in Delhi, social media marketing company in Delhi, social media marketing services in Delhi, Instagram marketing in Delhi, social media agency in Gurgaon"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Delhi NCR",
+              "item": "https://verdexoventures.com/digital-marketing-agency-delhi"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Social media",
+              "item": "https://verdexoventures.com/social-media-marketing-agency-delhi"
+            }
+          ],
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#service",
+          "name": "Social media marketing in Delhi NCR",
+          "serviceType": "Social media marketing",
+          "url": "https://verdexoventures.com/social-media-marketing-agency-delhi",
+          "description": "Verdexo is a social media marketing agency in Delhi NCR clients work with remotely: Hinglish reels, Instagram marketing in Delhi and wedding-season plans.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "National Capital Region (Delhi NCR)"
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Social media marketing",
+            "url": "https://verdexoventures.com/services/social-media-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/social-media-marketing-agency-delhi#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should we put prices in our posts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often yes. In NCR, \"price?\" is the most common comment, and showing a range filters out people who aren’t serious."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hindi, English or Hinglish?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly Hinglish for consumer brands, English for premium or corporate audiences. As a social media marketing agency in Delhi, we test what your followers respond to."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How early should we start wedding-season content?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By September. Brides and families start shortlisting months before the first wedding dates, so our social media marketing services in Delhi start the wedding calendar early."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do influencer collaborations work in Delhi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "They can, if the creator’s followers really match your customers. As a social media marketing agency in Delhi, we check that before suggesting anyone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What’s the difference between a social media marketing company in Delhi and a freelancer?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly coverage: a company should handle the plan, filming guidance, editing, captions, replies and reporting together, and keep going when one person is away. Ask any social media marketing company in Delhi who does each part."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work as a social media agency in Gurgaon for corporate brands?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For Gurugram firms we usually focus on LinkedIn and employer-brand content, with Instagram for events and culture. A social media agency in Gurgaon should know the two need different tones."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Instagram marketing in Delhi bring direct sales?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, when posts carry prices, a clear way to message and quick replies. We report on chats and orders each month, not just reach."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Delhi NCR",
+      "href": "/digital-marketing-agency-delhi"
+    },
+    {
+      "label": "Social media"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media marketing agency in Delhi",
+      "level": 1,
+      "eyebrow": "Delhi NCR",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a social media marketing agency in Delhi NCR brands work with remotely: Hinglish reels, festival and wedding-season calendars, and NCR creators, planned to turn followers into enquiries."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "What Instagram marketing in Delhi runs on",
+      "level": 2,
+      "eyebrow": "Social media marketing in Delhi NCR",
+      "paragraphs": [
+        "Much of NCR’s social media runs on food, fashion, weddings and city life. Content that feels like Delhi, with its humour, its markets and its slang, tends to outperform content that could be from anywhere. That’s the starting point for Instagram marketing in Delhi.",
+        "The calendar is packed: Lohri, Holi, Navratri, Karva Chauth, Diwali and a wedding season that runs from November to February. For boutiques, caterers, jewellers and gifting brands, those months can make the year, so our social media marketing services in Delhi are planned around them.",
+        "Shoppers here like to ask before they buy. Price, sizes, delivery, \"is this available in Noida?\" Quick replies in DMs and on WhatsApp often decide whether a like becomes a sale, and a social media marketing company in Delhi that ignores the inbox is missing half the job.",
+        "The full service, wherever you are: Social media marketing."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Social media marketing",
+          "href": "/services/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Delhi NCR",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Wedding-season planning",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Content and offers planned months ahead of November to February."
+        },
+        {
+          "title": "Hinglish reels",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Short videos with Delhi flavour and captions that sound natural."
+        },
+        {
+          "title": "NCR creators",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Food, fashion and lifestyle creators matched to your customers, whether you need a social media agency in Gurgaon or South Delhi."
+        },
+        {
+          "title": "Festival calendar",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Lohri, Holi, Navratri, Karva Chauth and Diwali covered in time."
+        },
+        {
+          "title": "Fast DM replies",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Price, size and delivery questions answered quickly, part of our social media marketing services in Delhi."
+        },
+        {
+          "title": "Monthly report",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Which posts brought messages and sales, not just likes."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A wedding season with a social media marketing agency in Delhi",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take a bridal boutique in Lajpat Nagar. From September, two reels a week showing new lehengas on real customers, with prices in the caption. Try-on videos with a few Delhi fashion creators. Stories with appointment slots, linking to WhatsApp. A small boost on the best reels to brides-to-be across NCR. The aim by the peak of the season: a full appointment calendar instead of an empty one.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Should we put prices in our posts?",
+          "a": "Often yes. In NCR, \"price?\" is the most common comment, and showing a range filters out people who aren’t serious."
+        },
+        {
+          "q": "Hindi, English or Hinglish?",
+          "a": "Mostly Hinglish for consumer brands, English for premium or corporate audiences. As a social media marketing agency in Delhi, we test what your followers respond to."
+        },
+        {
+          "q": "How early should we start wedding-season content?",
+          "a": "By September. Brides and families start shortlisting months before the first wedding dates, so our social media marketing services in Delhi start the wedding calendar early."
+        },
+        {
+          "q": "Do influencer collaborations work in Delhi?",
+          "a": "They can, if the creator’s followers really match your customers. As a social media marketing agency in Delhi, we check that before suggesting anyone."
+        },
+        {
+          "q": "What’s the difference between a social media marketing company in Delhi and a freelancer?",
+          "a": "Mostly coverage: a company should handle the plan, filming guidance, editing, captions, replies and reporting together, and keep going when one person is away. Ask any social media marketing company in Delhi who does each part."
+        },
+        {
+          "q": "Do you work as a social media agency in Gurgaon for corporate brands?",
+          "a": "Yes. For Gurugram firms we usually focus on LinkedIn and employer-brand content, with Instagram for events and culture. A social media agency in Gurgaon should know the two need different tones."
+        },
+        {
+          "q": "Can Instagram marketing in Delhi bring direct sales?",
+          "a": "Yes, when posts carry prices, a clear way to message and quick replies. We report on chats and orders each month, not just reach."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Delhi NCR",
+      "level": 2,
+      "eyebrow": "More in Delhi NCR",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Delhi NCR.",
+        "Social media in other cities: Kolkata · Bengaluru · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "City-by-city ads for Delhi, Gurugram and Noida, with tight cost control."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Rank city by city across NCR, including searches typed in Hinglish."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Trust-building sites with branch pages, Hindi where it helps and enquiry buttons everywhere."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Instant Hinglish replies that sort serious leads to the top."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Delhi NCR",
+          "href": "/digital-marketing-agency-delhi"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/social-media-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/social-media-marketing"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/social-media-marketing"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should we put prices in our posts?",
+      "a": "Often yes. In NCR, \"price?\" is the most common comment, and showing a range filters out people who aren’t serious."
+    },
+    {
+      "q": "Hindi, English or Hinglish?",
+      "a": "Mostly Hinglish for consumer brands, English for premium or corporate audiences. As a social media marketing agency in Delhi, we test what your followers respond to."
+    },
+    {
+      "q": "How early should we start wedding-season content?",
+      "a": "By September. Brides and families start shortlisting months before the first wedding dates, so our social media marketing services in Delhi start the wedding calendar early."
+    },
+    {
+      "q": "Do influencer collaborations work in Delhi?",
+      "a": "They can, if the creator’s followers really match your customers. As a social media marketing agency in Delhi, we check that before suggesting anyone."
+    },
+    {
+      "q": "What’s the difference between a social media marketing company in Delhi and a freelancer?",
+      "a": "Mostly coverage: a company should handle the plan, filming guidance, editing, captions, replies and reporting together, and keep going when one person is away. Ask any social media marketing company in Delhi who does each part."
+    },
+    {
+      "q": "Do you work as a social media agency in Gurgaon for corporate brands?",
+      "a": "Yes. For Gurugram firms we usually focus on LinkedIn and employer-brand content, with Instagram for events and culture. A social media agency in Gurgaon should know the two need different tones."
+    },
+    {
+      "q": "Can Instagram marketing in Delhi bring direct sales?",
+      "a": "Yes, when posts carry prices, a clear way to message and quick replies. We report on chats and orders each month, not just reach."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-delhi",
+    "/services/social-media-marketing",
+    "/google-ads-agency-delhi",
+    "/seo-company-delhi",
+    "/website-development-company-delhi",
+    "/ai-automation-agency-delhi",
+    "/social-media-marketing-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/pune/social-media-marketing",
+    "/locations/chennai/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/social-media-marketing-agency-delhi.html"
+}

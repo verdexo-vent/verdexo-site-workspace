@@ -1,0 +1,435 @@
+{
+  "url": "https://verdexoventures.com/services/copywriting",
+  "path": "/services/copywriting",
+  "slug": "services__copywriting",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Copywriting & Content Creation Services | Verdexo",
+  "metaDescription": "Copywriting for websites, landing pages, ads and social posts. Clear, human words that explain what you do and make people want to reply.",
+  "canonical": "https://verdexoventures.com/services/copywriting",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Copywriting & Content Creation Services | Verdexo",
+  "ogDescription": "Copywriting for websites, landing pages, ads and social posts. Clear, human words that explain what you do and make people want to reply.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/copywriting#service",
+          "name": "Content creation and copywriting",
+          "description": "Copywriting for websites, landing pages, ads and social posts. Clear, human words that explain what you do and make people want to reply.",
+          "url": "https://verdexoventures.com/services/copywriting",
+          "serviceType": "Content creation and copywriting",
+          "category": "Digital marketing",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Content creation and copywriting",
+              "item": "https://verdexoventures.com/services/copywriting"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will it sound like us?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "That’s the goal. We start by learning how you talk to customers, and we revise until it feels right."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you use AI to write?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We may use AI tools to speed up research, but every line is written, edited and checked by a person, so it reads naturally and says what you mean."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the copy original?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We write everything for you and check it before delivery, so you’re not publishing someone else’s words."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you write in Hindi or other languages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tell us what you need on the call and we’ll be upfront about what we can do well."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Content creation and copywriting"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Words that make people want to reply.",
+      "level": 1,
+      "eyebrow": "Digital marketing",
+      "id": "hero",
+      "paragraphs": [
+        "We write the copy for your website, landing pages, ads and social posts, so people understand what you do and why they should choose you."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Good businesses lose customers to bad copy.",
+      "level": 2,
+      "eyebrow": "Content creation and copywriting",
+      "paragraphs": [
+        "A confusing headline or a page full of jargon is often the reason a visitor leaves without calling. They didn’t find what they needed fast enough.",
+        "We write in plain, human language. We find out what your customers worry about and what makes you different, then turn it into words that are easy to read and easy to act on.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Website and landing page copy",
+            "Ad headlines and descriptions",
+            "Social captions and scripts",
+            "Email and WhatsApp messages"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Website copy",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Homepage, service and about pages that explain what you do in a few seconds."
+        },
+        {
+          "title": "Landing pages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Focused pages for ads and offers, written to get one clear action."
+        },
+        {
+          "title": "Ad copy",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Headlines and descriptions for Google and Meta that match what people search for."
+        },
+        {
+          "title": "Social content",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Captions, carousel text and video scripts that sound like you."
+        },
+        {
+          "title": "Emails and messages",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Follow-ups, offers and WhatsApp messages people actually read."
+        },
+        {
+          "title": "SEO-friendly writing",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Copy that reads well for people and still helps search engines understand your pages."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Brief",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "A short call to understand your business, customers and the tone you want."
+        },
+        {
+          "title": "Research",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We look at your competitors and the questions your customers ask."
+        },
+        {
+          "title": "Write",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "First drafts delivered for your feedback."
+        },
+        {
+          "title": "Refine",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We revise until it sounds right, then hand over the final copy."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Will it sound like us?",
+          "a": "That’s the goal. We start by learning how you talk to customers, and we revise until it feels right."
+        },
+        {
+          "q": "Do you use AI to write?",
+          "a": "We may use AI tools to speed up research, but every line is written, edited and checked by a person, so it reads naturally and says what you mean."
+        },
+        {
+          "q": "Is the copy original?",
+          "a": "Yes. We write everything for you and check it before delivery, so you’re not publishing someone else’s words."
+        },
+        {
+          "q": "Can you write in Hindi or other languages?",
+          "a": "Tell us what you need on the call and we’ll be upfront about what we can do well."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More digital marketing services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#marketing"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/services/website-development",
+          "linkLabel": "Explore service",
+          "text": "Fast, mobile-friendly websites built to turn visits into enquiries.",
+          "items": [
+            "Business websites and landing pages",
+            "Mobile-first design"
+          ]
+        },
+        {
+          "title": "Content writing",
+          "titleTag": "h3",
+          "link": "/services/content-writing",
+          "linkLabel": "Explore service",
+          "text": "LinkedIn posts, articles and scripts written in your voice.",
+          "items": [
+            "LinkedIn posts and articles",
+            "Blogs and newsletters"
+          ]
+        },
+        {
+          "title": "Search engine optimisation (SEO)",
+          "titleTag": "h3",
+          "link": "/services/seo",
+          "linkLabel": "Explore service",
+          "text": "Show up on Google and in AI answers when people search for what you do.",
+          "items": [
+            "Technical SEO and site speed",
+            "Local SEO and Google Business Profile"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will it sound like us?",
+      "a": "That’s the goal. We start by learning how you talk to customers, and we revise until it feels right."
+    },
+    {
+      "q": "Do you use AI to write?",
+      "a": "We may use AI tools to speed up research, but every line is written, edited and checked by a person, so it reads naturally and says what you mean."
+    },
+    {
+      "q": "Is the copy original?",
+      "a": "Yes. We write everything for you and check it before delivery, so you’re not publishing someone else’s words."
+    },
+    {
+      "q": "Can you write in Hindi or other languages?",
+      "a": "Tell us what you need on the call and we’ll be upfront about what we can do well."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/locations",
+    "/services/performance-marketing",
+    "/services/content-writing",
+    "/services/whatsapp-automation",
+    "/services/seo",
+    "/about",
+    "/#verdexo-results",
+    "/services#marketing",
+    "/services/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__copywriting.html"
+}

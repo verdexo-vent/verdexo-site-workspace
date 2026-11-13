@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh",
+  "path": "/digital-marketing-agency-bbd-bagh",
+  "slug": "digital-marketing-agency-bbd-bagh",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in BBD Bagh, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in BBD Bagh, Kolkata, for law firms, CAs and trading houses: service pages, weekday search ads and LinkedIn.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in BBD Bagh, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in BBD Bagh, Kolkata, for law firms, CAs and trading houses: service pages, weekday search ads and LinkedIn.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh",
+          "name": "Digital Marketing Agency in BBD Bagh, Kolkata | Verdexo",
+          "description": "Digital marketing agency in BBD Bagh, Kolkata, for law firms, CAs and trading houses: service pages, weekday search ads and LinkedIn.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#breadcrumb"
+          },
+          "keywords": "digital marketing agency in BBD Bagh, digital marketing company in BBD Bagh, digital marketing services in BBD Bagh, SEO services in BBD Bagh, social media marketing in BBD Bagh"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "BBD Bagh",
+              "item": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#service",
+          "name": "Digital marketing in BBD Bagh",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "BBD Bagh, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-bbd-bagh#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do professional firms need social media?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "LinkedIn, yes, usually. Instagram matters less unless you serve individuals directly. We’ll tell you which is worth your time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you work around strict rules on advertising for lawyers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We keep content informational and avoid anything that reads as solicitation. You review every post and page before it goes live."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why choose a digital marketing agency in BBD Bagh’s neighbourhood?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Because meeting is easy. We’re a short trip away in Bow Barracks, and we know how the district works on weekdays and weekends."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long do SEO services in BBD Bagh take to show results?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google Maps and reviews can move within weeks. Service pages usually start bringing enquiries after a few months."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "BBD Bagh"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in BBD Bagh",
+      "level": 1,
+      "eyebrow": "Kolkata · Central business district",
+      "id": "hero",
+      "paragraphs": [
+        "Looking for a digital marketing agency in BBD Bagh? We work with the law firms, CAs, banks’ service partners and trading houses of Kolkata’s old business district, from a short walk away."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing in Kolkata’s office district",
+      "level": 2,
+      "eyebrow": "BBD Bagh",
+      "paragraphs": [
+        "BBD Bagh, once Dalhousie Square, is still the city’s main office district: Writers’ Building, the General Post Office, banks, government offices and the courts close by. The crowd is office-goers on weekdays, and the streets are much quieter at weekends. Any digital marketing agency in BBD Bagh has to plan around that weekday rhythm.",
+        "That changes how marketing works. Most customers here are other businesses or professionals searching during office hours, on Google and on LinkedIn, not people scrolling Instagram in the evening. A digital marketing company in BBD Bagh should schedule ads and posts around the working week.",
+        "Trust matters more than flash. A clear website that explains your services, a profile with real reviews and articles that answer common questions do more for a law firm or CA practice than any slogan. That’s where our SEO services in BBD Bagh put most of the effort."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "BBD Bagh is a short trip from our office in Bow Barracks, so meeting in person is easy.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in BBD Bagh are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Law firms and advocates",
+          "titleTag": "h3",
+          "text": "Practices near the High Court that want enquiries from businesses and individuals."
+        },
+        {
+          "title": "CAs and tax consultants",
+          "titleTag": "h3",
+          "text": "Firms handling GST, audits and company work for clients across Kolkata."
+        },
+        {
+          "title": "Trading and shipping houses",
+          "titleTag": "h3",
+          "text": "Long-established companies that need a modern website and B2B visibility."
+        },
+        {
+          "title": "Office-area food businesses",
+          "titleTag": "h3",
+          "text": "Lunch spots and caterers that live on weekday office crowds."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in BBD Bagh",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Service pages that answer questions",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Clear pages on each service, the backbone of our SEO services in BBD Bagh."
+        },
+        {
+          "title": "Weekday ad scheduling",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Search ads that run in office hours, when decision-makers are at their desks."
+        },
+        {
+          "title": "LinkedIn for professionals",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Regular posts from partners, a quieter form of social media marketing in BBD Bagh."
+        },
+        {
+          "title": "Reviews from clients",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "A simple routine to ask satisfied clients for Google reviews."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a CA firm near BBD Bagh",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A Business Profile listing GST filing, audits and company registration, with office hours. A page for each service explaining the process and documents needed, written plainly. Google search ads for \"GST consultant Kolkata\" running weekday mornings. A LinkedIn post every week from a partner on a common tax question. These digital marketing services in BBD Bagh aim for steady, serious enquiries rather than volume. A digital marketing company in BBD Bagh should report enquiries, not clicks, and as a digital marketing agency in BBD Bagh’s neighbourhood we do.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in BBD Bagh",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in BBD Bagh",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do professional firms need social media?",
+          "a": "LinkedIn, yes, usually. Instagram matters less unless you serve individuals directly. We’ll tell you which is worth your time."
+        },
+        {
+          "q": "Can you work around strict rules on advertising for lawyers?",
+          "a": "We keep content informational and avoid anything that reads as solicitation. You review every post and page before it goes live."
+        },
+        {
+          "q": "Why choose a digital marketing agency in BBD Bagh’s neighbourhood?",
+          "a": "Because meeting is easy. We’re a short trip away in Bow Barracks, and we know how the district works on weekdays and weekends."
+        },
+        {
+          "q": "How long do SEO services in BBD Bagh take to show results?",
+          "a": "Google Maps and reviews can move within weeks. Service pages usually start bringing enquiries after a few months."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do professional firms need social media?",
+      "a": "LinkedIn, yes, usually. Instagram matters less unless you serve individuals directly. We’ll tell you which is worth your time."
+    },
+    {
+      "q": "Can you work around strict rules on advertising for lawyers?",
+      "a": "We keep content informational and avoid anything that reads as solicitation. You review every post and page before it goes live."
+    },
+    {
+      "q": "Why choose a digital marketing agency in BBD Bagh’s neighbourhood?",
+      "a": "Because meeting is easy. We’re a short trip away in Bow Barracks, and we know how the district works on weekdays and weekends."
+    },
+    {
+      "q": "How long do SEO services in BBD Bagh take to show results?",
+      "a": "Google Maps and reviews can move within weeks. Service pages usually start bringing enquiries after a few months."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-bbd-bagh.html"
+}

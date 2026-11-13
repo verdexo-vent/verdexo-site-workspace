@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kree8 client-mode starter</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Client mode (the SaaS sites kree8 ships): white canvas, deep-indigo ink, ONE saturated brand accent + one lighter
+   accent for heading phrases, pastel single-hue trays, ink-tinted shadows, rounded hero bottom, frosted trust pills.
+   Swap the six brand variables; keep the structure. Values follow tl;dv/Apptics measurements. */
+:root {
+  --brand: #1d1dff;          /* CTA fill */
+  --accent: #8585ff;         /* one phrase per heading */
+  --ink: #000852;            /* hero ink */
+  --ink-2: #000082;          /* headings, nav */
+  --body: #5a5d8d;           /* body text: a muted tint of the ink, not grey */
+  --line: #edecf4;
+  --tray: linear-gradient(135deg, #f7fbff 0%, #f0f0ff 50%, #e8e8ff 100%);
+  --hero: radial-gradient(60% 70% at 85% 10%, #ffe8fe 0%, transparent 60%), radial-gradient(70% 80% at 10% 30%, #d3e1fe 0%, transparent 65%), linear-gradient(180deg, #e7ecff, #fff);
+  --sh: 0 4px 16px rgba(0, 8, 82, .10);
+  --sh-lg: 0 20px 60px rgba(0, 0, 130, .08);
+  --ease: cubic-bezier(.25, .46, .45, .94);
+}
+* { box-sizing: border-box; } body { margin: 0; font: 400 16px/1.6 "Work Sans", system-ui, sans-serif; letter-spacing: -.04em; color: var(--body); background: #fff; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; } h1, h2, h3, p { margin: 0; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.btn { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 32px; border-radius: 16px; background: var(--brand); color: #fff; font: 600 16px/1 "Work Sans"; letter-spacing: -.02em; box-shadow: 0 1px 3px rgba(0,0,0,.1), 0 1px 2px -1px rgba(0,0,0,.1); transition: all .15s cubic-bezier(.4,0,.2,1); }
+.btn:hover { opacity: .9; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1), 0 4px 6px -4px rgba(0,0,0,.1); }
+.btn.ghost { background: #fff; color: var(--ink-2); border: 1px solid #ebebeb; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+.h2 { font-size: clamp(28px, 3vw, 40.5px); line-height: 1.23; font-weight: 600; letter-spacing: -.05em; color: var(--ink-2); }
+.h2 em { font-style: normal; color: var(--accent); }
+/* header: transparent over the hero, white after scroll */
+header { position: sticky; top: 0; z-index: 10; height: 72px; transition: background-color .2s; }
+header.solid { background: #fff; }
+header .wrap { height: 72px; display: flex; align-items: center; gap: 28px; }
+header nav { display: flex; gap: 20px; font-size: 14px; color: var(--ink-2); letter-spacing: -.015em; }
+.logo { font: 700 28px "Work Sans"; letter-spacing: -.06em; color: var(--brand); }
+/* hero */
+.hero { margin-top: -72px; padding: 150px 0 80px; text-align: center; background: var(--hero); border-radius: 0 0 80px 80px; }
+.hero h1 { font-size: clamp(36px, 5.5vw, 64px); line-height: 1.1; font-weight: 700; letter-spacing: -2px; color: var(--ink); mix-blend-mode: multiply; }
+.hero .lead { max-width: 750px; margin: 22px auto 0; font-size: 20px; line-height: 1.5; letter-spacing: -1.2px; color: var(--ink); }
+.cta { display: flex; justify-content: center; gap: 12px; margin-top: 32px; }
+.trust { display: flex; justify-content: center; gap: 10px; margin-top: 26px; flex-wrap: wrap; }
+.frost { display: inline-flex; align-items: center; gap: 10px; padding: 8px 16px; border-radius: 99px; background: rgba(255,255,255,.7); border: 1px solid var(--line); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-size: 13px; font-weight: 600; color: var(--ink-2); letter-spacing: -.01em; }
+.ok { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 99px; background: linear-gradient(90deg, #0f766e, #34d399); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
+.product { max-width: 1040px; margin: 56px auto 0; padding: 10px; border-radius: 28px; background: rgba(255,255,255,.55); border: 1px solid rgba(255,255,255,.8); box-shadow: var(--sh-lg); }
+.product > div { height: 420px; border-radius: 20px; background: #fff; box-shadow: var(--sh); }
+.up { animation: up .4s var(--ease) both; } .d1 { animation-delay: .1s } .d2 { animation-delay: .2s } .d4 { animation-delay: .4s }
+@keyframes up { from { opacity: 0; transform: translateY(20px); } }
+/* logos */
+.logos { padding: 80px 0 0; text-align: center; }
+.marquee { overflow: hidden; margin-top: 28px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.marquee .track { display: flex; gap: 48px; width: max-content; animation: mq 30s linear infinite; }
+.marquee span { font: 700 22px "Work Sans"; letter-spacing: -.04em; color: #b0aed0; }
+@keyframes mq { to { transform: translateX(-50%); } }
+/* split feature */
+.split { display: grid; grid-template-columns: 380px 1fr; gap: 48px; align-items: center; padding: 96px 0; }
+.split p { margin: 16px 0 24px; font-size: 15px; }
+.tray { height: 460px; border-radius: 48px; background: var(--tray); position: relative; overflow: hidden; }
+.tray .shot { position: absolute; left: 60px; top: 60px; right: -40px; bottom: -40px; border-radius: 16px; background: #fff; box-shadow: var(--sh); }
+.tray .float { position: absolute; left: 30px; bottom: 50px; padding: 14px 18px; border-radius: 18px; background: linear-gradient(rgba(255,255,255,.95), rgba(255,255,255,.6)); border: 1px solid rgba(255,255,255,.9); -webkit-backdrop-filter: blur(40px); backdrop-filter: blur(40px); box-shadow: 0 15px 45px rgba(47,35,146,.18); font-size: 15px; }
+.chip { display: inline-block; margin-bottom: 8px; padding: 6px 10px; border-radius: 9px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; }
+/* bento */
+.bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; padding-bottom: 96px; }
+.bento > div { min-height: 300px; padding: 24px; border-radius: 24px; background: #fff; border: 1px solid var(--line); box-shadow: var(--sh); }
+.bento h3 { font-size: 18px; font-weight: 600; letter-spacing: -.03em; color: var(--ink-2); }
+.bento .ui { height: 170px; margin-top: 18px; border-radius: 14px; background: var(--tray); }
+.bento .wide { grid-column: span 2; }
+/* CTA straddling the footer */
+.end { position: relative; padding-top: 140px; background: linear-gradient(#fff 50%, #010131 50%); }
+.end .card { max-width: 980px; margin: 0 auto; padding: 56px 110px; border-radius: 48px; background: #fff; box-shadow: var(--sh-lg); display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+footer { background: #010131; color: rgba(255,255,255,.58); padding: 80px 0 48px; font-size: 14px; }
+footer b { color: #fff; }
+@media (max-width: 860px) { .split, .bento { grid-template-columns: 1fr; } .bento .wide { grid-column: auto; } .end .card { padding: 32px; flex-direction: column; text-align: center; border-radius: 0; } .hero { border-radius: 0 0 32px 32px; } header nav { display: none; } }
+@media (prefers-reduced-motion: reduce) { .up, .marquee .track { animation: none; } }
+</style>
+</head>
+<body>
+<header id="hd"><div class="wrap"><span class="logo">brand</span><nav><a href="#">Product</a><a href="#">Use cases</a><a href="#">Pricing</a></nav><span style="flex:1"></span><a class="btn ghost" href="#" style="height:44px;padding:0 18px;font-size:14px">Book a demo</a><a class="btn" href="#" style="height:44px;padding:0 20px;font-size:14px">Get started</a></div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1 class="up">The headline that says<br>what you do, plainly.</h1>
+    <p class="lead up d1">One sentence of benefit and one of proof. Short, calm, specific.</p>
+    <div class="cta up d2"><a class="btn" href="#">Primary action</a><a class="btn ghost" href="#">Secondary</a></div>
+    <div class="trust up d2"><span class="frost">★★★★★ 4.8 · 2M+ users · SOC 2</span><span class="ok">✓ No setup needed</span></div>
+    <div class="product up d4"><div></div></div>
+  </div>
+</section>
+
+<section class="logos wrap"><h2 class="h2">Trusted by <em>teams who ship</em></h2>
+  <div class="marquee"><div class="track"><span>logoipsum</span><span>Northwind</span><span>Acme</span><span>Globex</span><span>Initech</span><span>Umbrella</span><span>logoipsum</span><span>Northwind</span><span>Acme</span><span>Globex</span><span>Initech</span><span>Umbrella</span></div></div>
+</section>
+
+<section class="wrap split">
+  <div><h2 class="h2"><em>Never miss a detail</em> – the feature explained in one line</h2><p>Two short paragraphs about the benefit. Concrete, no jargon.</p><a class="btn" href="#">More on this</a></div>
+  <div class="tray"><div class="shot"></div><div class="float"><span class="chip">Sales manager</span><br>“Summarise last week's calls”</div></div>
+</section>
+
+<section class="wrap bento">
+  <div class="wide"><h3>Feature one</h3><p>One line.</p><div class="ui"></div></div>
+  <div><h3>Feature two</h3><p>One line.</p><div class="ui"></div></div>
+  <div><h3>Feature three</h3><p>One line.</p><div class="ui"></div></div>
+  <div class="wide"><h3>Feature four</h3><p>One line.</p><div class="ui"></div></div>
+</section>
+
+<section class="end"><div class="card"><h2 class="h2">Get started with <em>brand</em></h2><a class="btn" href="#">Start free</a></div></section>
+<footer><div class="wrap"><b>brand</b> · Product · Company · Resources</div></footer>
+<script>
+const hd = document.getElementById("hd");
+addEventListener("scroll", () => hd.classList.toggle("solid", scrollY > 12), { passive: true });
+</script>
+</body>
+</html>

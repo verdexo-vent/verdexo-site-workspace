@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/chennai/website-development",
+  "path": "/locations/chennai/website-development",
+  "slug": "locations__chennai__website-development",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Website Development for Chennai Businesses | Verdexo",
+  "metaDescription": "Websites for Chennai businesses: auto-component and manufacturing supplier sites, hospital sites, Tamil pages and fast enquiry buttons.",
+  "canonical": "https://verdexoventures.com/locations/chennai/website-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development for Chennai Businesses | Verdexo",
+  "ogDescription": "Websites for Chennai businesses: auto-component and manufacturing supplier sites, hospital sites, Tamil pages and fast enquiry buttons.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/chennai/website-development#webpage",
+          "url": "https://verdexoventures.com/locations/chennai/website-development",
+          "name": "Website Development for Chennai Businesses | Verdexo",
+          "description": "Websites for Chennai businesses: auto-component and manufacturing supplier sites, hospital sites, Tamil pages and fast enquiry buttons.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/chennai/website-development#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/chennai/website-development#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chennai",
+              "item": "https://verdexoventures.com/locations/chennai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/locations/chennai/website-development"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/chennai/website-development#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/chennai/website-development#service",
+          "name": "Website development in Chennai",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/locations/chennai/website-development",
+          "description": "Websites for Chennai businesses: auto-component and manufacturing supplier sites, hospital sites, Tamil pages and fast enquiry buttons.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Chennai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Tamil Nadu"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/chennai/website-development#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you build sites for manufacturers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We focus on capabilities, quality and a clear quote process, which is what industrial buyers look for."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can our site be in Tamil?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with properly written Tamil pages and an easy switch to English."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you show certifications and client logos?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with your permission and the clients’ where needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you provide hosting and maintenance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, or we can work with your existing provider."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Chennai",
+      "href": "/locations/chennai"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development in Chennai",
+      "level": 1,
+      "eyebrow": "Chennai",
+      "id": "hero",
+      "paragraphs": [
+        "Websites that win trust from local families, travelling patients and industrial buyers, with Tamil pages and enquiry buttons where they’re needed."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Chennai’s buyers check credentials first",
+      "level": 2,
+      "eyebrow": "Website development in Chennai",
+      "paragraphs": [
+        "Chennai’s industrial belt, from Sriperumbudur and Oragadam to Ambattur, is full of suppliers selling to car makers, electronics firms and exporters. Their buyers want capabilities, certifications and proof of quality before they even ask for a quote.",
+        "Hospitals and clinics welcoming patients from other states need clear, honest information about treatments, doctors and costs, presented in a way that feels trustworthy.",
+        "Local shops and services need something simpler: fast pages, real photos, Tamil where customers want it, and a WhatsApp button that’s always within reach.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Chennai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Machine and process listings",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Presses, CNC centres and lines listed with capacities, as OEM buyers expect."
+        },
+        {
+          "title": "PPAP and IATF details",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "The quality paperwork automotive customers ask about, shown up front."
+        },
+        {
+          "title": "Tamil pages for local shops",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Well-written Tamil for retail and service customers, with an English switch."
+        },
+        {
+          "title": "Drawing-upload enquiries",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Buyers attach a drawing and annual volume when they ask for a price."
+        },
+        {
+          "title": "WhatsApp for retail",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "One tap to ask about stock, colours or timings."
+        },
+        {
+          "title": "Launch checklist",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Page titles, schema, sitemap and Business Profile link done before go-live."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A site for an auto-component supplier in Oragadam",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Stamping, machining and sub-assembly each get a page with tonnage, bed sizes and the tolerances the shop can hold. The quality page walks through incoming inspection, in-process checks and PPAP submission, with IATF 16949 shown clearly. A plant photo strip and a list of the vehicle segments served replace vague claims. Enquiries come with a drawing attached, so estimates go out faster.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you build sites for manufacturers?",
+          "a": "Yes. We focus on capabilities, quality and a clear quote process, which is what industrial buyers look for."
+        },
+        {
+          "q": "Can our site be in Tamil?",
+          "a": "Yes, with properly written Tamil pages and an easy switch to English."
+        },
+        {
+          "q": "Can you show certifications and client logos?",
+          "a": "Yes, with your permission and the clients’ where needed."
+        },
+        {
+          "q": "Do you provide hosting and maintenance?",
+          "a": "Yes, or we can work with your existing provider."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Chennai",
+      "level": 2,
+      "eyebrow": "More in Chennai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Chennai.",
+        "Websites in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/chennai/google-ads",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil-first campaigns timed to Chennai’s shopping seasons and its long, hot summers, with every call and chat tracked."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/chennai/seo",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Show up in Google, Google Maps and AI answers when people nearby, or patients and buyers from far away, search for what you do."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/chennai/social-media-marketing",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil reels, a festival calendar built around Chennai’s shopping seasons, and local creators who bring real customers."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/chennai/ai-automation",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Reply to every enquiry in seconds, in Tamil or English, book service visits and appointments, and keep customers updated automatically."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Chennai",
+          "href": "/locations/chennai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you build sites for manufacturers?",
+      "a": "Yes. We focus on capabilities, quality and a clear quote process, which is what industrial buyers look for."
+    },
+    {
+      "q": "Can our site be in Tamil?",
+      "a": "Yes, with properly written Tamil pages and an easy switch to English."
+    },
+    {
+      "q": "Can you show certifications and client logos?",
+      "a": "Yes, with your permission and the clients’ where needed."
+    },
+    {
+      "q": "Do you provide hosting and maintenance?",
+      "a": "Yes, or we can work with your existing provider."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/chennai",
+    "/services/website-development",
+    "/locations/chennai/google-ads",
+    "/locations/chennai/seo",
+    "/locations/chennai/social-media-marketing",
+    "/locations/chennai/ai-automation",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__chennai__website-development.html"
+}

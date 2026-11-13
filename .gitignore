@@ -1,0 +1,10 @@
+# Separate repos already on GitHub (see HANDOFF.md)
+verdexo-website/
+verdexolandingpage/
+# Server secrets: never commit
+hostinger-upload/one-folder-above-public_html/
+**/*-config.php
+!**/*-config.example.php
+# Test output and local junk
+_qa/out/
+.DS_Store

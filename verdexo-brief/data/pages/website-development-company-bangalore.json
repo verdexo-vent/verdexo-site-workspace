@@ -1,0 +1,503 @@
+{
+  "url": "https://verdexoventures.com/website-development-company-bangalore",
+  "path": "/website-development-company-bangalore",
+  "slug": "website-development-company-bangalore",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Website Development Company in Bangalore | Verdexo",
+  "metaDescription": "Verdexo is a website development company in Bangalore clients work with remotely: website design in Bangalore that turns visitors into demos and bookings.",
+  "canonical": "https://verdexoventures.com/website-development-company-bangalore",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development Company in Bangalore | Verdexo",
+  "ogDescription": "Verdexo is a website development company in Bangalore clients work with remotely: website design in Bangalore that turns visitors into demos and bookings.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/website-development-company-bangalore#webpage",
+          "url": "https://verdexoventures.com/website-development-company-bangalore",
+          "name": "Website Development Company in Bangalore | Verdexo",
+          "description": "Verdexo is a website development company in Bangalore clients work with remotely: website design in Bangalore that turns visitors into demos and bookings.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/website-development-company-bangalore#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/website-development-company-bangalore#breadcrumb"
+          },
+          "keywords": "website development company in Bangalore, web design company in Bangalore, website design in Bangalore, web development services in Bengaluru, website developers in Bangalore"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Bengaluru",
+              "item": "https://verdexoventures.com/digital-marketing-agency-bangalore"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/website-development-company-bangalore"
+            }
+          ],
+          "@id": "https://verdexoventures.com/website-development-company-bangalore#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/website-development-company-bangalore#service",
+          "name": "Website development in Bengaluru",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/website-development-company-bangalore",
+          "description": "Verdexo is a website development company in Bangalore clients work with remotely: website design in Bangalore that turns visitors into demos and bookings.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Bengaluru",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Karnataka"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/website-development-company-bangalore#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you build sites for SaaS startups?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes: marketing sites, landing pages and demo flows. We don’t build the product itself, but we can connect sign-ups to your app."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you redo our existing site?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. As a website development company in Bangalore, we usually keep what works, fix the messaging and speed, and rebuild the pages that aren’t converting."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Which platform do you use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on what you need to edit and how fast it has to be. Like most website developers in Bangalore, we’ll recommend one and explain why."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does it take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A focused marketing site is usually two to four weeks once content is ready. Larger sites take longer, and any website development company in Bangalore should agree the timeline up front."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I look for in a web design company in Bangalore?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sites they’ve built that load fast on a phone, a clear process for writing the content, and a plan for who updates the site after launch. A web design company in Bangalore that can’t show all three is a risk."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do website developers in Bangalore need to be local to work with us?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We’re based in Kolkata and build sites for Bengaluru teams over calls, shared drafts and WhatsApp. You review each page before it goes live."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much do web development services in Bengaluru cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the number of pages and features like bookings, logins or integrations. We give a fixed quote after a short call, so the cost is clear before we start."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Bengaluru",
+      "href": "/digital-marketing-agency-bangalore"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development company in Bangalore",
+      "level": 1,
+      "eyebrow": "Bengaluru",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a website development company in Bangalore teams work with remotely. Our sites explain what you do in five seconds and turn visitors into demos, bookings or calls, built for a very tech-savvy audience."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Website design in Bangalore has to win in seconds",
+      "level": 2,
+      "eyebrow": "Website development in Bengaluru",
+      "paragraphs": [
+        "Bengaluru visitors have seen thousands of slick startup sites, so a slow, cluttered or vague one loses them quickly. The first screen needs to say what you do, who it’s for and what to do next. Good website design in Bangalore starts there, not with colours and animations.",
+        "Many visitors arrive from ads or LinkedIn, often on a phone between meetings. Pages built for each audience, with one clear action, convert far better than a single homepage trying to talk to everyone. That’s how our web development services in Bengaluru are planned.",
+        "For startups, the site also has to work for people who aren’t customers yet: investors, potential hires and partners. Any web design company in Bangalore should make sure the basics they look for are easy to find, and we do.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Bengaluru",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Clear messaging",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Headline, offer and next step worked out before any design starts."
+        },
+        {
+          "title": "Landing pages per audience",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Separate pages for each customer type or campaign."
+        },
+        {
+          "title": "Demo and booking flows",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Calendly-style booking, demo requests or WhatsApp, set up by website developers in Bangalore who test every step."
+        },
+        {
+          "title": "Fast and accessible",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Lightweight pages that load quickly and work for everyone."
+        },
+        {
+          "title": "Analytics set up properly",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Know which pages and sources bring real leads, part of our web development services in Bengaluru."
+        },
+        {
+          "title": "Content you can edit",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Update text, prices and team details without calling a developer."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How a website development company in Bangalore would build an interior studio’s site",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take an interior design studio in JP Nagar. A homepage with three real projects and the price range up front, because that’s the first question everyone asks. A page per service (full homes, kitchens, offices), each with photos and a short process. A booking form for a site visit that asks for the apartment size and budget, so the designer can prepare. Fast-loading galleries, since most visitors browse on their phones. That’s website design in Bangalore built around how people actually choose.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you build sites for SaaS startups?",
+          "a": "Yes: marketing sites, landing pages and demo flows. We don’t build the product itself, but we can connect sign-ups to your app."
+        },
+        {
+          "q": "Can you redo our existing site?",
+          "a": "Yes. As a website development company in Bangalore, we usually keep what works, fix the messaging and speed, and rebuild the pages that aren’t converting."
+        },
+        {
+          "q": "Which platform do you use?",
+          "a": "It depends on what you need to edit and how fast it has to be. Like most website developers in Bangalore, we’ll recommend one and explain why."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "A focused marketing site is usually two to four weeks once content is ready. Larger sites take longer, and any website development company in Bangalore should agree the timeline up front."
+        },
+        {
+          "q": "What should I look for in a web design company in Bangalore?",
+          "a": "Sites they’ve built that load fast on a phone, a clear process for writing the content, and a plan for who updates the site after launch. A web design company in Bangalore that can’t show all three is a risk."
+        },
+        {
+          "q": "Do website developers in Bangalore need to be local to work with us?",
+          "a": "No. We’re based in Kolkata and build sites for Bengaluru teams over calls, shared drafts and WhatsApp. You review each page before it goes live."
+        },
+        {
+          "q": "How much do web development services in Bengaluru cost?",
+          "a": "It depends on the number of pages and features like bookings, logins or integrations. We give a fixed quote after a short call, so the cost is clear before we start."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Bengaluru",
+      "level": 2,
+      "eyebrow": "More in Bengaluru",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Bengaluru.",
+        "Websites in other cities: Kolkata · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-bangalore",
+          "linkLabel": "See how we do it in Bengaluru",
+          "text": "Win nearby customers without outspending funded startups and aggregators."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-bangalore",
+          "linkLabel": "See how we do it in Bengaluru",
+          "text": "Beat the aggregators in Google, Maps and AI answers for your area."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-bangalore",
+          "linkLabel": "See how we do it in Bengaluru",
+          "text": "Real reels for consumers and LinkedIn posts for founders and B2B."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-bangalore",
+          "linkLabel": "See how we do it in Bengaluru",
+          "text": "Instant replies, site-visit bookings and follow-ups in five languages."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Bengaluru",
+          "href": "/digital-marketing-agency-bangalore"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you build sites for SaaS startups?",
+      "a": "Yes: marketing sites, landing pages and demo flows. We don’t build the product itself, but we can connect sign-ups to your app."
+    },
+    {
+      "q": "Can you redo our existing site?",
+      "a": "Yes. As a website development company in Bangalore, we usually keep what works, fix the messaging and speed, and rebuild the pages that aren’t converting."
+    },
+    {
+      "q": "Which platform do you use?",
+      "a": "It depends on what you need to edit and how fast it has to be. Like most website developers in Bangalore, we’ll recommend one and explain why."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "A focused marketing site is usually two to four weeks once content is ready. Larger sites take longer, and any website development company in Bangalore should agree the timeline up front."
+    },
+    {
+      "q": "What should I look for in a web design company in Bangalore?",
+      "a": "Sites they’ve built that load fast on a phone, a clear process for writing the content, and a plan for who updates the site after launch. A web design company in Bangalore that can’t show all three is a risk."
+    },
+    {
+      "q": "Do website developers in Bangalore need to be local to work with us?",
+      "a": "No. We’re based in Kolkata and build sites for Bengaluru teams over calls, shared drafts and WhatsApp. You review each page before it goes live."
+    },
+    {
+      "q": "How much do web development services in Bengaluru cost?",
+      "a": "It depends on the number of pages and features like bookings, logins or integrations. We give a fixed quote after a short call, so the cost is clear before we start."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-bangalore",
+    "/services/website-development",
+    "/google-ads-agency-bangalore",
+    "/seo-company-bangalore",
+    "/social-media-marketing-agency-bangalore",
+    "/ai-automation-agency-bangalore",
+    "/website-development-company-kolkata",
+    "/website-development-company-delhi",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/website-development-company-bangalore.html"
+}

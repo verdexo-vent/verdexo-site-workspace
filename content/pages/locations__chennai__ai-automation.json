@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/chennai/ai-automation",
+  "path": "/locations/chennai/ai-automation",
+  "slug": "locations__chennai__ai-automation",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "AI Receptionist & WhatsApp Automation for Chennai | Verdexo",
+  "metaDescription": "AI receptionists and WhatsApp automation for Chennai businesses: Tamil and English replies, service bookings, reminders and follow-ups.",
+  "canonical": "https://verdexoventures.com/locations/chennai/ai-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Receptionist & WhatsApp Automation for Chennai | Verdexo",
+  "ogDescription": "AI receptionists and WhatsApp automation for Chennai businesses: Tamil and English replies, service bookings, reminders and follow-ups.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/chennai/ai-automation#webpage",
+          "url": "https://verdexoventures.com/locations/chennai/ai-automation",
+          "name": "AI Receptionist & WhatsApp Automation for Chennai | Verdexo",
+          "description": "AI receptionists and WhatsApp automation for Chennai businesses: Tamil and English replies, service bookings, reminders and follow-ups.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/chennai/ai-automation#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/chennai/ai-automation#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chennai",
+              "item": "https://verdexoventures.com/locations/chennai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & WhatsApp automation",
+              "item": "https://verdexoventures.com/locations/chennai/ai-automation"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/chennai/ai-automation#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/chennai/ai-automation#service",
+          "name": "AI receptionist and WhatsApp automation in Chennai",
+          "serviceType": "AI receptionist and WhatsApp automation",
+          "url": "https://verdexoventures.com/locations/chennai/ai-automation",
+          "description": "AI receptionists and WhatsApp automation for Chennai businesses: Tamil and English replies, service bookings, reminders and follow-ups.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Chennai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Tamil Nadu"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "AI customer support",
+            "url": "https://verdexoventures.com/services/ai-customer-support"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/chennai/ai-automation#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can it reply in Tamil?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, including Tamil typed in English letters, and it switches to English if the customer does."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it book by area and technician?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It can offer slots based on the customer’s area and your team’s schedule."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it send service reminders?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It can remind customers when their next service is due, which brings repeat bookings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What if a customer has a complaint?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It acknowledges it straight away and passes it to your team with the full details, so nothing gets lost."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Chennai",
+      "href": "/locations/chennai"
+    },
+    {
+      "label": "AI & WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "AI receptionist and WhatsApp automation in Chennai",
+      "level": 1,
+      "eyebrow": "Chennai",
+      "id": "hero",
+      "paragraphs": [
+        "Reply to every enquiry in seconds, in Tamil or English, book service visits and appointments, and keep customers updated automatically."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Busy seasons bring more calls than you can take",
+      "level": 2,
+      "eyebrow": "AI receptionist and WhatsApp automation in Chennai",
+      "paragraphs": [
+        "When Chennai heats up, home-service businesses, clinics and shops get far more calls and WhatsApp messages than they can handle. Customers who don’t get a quick reply simply call the next number.",
+        "An AI receptionist answers every message instantly in Tamil or English, shares prices and available slots, books the visit and sends a reminder before the technician or appointment.",
+        "It also handles the routine follow-up: service reminders, feedback requests and repeat-booking messages, which bring customers back without anyone remembering to send them.",
+        "The full service, wherever you are: AI customer support."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "AI customer support",
+          "href": "/services/ai-customer-support"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Chennai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Tamil and English replies",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Instant answers in the language the customer uses."
+        },
+        {
+          "title": "Service and appointment booking",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Slots booked by area, technician or doctor."
+        },
+        {
+          "title": "Reminders and updates",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Booking confirmations, reminders and arrival updates."
+        },
+        {
+          "title": "Repeat-service nudges",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Messages reminding customers when their next service is due."
+        },
+        {
+          "title": "Feedback requests",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "A short message after each job asking for a rating or review."
+        },
+        {
+          "title": "Team hand-off",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Complex cases passed to staff with the full conversation."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "For an AC service company in Chennai",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Customers message asking about AC servicing or repair. The AI replies in Tamil or English with the service charges, asks for the area and AC type, and offers the next available slots in that area. After booking, the customer gets a reminder and the technician’s arrival time. Six months later, it sends a reminder for the next service.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can it reply in Tamil?",
+          "a": "Yes, including Tamil typed in English letters, and it switches to English if the customer does."
+        },
+        {
+          "q": "Can it book by area and technician?",
+          "a": "Yes. It can offer slots based on the customer’s area and your team’s schedule."
+        },
+        {
+          "q": "Does it send service reminders?",
+          "a": "Yes. It can remind customers when their next service is due, which brings repeat bookings."
+        },
+        {
+          "q": "What if a customer has a complaint?",
+          "a": "It acknowledges it straight away and passes it to your team with the full details, so nothing gets lost."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Chennai",
+      "level": 2,
+      "eyebrow": "More in Chennai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Chennai.",
+        "AI & WhatsApp automation in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/chennai/google-ads",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil-first campaigns timed to Chennai’s shopping seasons and its long, hot summers, with every call and chat tracked."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/chennai/seo",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Show up in Google, Google Maps and AI answers when people nearby, or patients and buyers from far away, search for what you do."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/chennai/social-media-marketing",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil reels, a festival calendar built around Chennai’s shopping seasons, and local creators who bring real customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/chennai/website-development",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Websites that win trust from local families, travelling patients and industrial buyers, with Tamil pages and enquiry buttons where they’re needed."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Chennai",
+          "href": "/locations/chennai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it reply in Tamil?",
+      "a": "Yes, including Tamil typed in English letters, and it switches to English if the customer does."
+    },
+    {
+      "q": "Can it book by area and technician?",
+      "a": "Yes. It can offer slots based on the customer’s area and your team’s schedule."
+    },
+    {
+      "q": "Does it send service reminders?",
+      "a": "Yes. It can remind customers when their next service is due, which brings repeat bookings."
+    },
+    {
+      "q": "What if a customer has a complaint?",
+      "a": "It acknowledges it straight away and passes it to your team with the full details, so nothing gets lost."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/chennai",
+    "/services/ai-customer-support",
+    "/locations/chennai/google-ads",
+    "/locations/chennai/seo",
+    "/locations/chennai/social-media-marketing",
+    "/locations/chennai/website-development",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__chennai__ai-automation.html"
+}

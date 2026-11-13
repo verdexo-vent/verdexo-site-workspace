@@ -1,0 +1,581 @@
+{
+  "url": "https://verdexoventures.com/locations/chennai",
+  "path": "/locations/chennai",
+  "slug": "locations__chennai",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency for Chennai Businesses | Verdexo",
+  "metaDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Chennai hospitals, retailers, manufacturers and IT firms, in Tamil and English.",
+  "canonical": "https://verdexoventures.com/locations/chennai",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency for Chennai Businesses | Verdexo",
+  "ogDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Chennai hospitals, retailers, manufacturers and IT firms, in Tamil and English.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/chennai#webpage",
+          "url": "https://verdexoventures.com/locations/chennai",
+          "name": "Digital Marketing Agency for Chennai Businesses | Verdexo",
+          "description": "Google and Meta ads, SEO, reels, websites and AI replies for Chennai hospitals, retailers, manufacturers and IT firms, in Tamil and English.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/chennai#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chennai",
+              "item": "https://verdexoventures.com/locations/chennai"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/chennai#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/chennai#service",
+          "name": "Digital marketing in Chennai",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/locations/chennai",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Chennai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Tamil Nadu"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services in Chennai",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads and Meta ads",
+                  "url": "https://verdexoventures.com/locations/chennai/google-ads"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO and local search",
+                  "url": "https://verdexoventures.com/locations/chennai/seo"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social media marketing",
+                  "url": "https://verdexoventures.com/locations/chennai/social-media-marketing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development",
+                  "url": "https://verdexoventures.com/locations/chennai/website-development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI receptionist and WhatsApp automation",
+                  "url": "https://verdexoventures.com/locations/chennai/ai-automation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/chennai#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Chennai?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Our office is in Kolkata, and we work with Chennai businesses remotely: video calls, WhatsApp and a live dashboard."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you write ads and reels in Tamil?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Tamil copy and scripts are written properly, not machine-translated, and we often test them against English versions."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should textile and jewellery shops start Aadi campaigns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A few weeks before Aadi begins, in mid-July. People start comparing offers early, and ad costs rise once every big store starts advertising."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you reach patients from outside Chennai?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can target other districts, states and some countries, with information on travel, stay and booking for people coming in for treatment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with manufacturers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For suppliers we focus on Google search, a clear product website and quick replies to enquiries, which matter more than social media for most B2B buyers."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Chennai"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing for Chennai businesses",
+      "level": 1,
+      "eyebrow": "Chennai · Tamil Nadu",
+      "id": "hero",
+      "paragraphs": [
+        "Chennai rewards brands that speak its language. We plan campaigns in Tamil and English for hospitals, shops, manufacturers and IT firms across the city."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "In Chennai, Tamil isn’t optional",
+      "level": 2,
+      "eyebrow": "Why Chennai is different",
+      "paragraphs": [
+        "For most consumer businesses in Chennai, Tamil isn’t a nice extra. It’s the language customers trust. English works for IT-corridor audiences and B2B buyers, but ads, reels and replies in Tamil usually feel closer and get more response from local families.",
+        "Shopping follows the calendar closely. Pongal in January, Tamil New Year in April, the Aadi sales in July and August, Navaratri, Deepavali and the December music season all shift what people buy and when. Textile and jewellery shops in particular plan their whole year around these weeks.",
+        "Chennai is also a major centre for healthcare and manufacturing. Hospitals draw patients from across India and abroad, and the auto and electronics belt around Sriperumbudur and Oragadam is full of suppliers selling to other businesses. Both need a different approach from a neighbourhood shop."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Our office is in Kolkata. We work with Chennai businesses over video calls, WhatsApp and shared dashboards, so you get the same team and the same reporting wherever you are.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Chennai businesses we work with",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Hospitals and specialists",
+          "titleTag": "h3",
+          "text": "Eye, dental, fertility and multi-speciality care that draws patients from outside the city."
+        },
+        {
+          "title": "Textiles and jewellery",
+          "titleTag": "h3",
+          "text": "Silk saree and jewellery stores around T. Nagar and Mylapore, busiest in Aadi and Deepavali."
+        },
+        {
+          "title": "Manufacturing and auto components",
+          "titleTag": "h3",
+          "text": "Suppliers in Sriperumbudur, Oragadam and Ambattur selling to factories and exporters."
+        },
+        {
+          "title": "IT and SaaS",
+          "titleTag": "h3",
+          "text": "Software firms along OMR and in Guindy and Perungudi, looking for demos and partnerships."
+        },
+        {
+          "title": "Home services",
+          "titleTag": "h3",
+          "text": "AC repair, cleaning and pest control, with demand that spikes in the hottest months."
+        },
+        {
+          "title": "Education",
+          "titleTag": "h3",
+          "text": "Schools, coaching centres and colleges with enquiries tied to board results and admissions."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What we do for Chennai businesses",
+      "level": 2,
+      "eyebrow": "Services in Chennai",
+      "paragraphs": [
+        "Begin with the service you need most. Each page covers how we approach it in Chennai. Or browse all 15 services."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/chennai/google-ads",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil-first campaigns timed to Chennai’s shopping seasons and its long, hot summers, with every call and chat tracked."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/chennai/seo",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Show up in Google, Google Maps and AI answers when people nearby, or patients and buyers from far away, search for what you do."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/chennai/social-media-marketing",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil reels, a festival calendar built around Chennai’s shopping seasons, and local creators who bring real customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/chennai/website-development",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Websites that win trust from local families, travelling patients and industrial buyers, with Tamil pages and enquiry buttons where they’re needed."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/chennai/ai-automation",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Reply to every enquiry in seconds, in Tamil or English, book service visits and appointments, and keep customers updated automatically."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "all 15 services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "Tamil first, English where it fits",
+      "level": 2,
+      "eyebrow": "Languages",
+      "paragraphs": [
+        "Most Chennai consumer campaigns lead with Tamil, with English for corporate and IT audiences. For patients and buyers from other states we also write in Telugu, Malayalam, Kannada, Hindi and other Indian languages."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Areas we cover in Chennai",
+      "level": 2,
+      "eyebrow": "Service areas",
+      "id": "areas",
+      "paragraphs": [
+        "We target by locality, from the old city to OMR and the industrial belt. Not listed? We can still cover it."
+      ],
+      "lists": [
+        [
+          "T. Nagar",
+          "Mylapore",
+          "Adyar",
+          "Besant Nagar",
+          "Thiruvanmiyur",
+          "Nungambakkam",
+          "Kilpauk",
+          "Egmore",
+          "Royapettah",
+          "Alwarpet",
+          "Anna Nagar",
+          "Mogappair",
+          "Ashok Nagar",
+          "KK Nagar",
+          "Vadapalani",
+          "Saidapet",
+          "Guindy",
+          "Velachery",
+          "Medavakkam",
+          "Perungudi",
+          "Thoraipakkam",
+          "Sholinganallur",
+          "OMR",
+          "ECR",
+          "Porur",
+          "Valasaravakkam",
+          "Tambaram",
+          "Chromepet",
+          "Pallavaram",
+          "Ambattur",
+          "Avadi",
+          "Perambur",
+          "Kolathur",
+          "Royapuram",
+          "Sriperumbudur",
+          "Oragadam"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions from Chennai businesses",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you have an office in Chennai?",
+          "a": "No. Our office is in Kolkata, and we work with Chennai businesses remotely: video calls, WhatsApp and a live dashboard."
+        },
+        {
+          "q": "Do you write ads and reels in Tamil?",
+          "a": "Yes. Tamil copy and scripts are written properly, not machine-translated, and we often test them against English versions."
+        },
+        {
+          "q": "When should textile and jewellery shops start Aadi campaigns?",
+          "a": "A few weeks before Aadi begins, in mid-July. People start comparing offers early, and ad costs rise once every big store starts advertising."
+        },
+        {
+          "q": "Can you reach patients from outside Chennai?",
+          "a": "Yes. We can target other districts, states and some countries, with information on travel, stay and booking for people coming in for treatment."
+        },
+        {
+          "q": "Do you work with manufacturers?",
+          "a": "Yes. For suppliers we focus on Google search, a clear product website and quick replies to enquiries, which matter more than social media for most B2B buyers."
+        }
+      ]
+    },
+    {
+      "heading": "We also work in",
+      "level": 2,
+      "eyebrow": "Other cities",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Kolkata",
+            "href": "/digital-marketing-agency-kolkata"
+          },
+          {
+            "text": "Bengaluru",
+            "href": "/digital-marketing-agency-bangalore"
+          },
+          {
+            "text": "Delhi NCR",
+            "href": "/digital-marketing-agency-delhi"
+          },
+          {
+            "text": "Mumbai",
+            "href": "/locations/mumbai"
+          },
+          {
+            "text": "Hyderabad",
+            "href": "/locations/hyderabad"
+          },
+          {
+            "text": "Pune",
+            "href": "/locations/pune"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All locations",
+          "eyebrow": "Other cities",
+          "href": "/locations"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have an office in Chennai?",
+      "a": "No. Our office is in Kolkata, and we work with Chennai businesses remotely: video calls, WhatsApp and a live dashboard."
+    },
+    {
+      "q": "Do you write ads and reels in Tamil?",
+      "a": "Yes. Tamil copy and scripts are written properly, not machine-translated, and we often test them against English versions."
+    },
+    {
+      "q": "When should textile and jewellery shops start Aadi campaigns?",
+      "a": "A few weeks before Aadi begins, in mid-July. People start comparing offers early, and ad costs rise once every big store starts advertising."
+    },
+    {
+      "q": "Can you reach patients from outside Chennai?",
+      "a": "Yes. We can target other districts, states and some countries, with information on travel, stay and booking for people coming in for treatment."
+    },
+    {
+      "q": "Do you work with manufacturers?",
+      "a": "Yes. For suppliers we focus on Google search, a clear product website and quick replies to enquiries, which matter more than social media for most B2B buyers."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/services",
+    "/locations/chennai/google-ads",
+    "/locations/chennai/seo",
+    "/locations/chennai/social-media-marketing",
+    "/locations/chennai/website-development",
+    "/locations/chennai/ai-automation",
+    "/digital-marketing-agency-kolkata",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/mumbai",
+    "/locations/hyderabad",
+    "/locations/pune",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__chennai.html"
+}

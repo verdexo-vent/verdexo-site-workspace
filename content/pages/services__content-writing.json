@@ -1,0 +1,433 @@
+{
+  "url": "https://verdexoventures.com/services/content-writing",
+  "path": "/services/content-writing",
+  "slug": "services__content-writing",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Content Writing for Personal Brands | Verdexo",
+  "metaDescription": "LinkedIn posts, articles, newsletters and video scripts written in your voice, so you stay visible without writing everything yourself.",
+  "canonical": "https://verdexoventures.com/services/content-writing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Content Writing for Personal Brands | Verdexo",
+  "ogDescription": "LinkedIn posts, articles, newsletters and video scripts written in your voice, so you stay visible without writing everything yourself.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/content-writing#service",
+          "name": "Content writing",
+          "description": "LinkedIn posts, articles, newsletters and video scripts written in your voice, so you stay visible without writing everything yourself.",
+          "url": "https://verdexoventures.com/services/content-writing",
+          "serviceType": "Content writing",
+          "category": "Personal branding",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Content writing",
+              "item": "https://verdexoventures.com/services/content-writing"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will people know I didn’t write it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The ideas, opinions and stories are yours. We help put them into words, and nothing goes out without your approval."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much of my time does it take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A short interview at the start and quick reviews of each draft. That’s the point: you stay visible without the writing time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you write for LinkedIn and my website?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can plan content that works across LinkedIn, your blog and your newsletter."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What’s the difference from copywriting?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Copywriting is for selling: websites, ads and offers. Content writing builds your reputation over time by sharing what you know."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Content writing"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Your ideas, written the way you’d say them.",
+      "level": 1,
+      "eyebrow": "Personal branding",
+      "id": "hero",
+      "paragraphs": [
+        "We write LinkedIn posts, articles, newsletters and video scripts in your voice, so you stay visible without spending hours writing."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "You know your field. Finding time to write about it is the hard part.",
+      "level": 2,
+      "eyebrow": "Content writing",
+      "paragraphs": [
+        "Most experts have plenty to say, but writing it up every week falls to the bottom of the list. Then months go by without a post, and people forget you’re there.",
+        "We interview you, keep notes on your views and stories, and turn them into regular content that sounds like you. You review it, and we publish or hand it over.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "LinkedIn posts and articles",
+            "Blogs and newsletters",
+            "Video and Reel scripts",
+            "Ghostwriting in your voice"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Voice and topics",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "A short session to capture how you talk and what you want to be known for."
+        },
+        {
+          "title": "LinkedIn content",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Posts and articles that share your thinking and start conversations."
+        },
+        {
+          "title": "Blogs",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Articles for your website that answer real questions and help with SEO."
+        },
+        {
+          "title": "Newsletters",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Regular emails that keep your audience close."
+        },
+        {
+          "title": "Scripts",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Short scripts for Reels, Shorts and talking-head videos."
+        },
+        {
+          "title": "Content calendar",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "A plan so posting stays consistent."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Interview",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn your story, your views and how you like to sound."
+        },
+        {
+          "title": "Plan",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "Topics and a posting rhythm agreed together."
+        },
+        {
+          "title": "Write",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "Drafts sent to you for a quick review."
+        },
+        {
+          "title": "Publish",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We post for you, or hand everything over ready to go."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Will people know I didn’t write it?",
+          "a": "The ideas, opinions and stories are yours. We help put them into words, and nothing goes out without your approval."
+        },
+        {
+          "q": "How much of my time does it take?",
+          "a": "A short interview at the start and quick reviews of each draft. That’s the point: you stay visible without the writing time."
+        },
+        {
+          "q": "Can you write for LinkedIn and my website?",
+          "a": "Yes. We can plan content that works across LinkedIn, your blog and your newsletter."
+        },
+        {
+          "q": "What’s the difference from copywriting?",
+          "a": "Copywriting is for selling: websites, ads and offers. Content writing builds your reputation over time by sharing what you know."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More personal branding services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#branding"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Video editing",
+          "titleTag": "h3",
+          "link": "/services/video-editing",
+          "linkLabel": "Explore service",
+          "text": "Reels, Shorts and AI avatar videos edited to hold attention to the end.",
+          "items": [
+            "Reels, Shorts and TikTok-style videos",
+            "AI avatar videos"
+          ]
+        },
+        {
+          "title": "Content creation and copywriting",
+          "titleTag": "h3",
+          "link": "/services/copywriting",
+          "linkLabel": "Explore service",
+          "text": "Words for your website, ads and posts that make people want to reply.",
+          "items": [
+            "Website and landing page copy",
+            "Ad headlines and descriptions"
+          ]
+        },
+        {
+          "title": "Search engine optimisation (SEO)",
+          "titleTag": "h3",
+          "link": "/services/seo",
+          "linkLabel": "Explore service",
+          "text": "Show up on Google and in AI answers when people search for what you do.",
+          "items": [
+            "Technical SEO and site speed",
+            "Local SEO and Google Business Profile"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will people know I didn’t write it?",
+      "a": "The ideas, opinions and stories are yours. We help put them into words, and nothing goes out without your approval."
+    },
+    {
+      "q": "How much of my time does it take?",
+      "a": "A short interview at the start and quick reviews of each draft. That’s the point: you stay visible without the writing time."
+    },
+    {
+      "q": "Can you write for LinkedIn and my website?",
+      "a": "Yes. We can plan content that works across LinkedIn, your blog and your newsletter."
+    },
+    {
+      "q": "What’s the difference from copywriting?",
+      "a": "Copywriting is for selling: websites, ads and offers. Content writing builds your reputation over time by sharing what you know."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/locations",
+    "/services/seo",
+    "/services/video-editing",
+    "/about",
+    "/#verdexo-results",
+    "/services#branding",
+    "/services/copywriting"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__content-writing.html"
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Concept C · Cobalt | Verdexo</title>
+<meta name="theme-color" content="#1f3cf0">
+<link rel="icon" href="/media/brand/icon-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+/* Concept C: one saturated cobalt surface, white type, and the proof itself (a real Google Ads dashboard) as the hero object. */
+:root {
+  --cobalt: #1f3cf0; --cobalt-d: #1430c8; --ink: #0b1238;
+  --font: "Inter Tight", ui-sans-serif, system-ui, sans-serif;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: #fff; }
+body { margin: 0; color: var(--ink); font: 400 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; overflow-x: clip; }
+a { color: inherit; text-decoration: none; }
+p, h1 { margin: 0; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 8px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; height: 52px; padding: 0 26px; border-radius: 999px; font: 600 16px/1 var(--font); letter-spacing: -.01em; transition: transform .2s var(--ease), box-shadow .2s, background .2s; }
+.btn:active { transform: scale(.97); }
+.btn-white { background: #fff; color: var(--cobalt-d); box-shadow: inset 0 -2px 0 rgba(20, 48, 200, .12), 0 12px 24px -10px rgba(5, 15, 90, .6); }
+.btn-white:hover { transform: translateY(-2px); box-shadow: inset 0 -2px 0 rgba(20, 48, 200, .12), 0 18px 30px -12px rgba(5, 15, 90, .7); }
+.btn-clear { color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .4); }
+.btn-clear:hover { background: rgba(255, 255, 255, .1); box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .7); }
+.btn-sm { height: 40px; padding: 0 18px; font-size: 14px; }
+
+/* The panel: inset from the page edge, single-hue cobalt with grain and a faint grid */
+.panel { position: relative; isolation: isolate; margin: 12px; border-radius: 32px; overflow: hidden; color: #fff; text-align: center;
+  background: radial-gradient(90% 70% at 50% 0%, #4462ff 0%, var(--cobalt) 48%, var(--cobalt-d) 100%); }
+.panel::before { content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 64px 64px, linear-gradient(90deg, rgba(255, 255, 255, .07) 1px, transparent 1px) 0 0 / 64px 64px;
+  -webkit-mask: radial-gradient(70% 60% at 50% 30%, #000, transparent 85%); mask: radial-gradient(70% 60% at 50% 30%, #000, transparent 85%); }
+.panel::after { content: ""; position: absolute; inset: 0; z-index: -1; opacity: .18; mix-blend-mode: overlay; pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+
+.top { display: flex; align-items: center; gap: 28px; max-width: 1200px; margin: 0 auto; padding: 20px 24px; }
+.top img { width: 118px; height: auto; }
+.links { display: flex; gap: 26px; margin-left: auto; font-size: 15px; color: rgba(255, 255, 255, .78); }
+.links a:hover { color: #fff; }
+
+.copy { max-width: 880px; margin: 0 auto; padding: 76px 24px 0; }
+.live { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 26px; padding: 7px 14px 7px 10px; border-radius: 999px; font-size: 14px; font-weight: 500; background: rgba(255, 255, 255, .1); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .18); }
+.live i { position: relative; width: 8px; height: 8px; border-radius: 50%; background: #7dffb0; }
+.live i::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1.5px solid #7dffb0; animation: ping 2s ease-out infinite; }
+@keyframes ping { from { transform: scale(.5); opacity: .9; } to { transform: scale(1.8); opacity: 0; } }
+h1 { margin-bottom: 20px; font-weight: 600; font-size: clamp(40px, 5.8vw, 80px); line-height: 1.04; letter-spacing: -.035em; text-wrap: balance; }
+h1 .soft { color: rgba(255, 255, 255, .62); }
+.sub { max-width: 580px; margin: 0 auto; font-size: 18px; line-height: 1.55; color: rgba(255, 255, 255, .84); text-wrap: balance; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
+
+/* The proof window: real screenshot, tilted back, straightens toward the pointer */
+.scene { position: relative; max-width: 1080px; margin: 64px auto 0; padding: 0 24px; perspective: 1800px; }
+.win { position: relative; border-radius: 18px 18px 0 0; background: #f1f3f4; padding: 0 0 18px; transform: rotateX(var(--rx, 14deg)) rotateY(var(--ry, 0deg)); transform-origin: 50% 100%; transition: transform .6s var(--ease);
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, .16), 0 -20px 60px -10px rgba(5, 15, 90, .45), 0 40px 80px rgba(5, 15, 90, .35); }
+.bar { display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #e1e4ea; color: #5f6675; font-size: 13px; text-align: left; }
+.bar i { width: 11px; height: 11px; border-radius: 50%; background: #dadde3; }
+.bar span { margin-left: 10px; }
+.shot { display: block; width: 100%; height: auto; }
+.pin { position: absolute; z-index: 2; display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 10px; border-radius: 14px; background: #fff; color: var(--ink); font-size: 14px; line-height: 1.35; text-align: left;
+  box-shadow: 0 1px 2px rgba(11, 18, 56, .12), 0 16px 30px -10px rgba(11, 18, 56, .35); }
+.pin b { display: block; font-size: 15px; }
+.pin small { color: #5f6675; font-size: 13px; }
+.pin .dot { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: #fff; font-weight: 700; font-size: 14px; }
+.pin-a { top: 56%; left: 9%; } .pin-a .dot { background: #d93025; }
+.pin-b { top: 6%; right: -2%; } .pin-b .dot { background: #1a73e8; }
+.note { padding: 22px 24px 26px; font-size: 14px; color: rgba(255, 255, 255, .72); }
+
+/* Entrance */
+.js .in { opacity: 0; transform: translateY(18px); }
+.ready .in { opacity: 1; transform: none; transition: opacity .7s var(--ease), transform .9s var(--ease); transition-delay: var(--d, 0s); }
+.js .scene.in { transform: translateY(60px); }
+.ready .scene.in { transform: none; transition-duration: .8s, 1.2s; }
+.js .pin { opacity: 0; transform: translateY(10px) scale(.96); }
+.ready .pin { opacity: 1; transform: none; transition: opacity .5s ease var(--d), transform .6s cubic-bezier(.34, 1.4, .5, 1) var(--d); }
+
+@media (max-width: 900px) {
+  .links { display: none; } .top .btn-sm { margin-left: auto; }
+  .pin-b { display: none; }
+  .pin-a { left: 8%; top: 40%; }
+}
+@media (max-width: 600px) {
+  .panel { margin: 6px; border-radius: 24px; }
+  .top { padding: 14px 16px; } .top img { width: 104px; }
+  .copy { padding: 44px 18px 0; }
+  h1 { font-size: clamp(36px, 10vw, 44px); }
+  .sub { font-size: 17px; }
+  .actions { display: grid; max-width: 320px; margin: 28px auto 0; }
+  .scene { margin-top: 44px; padding: 0 12px; }
+  .win { border-radius: 12px 12px 0 0; padding-bottom: 8px; }
+  .bar { padding: 10px 12px; } .bar span { display: none; }
+  .pin { padding: 8px 10px 8px 8px; font-size: 13px; } .pin .dot { width: 28px; height: 28px; }
+  .pin-a { left: 4%; top: auto; bottom: -14px; }
+}
+@media (prefers-reduced-motion: reduce) { .js .in, .js .pin { opacity: 1; transform: none; } .live i::after { animation: none; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="panel" aria-labelledby="t">
+    <header class="top">
+      <a href="/" aria-label="Verdexo, home"><img src="/media/brand/logo-light.png" alt="Verdexo Ventures" width="118" height="21"></a>
+      <nav class="links" aria-label="Main"><a href="/services">Services</a><a href="#proof">Results</a><a href="/about">About</a><a href="/contact">Contact</a></nav>
+      <a class="btn btn-white btn-sm" href="/contact">Book a call</a>
+    </header>
+
+    <div class="copy">
+      <p class="live in" style="--d:.05s"><i aria-hidden="true"></i>Running ads in India and Australia</p>
+      <h1 id="t" class="in" style="--d:.12s">Your next customer is searching <span class="soft">right now.</span></h1>
+      <p class="sub in" style="--d:.22s">We put you in front of them on Google, Meta and Instagram, then make sure every call and WhatsApp gets an answer, even when you’re closed.</p>
+      <div class="actions in" style="--d:.32s">
+        <a class="btn btn-white" href="/contact">Book a free call <span aria-hidden="true">→</span></a>
+        <a class="btn btn-clear" href="#proof">See the proof</a>
+      </div>
+    </div>
+
+    <div class="scene in" style="--d:.45s" id="proof">
+      <figure class="win" data-tilt style="margin:0">
+        <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Google Ads · client account, name hidden · 6 Apr – 17 Aug 2026</span></div>
+        <img class="shot" src="/media/results/google-34k-conversions.jpg" alt="Google Ads dashboard: 26.3K clicks, 34.5K conversions, average cost per click ₹8.62, cost ₹227K, from 6 April to 17 August 2026" width="1329" height="422">
+        <div class="pin pin-a" style="--d:1.1s"><span class="dot" aria-hidden="true">✓</span><span><b>34.5K tracked conversions</b><small>about ₹6.60 each</small></span></div>
+        <div class="pin pin-b" style="--d:1.3s"><span class="dot" aria-hidden="true">₹</span><span><b>₹2.27 lakh spent</b><small>over four months</small></span></div>
+      </figure>
+    </div>
+    <p class="note in" style="--d:.7s">A real client dashboard. Every number we show is copied from Google Ads or Meta Ads.</p>
+  </section>
+</main>
+
+<script>
+requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add("ready")));
+// The window leans back at rest and turns toward the pointer while it's over the panel
+const win = document.querySelector("[data-tilt]"), panel = document.querySelector(".panel");
+if (!matchMedia("(prefers-reduced-motion: reduce)").matches && matchMedia("(pointer: fine)").matches) {
+  panel.addEventListener("pointermove", (e) => {
+    const r = win.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    win.style.setProperty("--ry", (x * 6).toFixed(2) + "deg");
+    win.style.setProperty("--rx", (8 + y * 6).toFixed(2) + "deg");
+  });
+  panel.addEventListener("pointerleave", () => { win.style.removeProperty("--ry"); win.style.removeProperty("--rx"); });
+}
+</script>
+</body>
+</html>

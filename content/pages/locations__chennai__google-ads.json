@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/chennai/google-ads",
+  "path": "/locations/chennai/google-ads",
+  "slug": "locations__chennai__google-ads",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Google Ads & Meta Ads Agency for Chennai | Verdexo",
+  "metaDescription": "Google and Meta ads for Chennai businesses: Tamil-first ads, Aadi and Deepavali budgets, summer-demand campaigns and B2B search for suppliers.",
+  "canonical": "https://verdexoventures.com/locations/chennai/google-ads",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads & Meta Ads Agency for Chennai | Verdexo",
+  "ogDescription": "Google and Meta ads for Chennai businesses: Tamil-first ads, Aadi and Deepavali budgets, summer-demand campaigns and B2B search for suppliers.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/chennai/google-ads#webpage",
+          "url": "https://verdexoventures.com/locations/chennai/google-ads",
+          "name": "Google Ads & Meta Ads Agency for Chennai | Verdexo",
+          "description": "Google and Meta ads for Chennai businesses: Tamil-first ads, Aadi and Deepavali budgets, summer-demand campaigns and B2B search for suppliers.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/chennai/google-ads#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/chennai/google-ads#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Chennai",
+              "item": "https://verdexoventures.com/locations/chennai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Google & Meta ads",
+              "item": "https://verdexoventures.com/locations/chennai/google-ads"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/chennai/google-ads#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/chennai/google-ads#service",
+          "name": "Google Ads and Meta ads in Chennai",
+          "serviceType": "Google Ads and Meta ads",
+          "url": "https://verdexoventures.com/locations/chennai/google-ads",
+          "description": "Google and Meta ads for Chennai businesses: Tamil-first ads, Aadi and Deepavali budgets, summer-demand campaigns and B2B search for suppliers.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Chennai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Tamil Nadu"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Performance marketing (PPC)",
+            "url": "https://verdexoventures.com/services/performance-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/chennai/google-ads#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do Tamil ads really perform better?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For most consumer businesses in Chennai, yes. We always test them against English to confirm."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should textile shops plan Aadi ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "By early July, before Aadi begins in mid-July, so ads are live as people start comparing offers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can Google Ads help B2B suppliers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Search ads for specific products and processes reach buyers looking for new suppliers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How soon will we see calls?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually within days of launch. The first month is about finding which searches bring real jobs."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Chennai",
+      "href": "/locations/chennai"
+    },
+    {
+      "label": "Google & Meta ads"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Google Ads and Meta ads in Chennai",
+      "level": 1,
+      "eyebrow": "Chennai",
+      "id": "hero",
+      "paragraphs": [
+        "Tamil-first campaigns timed to Chennai’s shopping seasons and its long, hot summers, with every call and chat tracked."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Tamil ads, Chennai timing",
+      "level": 2,
+      "eyebrow": "Google Ads and Meta ads in Chennai",
+      "paragraphs": [
+        "For most consumer businesses in Chennai, ads in Tamil get noticeably more attention and trust than English-only ones. We write Tamil copy properly, then test it against English to be sure.",
+        "Timing is everything. The Aadi sales, Deepavali and Pongal bring the biggest spending peaks for textiles, jewellery and appliances, and ad costs rise as everyone starts advertising. Planning budgets early means getting seen before the rush.",
+        "Chennai’s long summer also drives predictable demand: AC servicing, repairs and home services peak from March to June. Businesses that are ready in February get the first wave of calls.",
+        "The full service, wherever you are: Performance marketing (PPC)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Performance marketing (PPC)",
+          "href": "/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Chennai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Tamil and English ads",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Both versions written well and tested."
+        },
+        {
+          "title": "Seasonal budgets",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Spend planned for Aadi, Deepavali, Pongal and the summer peak."
+        },
+        {
+          "title": "Locality targeting",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Campaigns around the areas each branch serves."
+        },
+        {
+          "title": "B2B search",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Product and supplier searches for manufacturers in the industrial belt."
+        },
+        {
+          "title": "Call and WhatsApp tracking",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Every enquiry tied to the ad that brought it."
+        },
+        {
+          "title": "Weekly checks",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Search terms, bids and budgets reviewed every week."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A first campaign for a home-services company in Velachery",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "From February: Google search ads for AC servicing, gas refill and repair, in Velachery, Adyar, Madipakkam and along OMR, with call buttons and same-day slots. A Meta campaign in Tamil with a short video of a technician explaining when to service an AC before summer. Bookings tracked by area, so the busiest technicians get the most nearby jobs.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do Tamil ads really perform better?",
+          "a": "For most consumer businesses in Chennai, yes. We always test them against English to confirm."
+        },
+        {
+          "q": "When should textile shops plan Aadi ads?",
+          "a": "By early July, before Aadi begins in mid-July, so ads are live as people start comparing offers."
+        },
+        {
+          "q": "Can Google Ads help B2B suppliers?",
+          "a": "Yes. Search ads for specific products and processes reach buyers looking for new suppliers."
+        },
+        {
+          "q": "How soon will we see calls?",
+          "a": "Usually within days of launch. The first month is about finding which searches bring real jobs."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Chennai",
+      "level": 2,
+      "eyebrow": "More in Chennai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Chennai.",
+        "Google & Meta ads in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/chennai/seo",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Show up in Google, Google Maps and AI answers when people nearby, or patients and buyers from far away, search for what you do."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/chennai/social-media-marketing",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Tamil reels, a festival calendar built around Chennai’s shopping seasons, and local creators who bring real customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/chennai/website-development",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Websites that win trust from local families, travelling patients and industrial buyers, with Tamil pages and enquiry buttons where they’re needed."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/chennai/ai-automation",
+          "linkLabel": "See how we do it in Chennai",
+          "text": "Reply to every enquiry in seconds, in Tamil or English, book service visits and appointments, and keep customers updated automatically."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Chennai",
+          "href": "/locations/chennai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/google-ads-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/google-ads"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/google-ads"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/google-ads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do Tamil ads really perform better?",
+      "a": "For most consumer businesses in Chennai, yes. We always test them against English to confirm."
+    },
+    {
+      "q": "When should textile shops plan Aadi ads?",
+      "a": "By early July, before Aadi begins in mid-July, so ads are live as people start comparing offers."
+    },
+    {
+      "q": "Can Google Ads help B2B suppliers?",
+      "a": "Yes. Search ads for specific products and processes reach buyers looking for new suppliers."
+    },
+    {
+      "q": "How soon will we see calls?",
+      "a": "Usually within days of launch. The first month is about finding which searches bring real jobs."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/chennai",
+    "/services/performance-marketing",
+    "/locations/chennai/seo",
+    "/locations/chennai/social-media-marketing",
+    "/locations/chennai/website-development",
+    "/locations/chennai/ai-automation",
+    "/google-ads-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/mumbai/google-ads",
+    "/locations/hyderabad/google-ads",
+    "/locations/pune/google-ads"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__chennai__google-ads.html"
+}

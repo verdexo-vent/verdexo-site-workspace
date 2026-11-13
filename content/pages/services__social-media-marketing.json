@@ -1,0 +1,463 @@
+{
+  "url": "https://verdexoventures.com/services/social-media-marketing",
+  "path": "/services/social-media-marketing",
+  "slug": "services__social-media-marketing",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Social Media Marketing Agency | Verdexo",
+  "metaDescription": "Social media marketing that builds trust and brings enquiries: content plans, posting and profile setup for Instagram, Facebook and LinkedIn.",
+  "canonical": "https://verdexoventures.com/services/social-media-marketing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Social Media Marketing Agency | Verdexo",
+  "ogDescription": "Social media marketing that builds trust and brings enquiries: content plans, posting and profile setup for Instagram, Facebook and LinkedIn.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/social-media-marketing#service",
+          "name": "Social media marketing",
+          "description": "Social media marketing that builds trust and brings enquiries: content plans, posting and profile setup for Instagram, Facebook and LinkedIn.",
+          "url": "https://verdexoventures.com/services/social-media-marketing",
+          "serviceType": "Social media marketing",
+          "category": "Digital marketing",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Social media marketing",
+              "item": "https://verdexoventures.com/services/social-media-marketing"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Which platforms should I be on?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only the ones your customers use. For many local businesses that’s Instagram and Facebook; for professional services it’s often LinkedIn too. We’ll recommend a focused mix rather than everything."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I have to approve every post?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You’ll see the plan and the content before it goes out. Once you’re comfortable with our work, you can choose how closely you want to review."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you reply to comments and messages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can, or we can set up automation to handle common questions. Some clients prefer to reply themselves, and that’s fine too."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can social media bring real customers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, when it’s planned around what customers care about and there’s a clear way to contact you. Adding paid ads speeds things up."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Social media marketing"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Social media that does more than fill a feed.",
+      "level": 1,
+      "eyebrow": "Digital marketing",
+      "id": "hero",
+      "paragraphs": [
+        "We plan, create and manage your social media so people get to know you, trust you and know exactly how to reach you."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Posting every day isn’t a strategy.",
+      "level": 2,
+      "eyebrow": "Social media marketing",
+      "paragraphs": [
+        "Plenty of businesses post regularly and still get nothing from it. The posts look fine, but they don’t say anything a customer cares about, and there’s no clear next step after someone likes them.",
+        "We plan content around the questions your customers ask and the reasons they choose you, then make sure your profiles turn interest into a message, a call or a booking.",
+        "Social media marketing in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Instagram, Facebook and LinkedIn",
+            "Monthly content plans",
+            "Reels, carousels and posts",
+            "Profile setup and optimisation (SMO)"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Kolkata",
+          "href": "/social-media-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/social-media-marketing-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/social-media-marketing-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/social-media-marketing"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/social-media-marketing"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/social-media-marketing"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/social-media-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Social media strategy",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Which platforms matter for you, what to say on each and how often."
+        },
+        {
+          "title": "Content calendar",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "A month of posts planned ahead, shared with you for approval."
+        },
+        {
+          "title": "Design and video",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Reels, carousels and graphics made to match your brand."
+        },
+        {
+          "title": "Captions and hashtags",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Words that sound like you and help the right people find the post."
+        },
+        {
+          "title": "Profile optimisation",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Bios, highlights, links and contact buttons set up to turn visits into enquiries."
+        },
+        {
+          "title": "Monthly reporting",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "What we posted, what worked and what we’ll change next month."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn about your business, your customers and what your competitors are doing."
+        },
+        {
+          "title": "Plan",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "A content plan and calendar for the month, for you to review."
+        },
+        {
+          "title": "Create and post",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We make the content, you approve it, and we publish it on schedule."
+        },
+        {
+          "title": "Review",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We look at what got attention and enquiries, and shape next month around it."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Which platforms should I be on?",
+          "a": "Only the ones your customers use. For many local businesses that’s Instagram and Facebook; for professional services it’s often LinkedIn too. We’ll recommend a focused mix rather than everything."
+        },
+        {
+          "q": "Do I have to approve every post?",
+          "a": "You’ll see the plan and the content before it goes out. Once you’re comfortable with our work, you can choose how closely you want to review."
+        },
+        {
+          "q": "Do you reply to comments and messages?",
+          "a": "We can, or we can set up automation to handle common questions. Some clients prefer to reply themselves, and that’s fine too."
+        },
+        {
+          "q": "Can social media bring real customers?",
+          "a": "Yes, when it’s planned around what customers care about and there’s a clear way to contact you. Adding paid ads speeds things up."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More digital marketing services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#marketing"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Content creation and copywriting",
+          "titleTag": "h3",
+          "link": "/services/copywriting",
+          "linkLabel": "Explore service",
+          "text": "Words for your website, ads and posts that make people want to reply.",
+          "items": [
+            "Website and landing page copy",
+            "Ad headlines and descriptions"
+          ]
+        },
+        {
+          "title": "Video editing",
+          "titleTag": "h3",
+          "link": "/services/video-editing",
+          "linkLabel": "Explore service",
+          "text": "Reels, Shorts and AI avatar videos edited to hold attention to the end.",
+          "items": [
+            "Reels, Shorts and TikTok-style videos",
+            "AI avatar videos"
+          ]
+        },
+        {
+          "title": "Social media automation",
+          "titleTag": "h3",
+          "link": "/services/social-media-automation",
+          "linkLabel": "Explore service",
+          "text": "Scheduling, auto-replies and DM flows that save hours every week.",
+          "items": [
+            "Post scheduling",
+            "Comment and DM auto replies"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which platforms should I be on?",
+      "a": "Only the ones your customers use. For many local businesses that’s Instagram and Facebook; for professional services it’s often LinkedIn too. We’ll recommend a focused mix rather than everything."
+    },
+    {
+      "q": "Do I have to approve every post?",
+      "a": "You’ll see the plan and the content before it goes out. Once you’re comfortable with our work, you can choose how closely you want to review."
+    },
+    {
+      "q": "Do you reply to comments and messages?",
+      "a": "We can, or we can set up automation to handle common questions. Some clients prefer to reply themselves, and that’s fine too."
+    },
+    {
+      "q": "Can social media bring real customers?",
+      "a": "Yes, when it’s planned around what customers care about and there’s a clear way to contact you. Adding paid ads speeds things up."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/social-media-marketing-agency-kolkata",
+    "/social-media-marketing-agency-bangalore",
+    "/social-media-marketing-agency-delhi",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/pune/social-media-marketing",
+    "/locations/chennai/social-media-marketing",
+    "/services/video-editing",
+    "/services/copywriting",
+    "/about",
+    "/#verdexo-results",
+    "/services#marketing",
+    "/services/social-media-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__social-media-marketing.html"
+}

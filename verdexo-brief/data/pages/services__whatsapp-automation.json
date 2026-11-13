@@ -1,0 +1,467 @@
+{
+  "url": "https://verdexoventures.com/services/whatsapp-automation",
+  "path": "/services/whatsapp-automation",
+  "slug": "services__whatsapp-automation",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "WhatsApp Automation for Business | Verdexo",
+  "metaDescription": "Instant WhatsApp replies, lead qualification, reminders and follow-ups, connected to your click-to-WhatsApp ads and your CRM.",
+  "canonical": "https://verdexoventures.com/services/whatsapp-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "WhatsApp Automation for Business | Verdexo",
+  "ogDescription": "Instant WhatsApp replies, lead qualification, reminders and follow-ups, connected to your click-to-WhatsApp ads and your CRM.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/whatsapp-automation#service",
+          "name": "WhatsApp automation",
+          "description": "Instant WhatsApp replies, lead qualification, reminders and follow-ups, connected to your click-to-WhatsApp ads and your CRM.",
+          "url": "https://verdexoventures.com/services/whatsapp-automation",
+          "serviceType": "WhatsApp automation",
+          "category": "AI automation",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "WhatsApp automation",
+              "item": "https://verdexoventures.com/services/whatsapp-automation"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is this allowed by WhatsApp?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We use WhatsApp Business and the official WhatsApp Business API, which are built for this."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will messages feel robotic?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We write them to sound friendly and human, and a person can take over any chat at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it work with my ads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Click-to-WhatsApp ads on Meta can open a chat that’s handled by the automation straight away."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I send messages to all my customers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can send updates and offers to customers who’ve agreed to hear from you. We’ll help you stay within WhatsApp’s rules."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Reply on WhatsApp in seconds, not hours.",
+      "level": 1,
+      "eyebrow": "AI automation",
+      "id": "hero",
+      "paragraphs": [
+        "We automate your WhatsApp Business so every message gets a quick reply, leads get followed up and customers get reminders on time."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Your customers are already on WhatsApp.",
+      "level": 2,
+      "eyebrow": "WhatsApp automation",
+      "paragraphs": [
+        "For many businesses, WhatsApp is where enquiries arrive. When replies take hours, or follow-ups are forgotten, those enquiries go cold.",
+        "We set up automated replies, simple question flows and reminders on WhatsApp, connected to your ads and your CRM, so nothing slips through and your team picks up warm leads.",
+        "WhatsApp automation in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows",
+            "Reminders and follow-ups",
+            "Works with click-to-WhatsApp ads"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "your CRM",
+          "href": "/services/crm-automation"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "WhatsApp Business setup",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Profile, catalogue and the official API set up where needed."
+        },
+        {
+          "title": "Auto replies",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Instant answers to common questions, any time of day."
+        },
+        {
+          "title": "Qualification flows",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "A few quick questions that sort serious enquiries from browsers."
+        },
+        {
+          "title": "Reminders",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Appointment and payment reminders sent automatically."
+        },
+        {
+          "title": "Follow-ups",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Messages that check in with leads who went quiet."
+        },
+        {
+          "title": "Ad and CRM connection",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Chats from click-to-WhatsApp ads saved straight to your CRM."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Map",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We map the messages you send and receive most."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We set up replies, flows and reminders."
+        },
+        {
+          "title": "Connect",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We link WhatsApp to your ads, website and CRM."
+        },
+        {
+          "title": "Refine",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We review chats and improve the flows over time."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Is this allowed by WhatsApp?",
+          "a": "Yes. We use WhatsApp Business and the official WhatsApp Business API, which are built for this."
+        },
+        {
+          "q": "Will messages feel robotic?",
+          "a": "We write them to sound friendly and human, and a person can take over any chat at any time."
+        },
+        {
+          "q": "Can it work with my ads?",
+          "a": "Yes. Click-to-WhatsApp ads on Meta can open a chat that’s handled by the automation straight away."
+        },
+        {
+          "q": "Can I send messages to all my customers?",
+          "a": "You can send updates and offers to customers who’ve agreed to hear from you. We’ll help you stay within WhatsApp’s rules."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More ai automation services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#automation"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Performance marketing (PPC)",
+          "titleTag": "h3",
+          "link": "/services/performance-marketing",
+          "linkLabel": "Explore service",
+          "text": "Google and Meta ads set up to bring in calls, WhatsApp chats and bookings.",
+          "items": [
+            "Google Search, Performance Max and YouTube ads",
+            "Meta ads on Facebook and Instagram"
+          ]
+        },
+        {
+          "title": "AI customer support",
+          "titleTag": "h3",
+          "link": "/services/ai-customer-support",
+          "linkLabel": "Explore service",
+          "text": "An AI receptionist that handles routine questions so your team can focus.",
+          "items": [
+            "AI receptionist for calls and chats",
+            "Answers routine questions 24/7"
+          ]
+        },
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is this allowed by WhatsApp?",
+      "a": "Yes. We use WhatsApp Business and the official WhatsApp Business API, which are built for this."
+    },
+    {
+      "q": "Will messages feel robotic?",
+      "a": "We write them to sound friendly and human, and a person can take over any chat at any time."
+    },
+    {
+      "q": "Can it work with my ads?",
+      "a": "Yes. Click-to-WhatsApp ads on Meta can open a chat that’s handled by the automation straight away."
+    },
+    {
+      "q": "Can I send messages to all my customers?",
+      "a": "You can send updates and offers to customers who’ve agreed to hear from you. We’ll help you stay within WhatsApp’s rules."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/crm-automation",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation",
+    "/services/performance-marketing",
+    "/about",
+    "/#verdexo-results",
+    "/services#automation",
+    "/services/ai-customer-support"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__whatsapp-automation.html"
+}

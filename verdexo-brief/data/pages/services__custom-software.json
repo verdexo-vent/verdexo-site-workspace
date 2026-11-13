@@ -1,0 +1,437 @@
+{
+  "url": "https://verdexoventures.com/services/custom-software",
+  "path": "/services/custom-software",
+  "slug": "services__custom-software",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Custom Software Development | Verdexo",
+  "metaDescription": "Web apps, customer portals, dashboards and internal tools that remove manual work and connect the systems your business already uses.",
+  "canonical": "https://verdexoventures.com/services/custom-software",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Custom Software Development | Verdexo",
+  "ogDescription": "Web apps, customer portals, dashboards and internal tools that remove manual work and connect the systems your business already uses.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/custom-software#service",
+          "name": "Custom software",
+          "description": "Web apps, customer portals, dashboards and internal tools that remove manual work and connect the systems your business already uses.",
+          "url": "https://verdexoventures.com/services/custom-software",
+          "serviceType": "Custom software",
+          "category": "Software",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Custom software",
+              "item": "https://verdexoventures.com/services/custom-software"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do you price custom software?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on the features and complexity, so we quote after a discovery call. You’ll know the scope and cost before we begin."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you start small?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We often build the most useful part first and add to it once it’s working for you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will it work on phones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build web apps that work on phones, tablets and computers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it connect to tools we already use?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually, yes. We’ll check the tools you use during discovery."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Custom software"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Software built for your business, not everyone’s.",
+      "level": 1,
+      "eyebrow": "Software",
+      "id": "hero",
+      "paragraphs": [
+        "We build web apps, portals, dashboards and internal tools that remove manual work and connect the systems you already use."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "When tools don’t fit, people fill the gaps by hand.",
+      "level": 2,
+      "eyebrow": "Custom software",
+      "paragraphs": [
+        "Copying data between apps, chasing updates on calls and managing everything in spreadsheets slows a growing business down and leads to mistakes.",
+        "We build software around the job that needs doing: a portal for your customers, a dashboard for your numbers or a tool that automates a process your team repeats every day.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Web apps and portals",
+            "Dashboards and reporting",
+            "Internal tools",
+            "Integrations and APIs"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "automates a process",
+          "href": "/services/crm-automation"
+        },
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We understand the problem and the people who’ll use the software."
+        },
+        {
+          "title": "Planning",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Features, screens and priorities agreed before building starts."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Simple, clear interfaces that are easy to learn."
+        },
+        {
+          "title": "Development",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Built in stages, so you can see progress and give feedback."
+        },
+        {
+          "title": "Integrations",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Connections to your CRM, payments, WhatsApp and other tools."
+        },
+        {
+          "title": "Support",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Help after launch, plus improvements as your needs change."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We define the problem, users and the must-have features."
+        },
+        {
+          "title": "Plan and design",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "A clear plan and screen designs for your approval."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We develop in stages and share progress regularly."
+        },
+        {
+          "title": "Launch and support",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We release, train your team and stay on hand."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How do you price custom software?",
+          "a": "It depends on the features and complexity, so we quote after a discovery call. You’ll know the scope and cost before we begin."
+        },
+        {
+          "q": "Can you start small?",
+          "a": "Yes. We often build the most useful part first and add to it once it’s working for you."
+        },
+        {
+          "q": "Will it work on phones?",
+          "a": "Yes. We build web apps that work on phones, tablets and computers."
+        },
+        {
+          "q": "Can it connect to tools we already use?",
+          "a": "Usually, yes. We’ll check the tools you use during discovery."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More software services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#software"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "CRM creation",
+          "titleTag": "h3",
+          "link": "/services/crm-development",
+          "linkLabel": "Explore service",
+          "text": "A CRM built around your sales process, not the other way round.",
+          "items": [
+            "Built around your process",
+            "Custom stages, fields and reports"
+          ]
+        },
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/services/website-development",
+          "linkLabel": "Explore service",
+          "text": "Fast, mobile-friendly websites built to turn visits into enquiries.",
+          "items": [
+            "Business websites and landing pages",
+            "Mobile-first design"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do you price custom software?",
+      "a": "It depends on the features and complexity, so we quote after a discovery call. You’ll know the scope and cost before we begin."
+    },
+    {
+      "q": "Can you start small?",
+      "a": "Yes. We often build the most useful part first and add to it once it’s working for you."
+    },
+    {
+      "q": "Will it work on phones?",
+      "a": "Yes. We build web apps that work on phones, tablets and computers."
+    },
+    {
+      "q": "Can it connect to tools we already use?",
+      "a": "Usually, yes. We’ll check the tools you use during discovery."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/crm-automation",
+    "/locations",
+    "/services/crm-development",
+    "/about",
+    "/#verdexo-results",
+    "/services#software",
+    "/services/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__custom-software.html"
+}

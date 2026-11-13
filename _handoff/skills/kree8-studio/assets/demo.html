@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kree8 kit: demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Phudu:wght@600..800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kree8.css">
+<style>
+  /* placeholder art: swap for real renders/screenshots */
+  .ph { background: linear-gradient(180deg, #8fd3ff 0%, #c9ecff 55%, #6cc43c 56%, #3f9a1d 100%); }
+  .ph-2 { background: linear-gradient(135deg, #e9f4ff, #b9dcff); }
+  .ph-3 { background: linear-gradient(135deg, #f6f1ff, #d9ccff); }
+  .ph-4 { background: linear-gradient(135deg, #fff1e6, #ffc9a3); }
+  .ico-dot { width: 22px; height: 22px; border-radius: 7px; background: linear-gradient(160deg, #9df71f, #4cae0a); box-shadow: inset 0 1px 1px #fff8, 0 2px 4px #4cae0a55; }
+  .app-tile { display: inline-grid; place-items: center; width: 1.6em; height: 1.6em; vertical-align: -.35em; margin: 0 .08em; border-radius: .36em; background: linear-gradient(160deg, #9df71f, #34a90c); box-shadow: inset 0 2px 3px #fff6, 0 6px 14px -6px #2c8a08; font-size: .62em; color: #fff; }
+</style>
+</head>
+<body class="k8">
+<div class="k8-shell">
+  <aside class="k8-side">
+    <div style="display:grid;gap:20px">
+      <b class="k8-display" style="font-size:26px;padding:6px 8px">STUDIO</b>
+      <div class="k8-hr"></div>
+      <nav style="display:grid;gap:4px">
+        <a class="k8-navi" aria-current="page" href="#">Home <span>→</span></a>
+        <a class="k8-navi" href="#">Projects</a>
+        <a class="k8-navi" href="#">Playground</a>
+        <a class="k8-navi" href="#">Pricing</a>
+        <a class="k8-navi" style="opacity:.7" href="#">Career <span class="k8-soon">Coming soon</span></a>
+      </nav>
+      <p class="k8-side-label">Start project</p>
+    </div>
+    <div><p class="k8-side-label">Worked with <b>40+ brands</b></p></div>
+  </aside>
+
+  <div class="k8-scroll">
+    <main class="k8-sheet">
+      <section class="k8-col" style="display:grid;gap:18px">
+        <p class="k8-eyebrow">Built for teams who ship <b>weekly</b></p>
+        <h1 class="k8-h1">The <span class="app-tile">✦</span>studio <span class="mute">for brands
+who simply</span> can't afford to
+be average</h1>
+        <div style="display:flex;gap:10px"><a class="k8-pill" href="#"><i class="ico-dot"></i>Start Project</a><a class="k8-pill" href="#">See Projects</a></div>
+      </section>
+
+      <div style="padding:52px 28px 0"><div class="k8-frame">
+        <div class="media ph"><span class="k8-play"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg></span></div>
+        <div class="bar"><div style="display:flex;gap:8px"><button class="k8-pill" style="width:78px">▶</button><button class="k8-pill">Mute</button></div><button class="k8-pill">Full Screen</button></div>
+      </div></div>
+
+      <section class="k8-col k8-gap">
+        <p class="k8-story">An idea, a sketch, a feeling that this could become something real.</p>
+        <p class="k8-story">But then came the hard part: <span class="k8-hl">finding the right team.</span></p>
+      </section>
+
+      <div class="k8-divider"><div class="lab"><span>What's the real problem?</span><i class="groove"></i></div></div>
+      <section class="k8-col k8-gap" style="margin-top:0">
+        <p class="k8-story">It's <span class="k8-tiles"><span style="--r:-3deg">S</span><span style="--r:2deg">P</span><span style="--r:-1deg">R</span><span style="--r:3deg">A</span><span style="--r:-2deg">W</span><span style="--r:1deg">L</span></span></p>
+        <p class="k8-story faded">Not another agency.</p>
+        <p class="k8-story">It just needs a <span class="k8-ring k8-hl">decision<svg viewBox="0 0 121 66"><path pathLength="1" d="M112.6 5.9C83.6-9.3 3.5 5.9.1 39.8c-3.5 33.9 105.1 37 120.4-3.2 2.8-7.3-4.9-23.4-28.5-29.2"/></svg></span></p>
+      </section>
+
+      <div class="k8-media" style="display:flex;gap:18px;justify-content:center;padding:10px 0 70px">
+        <figure class="k8-polaroid" style="rotate:-2deg;width:220px"><div class="ph" style="height:240px"></div><figcaption>Feels fresh…</figcaption></figure>
+        <figure class="k8-polaroid" style="rotate:3deg;width:200px"><div class="ph-3" style="height:200px"></div><figcaption>Brand feel</figcaption></figure>
+        <figure class="k8-polaroid" style="rotate:-8deg;width:190px"><div class="ph-4" style="height:210px"></div><figcaption>Just a number :)</figcaption></figure>
+      </div>
+
+      <div class="k8-divider"><div class="lab"><span>Pricing</span><i class="groove"></i></div></div>
+      <div style="padding:0 32px 70px"><div class="k8-panel k8-wide">
+        <canvas data-k8-liquid data-colors="#9EFA1E,#0095FF,#D9ECFA,#F7F25A,#82CCFF,#C9F8A0" style="position:absolute;inset:0;width:100%;height:100%;opacity:.6"></canvas>
+        <div style="position:relative;display:grid;gap:30px;justify-items:center">
+          <div class="k8-tabs" role="tablist"><button class="k8-tab" role="tab" aria-selected="true">Landing Page</button><button class="k8-tab" role="tab">Branding</button><button class="k8-tab" role="tab">Mobile App</button></div>
+          <div class="k8-card" style="width:min(860px,100%);display:grid;grid-template-columns:1fr 1fr;gap:22px;padding:22px">
+            <div style="display:grid;gap:12px;align-content:start">
+              <div style="display:flex;align-items:center;gap:10px"><h3 class="k8-display" style="font-size:24px;margin:0">Landing page</h3><span class="k8-chip line">⏱ 15–20 days</span></div>
+              <div class="k8-row"><span>Add development</span><span class="k8-toggle" role="switch" aria-checked="false"></span></div>
+              <div class="k8-row"><span>Extra pages</span><span class="price">+$800/PAGE</span></div>
+              <p class="k8-check">Custom wireframe</p><p class="k8-check">Responsive</p><p class="k8-check">Figma file</p>
+            </div>
+            <div style="display:grid;gap:14px;align-content:start">
+              <div class="k8-price blue" data-k8-tilt><span class="glare"></span><span class="ghost">STUDIO</span><div><div class="label">Landing page design</div><div class="amount">$5,149</div></div></div>
+              <div style="display:flex;gap:10px"><a class="k8-pill" style="flex:1">Start Project</a><a class="k8-pill dark" style="flex:1">Send a Message</a></div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+
+      <div class="k8-divider"><div class="lab"><span>Testimonials</span><i class="groove"></i></div></div>
+      <div class="k8-fan" id="fan" data-k8-fan tabindex="0">
+        <div class="card"><div class="ph-2" style="position:absolute;inset:0"></div><div class="label"><span>Alex<small>Founder</small></span><span class="k8-glass-disc">▶</span></div></div>
+        <div class="card"><div class="ph-3" style="position:absolute;inset:0"></div><div class="label"><span>Sam<small>CEO</small></span></div></div>
+        <div class="card"><div class="ph-4" style="position:absolute;inset:0"></div><div class="label"><span>Rae<small>COO</small></span></div></div>
+        <div class="card"><div class="ph" style="position:absolute;inset:0"></div><div class="label"><span>Kim<small>PM</small></span></div></div>
+        <div class="card"><div class="ph-2" style="position:absolute;inset:0"></div><div class="label"><span>Lee<small>CTO</small></span></div></div>
+      </div>
+      <div style="display:flex;justify-content:center;gap:26px;align-items:center;padding-bottom:70px"><button class="k8-round" data-fan="-1" aria-controls="fan">←</button><span style="font-size:11px;color:var(--k8-mute-2)">↔ Drag to explore</span><button class="k8-round" data-fan="1" aria-controls="fan">→</button></div>
+
+      <div class="k8-marquee" style="padding:0 0 70px"><div class="track">
+        <div class="k8-person"><div class="ph-3" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+        <div class="k8-person"><div class="ph-2" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+        <div class="k8-person"><div class="ph-4" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+        <div class="k8-person"><div class="ph-3" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+        <div class="k8-person"><div class="ph-2" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+        <div class="k8-person"><div class="ph-4" style="position:absolute;inset:0"></div><p>Name<small>Designer</small></p></div>
+      </div></div>
+      <div style="height:200px;border-radius:0 0 29px 29px" class="ph"></div>
+    </main>
+    <footer class="k8-foot"><div style="display:flex;gap:16px"><a href="#">Pricing</a><a href="#">Our Works</a></div><p>© 2026 Studio</p></footer>
+  </div>
+</div>
+<script type="module" src="kree8-motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,487 @@
+{
+  "url": "https://verdexoventures.com/google-ads-agency-kolkata",
+  "path": "/google-ads-agency-kolkata",
+  "slug": "google-ads-agency-kolkata",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Google Ads Agency in Kolkata | PPC & Facebook Ads | Verdexo",
+  "metaDescription": "Verdexo is a Google Ads agency in Kolkata offering PPC services plus Facebook and Instagram ads, with area targeting, Bengali ads and WhatsApp leads.",
+  "canonical": "https://verdexoventures.com/google-ads-agency-kolkata",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads Agency in Kolkata | PPC & Facebook Ads | Verdexo",
+  "ogDescription": "Verdexo is a Google Ads agency in Kolkata offering PPC services plus Facebook and Instagram ads, with area targeting, Bengali ads and WhatsApp leads.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/google-ads-agency-kolkata#webpage",
+          "url": "https://verdexoventures.com/google-ads-agency-kolkata",
+          "name": "Google Ads Agency in Kolkata | PPC & Facebook Ads | Verdexo",
+          "description": "Verdexo is a Google Ads agency in Kolkata offering PPC services plus Facebook and Instagram ads, with area targeting, Bengali ads and WhatsApp leads.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/google-ads-agency-kolkata#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/google-ads-agency-kolkata#breadcrumb"
+          },
+          "keywords": "Google Ads agency in Kolkata, PPC agency in Kolkata, PPC services in Kolkata, Facebook ads agency in Kolkata, Instagram ads in Kolkata"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Google & Meta ads",
+              "item": "https://verdexoventures.com/google-ads-agency-kolkata"
+            }
+          ],
+          "@id": "https://verdexoventures.com/google-ads-agency-kolkata#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/google-ads-agency-kolkata#service",
+          "name": "Google Ads and Meta ads in Kolkata",
+          "serviceType": "Google Ads and Meta ads",
+          "url": "https://verdexoventures.com/google-ads-agency-kolkata",
+          "description": "Verdexo is a Google Ads agency in Kolkata offering PPC services plus Facebook and Instagram ads, with area targeting, Bengali ads and WhatsApp leads.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Kolkata",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Performance marketing (PPC)",
+            "url": "https://verdexoventures.com/services/performance-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/google-ads-agency-kolkata#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Should I target all of Kolkata or just my area?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually just your area, plus places where your customers come from. A shop in Gariahat rarely needs clicks from Dum Dum. We look at where your current customers live before setting the map, as any PPC agency in Kolkata should."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do ad costs go up during Durga Puja?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often, yes. More businesses advertise and people search more, so clicks can get pricier. Planning the budget ahead and starting early helps you get in before the rush."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I get enquiries on WhatsApp instead of calls?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Meta’s click-to-WhatsApp ads open a chat with you, and Google ads can show a WhatsApp link too. Many Kolkata shops prefer this because customers send photos and questions right away, and it’s the most common request we get as a Facebook ads agency in Kolkata."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How soon will I see results?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "With our PPC services in Kolkata, calls and chats usually start within days of launch. The first two to four weeks are about learning which searches and ads bring real customers, then we cut what doesn’t work."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do I choose a PPC agency in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask three things: how they’ll track calls and bookings, who will look at your account every week, and whether ad spend is billed separately from their fee. A good Google Ads agency in Kolkata answers all three plainly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you run Facebook and Instagram ads in Kolkata too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Most clients use us as their Google Ads and Facebook ads agency in Kolkata at the same time, so search and social are planned together and reported in one place."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Google & Meta ads"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Google Ads agency in Kolkata",
+      "level": 1,
+      "eyebrow": "Kolkata",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a Google Ads agency in Kolkata that also runs Facebook and Instagram ads, set up to bring calls, WhatsApp chats and bookings from the parts of the city your customers live and work in."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "What a good PPC agency in Kolkata does differently",
+      "level": 2,
+      "eyebrow": "Google Ads and Meta ads in Kolkata",
+      "paragraphs": [
+        "Most people in Kolkata search with a place in mind: \"dentist in Salt Lake\", \"cake shop near Gariahat\", \"coaching centre Behala\". If your ads target the whole city, you pay for clicks from people who will never travel across town to reach you. That’s why our PPC services in Kolkata start with the map, not the keyword list.",
+        "So we draw your targeting around the areas you can really serve, write ads that mention them, and connect your Google Business Profile so the call button and directions show up with the ad. It’s what separates a Google Ads agency in Kolkata from one running your ads from anywhere.",
+        "On Facebook and Instagram, a lot of Kolkata shoppers would rather message than fill in a form, so most Instagram ads in Kolkata that we run open a WhatsApp chat. People ask about price, stock or timings straight away, and you reply in the chat they already use. It’s the set-up we suggest to almost everyone who comes to us looking for a Facebook ads agency in Kolkata.",
+        "The full service, wherever you are: Performance marketing (PPC)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Performance marketing (PPC)",
+          "href": "/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Kolkata",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Area-based targeting",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Campaigns set around the neighbourhoods and pin codes you serve, not the whole city."
+        },
+        {
+          "title": "Ads in Bengali and English",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Both versions tested, so you know which one brings more enquiries."
+        },
+        {
+          "title": "Click-to-WhatsApp ads",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Facebook and Instagram ads in Kolkata that open a chat with you, for shoppers who prefer messaging."
+        },
+        {
+          "title": "Festival budgets",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Spend planned ahead for Puja, Diwali, Poila Baishakh and the wedding season."
+        },
+        {
+          "title": "Call and lead tracking",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Every call, chat and form counted, so you see what each rupee brought in."
+        },
+        {
+          "title": "Weekly checks",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Search terms, budgets and bids reviewed every week, a standard part of our PPC services in Kolkata."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A first campaign from a Google Ads agency in Kolkata",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take a diagnostic centre in Behala. As its Google Ads agency in Kolkata, we’d start with Google search ads for tests people book often, targeted to a few kilometres around the centre, with call and directions buttons. Alongside that, a small Meta campaign in Bengali for health check-up packages, opening a WhatsApp chat. After two weeks we’d compare cost per booked test between the two and move the budget to whichever is working.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Should I target all of Kolkata or just my area?",
+          "a": "Usually just your area, plus places where your customers come from. A shop in Gariahat rarely needs clicks from Dum Dum. We look at where your current customers live before setting the map, as any PPC agency in Kolkata should."
+        },
+        {
+          "q": "Do ad costs go up during Durga Puja?",
+          "a": "Often, yes. More businesses advertise and people search more, so clicks can get pricier. Planning the budget ahead and starting early helps you get in before the rush."
+        },
+        {
+          "q": "Can I get enquiries on WhatsApp instead of calls?",
+          "a": "Yes. Meta’s click-to-WhatsApp ads open a chat with you, and Google ads can show a WhatsApp link too. Many Kolkata shops prefer this because customers send photos and questions right away, and it’s the most common request we get as a Facebook ads agency in Kolkata."
+        },
+        {
+          "q": "How soon will I see results?",
+          "a": "With our PPC services in Kolkata, calls and chats usually start within days of launch. The first two to four weeks are about learning which searches and ads bring real customers, then we cut what doesn’t work."
+        },
+        {
+          "q": "How do I choose a PPC agency in Kolkata?",
+          "a": "Ask three things: how they’ll track calls and bookings, who will look at your account every week, and whether ad spend is billed separately from their fee. A good Google Ads agency in Kolkata answers all three plainly."
+        },
+        {
+          "q": "Can you run Facebook and Instagram ads in Kolkata too?",
+          "a": "Yes. Most clients use us as their Google Ads and Facebook ads agency in Kolkata at the same time, so search and social are planned together and reported in one place."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Kolkata",
+      "level": 2,
+      "eyebrow": "More in Kolkata",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Kolkata.",
+        "Google & Meta ads in other cities: Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/google-ads"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/google-ads"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/google-ads"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/google-ads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Should I target all of Kolkata or just my area?",
+      "a": "Usually just your area, plus places where your customers come from. A shop in Gariahat rarely needs clicks from Dum Dum. We look at where your current customers live before setting the map, as any PPC agency in Kolkata should."
+    },
+    {
+      "q": "Do ad costs go up during Durga Puja?",
+      "a": "Often, yes. More businesses advertise and people search more, so clicks can get pricier. Planning the budget ahead and starting early helps you get in before the rush."
+    },
+    {
+      "q": "Can I get enquiries on WhatsApp instead of calls?",
+      "a": "Yes. Meta’s click-to-WhatsApp ads open a chat with you, and Google ads can show a WhatsApp link too. Many Kolkata shops prefer this because customers send photos and questions right away, and it’s the most common request we get as a Facebook ads agency in Kolkata."
+    },
+    {
+      "q": "How soon will I see results?",
+      "a": "With our PPC services in Kolkata, calls and chats usually start within days of launch. The first two to four weeks are about learning which searches and ads bring real customers, then we cut what doesn’t work."
+    },
+    {
+      "q": "How do I choose a PPC agency in Kolkata?",
+      "a": "Ask three things: how they’ll track calls and bookings, who will look at your account every week, and whether ad spend is billed separately from their fee. A good Google Ads agency in Kolkata answers all three plainly."
+    },
+    {
+      "q": "Can you run Facebook and Instagram ads in Kolkata too?",
+      "a": "Yes. Most clients use us as their Google Ads and Facebook ads agency in Kolkata at the same time, so search and social are planned together and reported in one place."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/services/performance-marketing",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/mumbai/google-ads",
+    "/locations/hyderabad/google-ads",
+    "/locations/pune/google-ads",
+    "/locations/chennai/google-ads"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/google-ads-agency-kolkata.html"
+}

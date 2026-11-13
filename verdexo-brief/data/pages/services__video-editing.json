@@ -1,0 +1,433 @@
+{
+  "url": "https://verdexoventures.com/services/video-editing",
+  "path": "/services/video-editing",
+  "slug": "services__video-editing",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Reels & Shorts Video Editing Services | Verdexo",
+  "metaDescription": "Short-form video editing for Reels and Shorts: strong hooks, tight pacing, captions and motion graphics, plus AI avatar videos.",
+  "canonical": "https://verdexoventures.com/services/video-editing",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Reels & Shorts Video Editing Services | Verdexo",
+  "ogDescription": "Short-form video editing for Reels and Shorts: strong hooks, tight pacing, captions and motion graphics, plus AI avatar videos.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/video-editing#service",
+          "name": "Video editing",
+          "description": "Short-form video editing for Reels and Shorts: strong hooks, tight pacing, captions and motion graphics, plus AI avatar videos.",
+          "url": "https://verdexoventures.com/services/video-editing",
+          "serviceType": "Video editing",
+          "category": "Personal branding",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Video editing",
+              "item": "https://verdexoventures.com/services/video-editing"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What do I need to send you?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Your raw clips, filmed on a phone is fine, plus any logos or brand colours. If you don’t have footage, we can work from a script with AI avatars."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is an AI avatar video?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A video where a realistic digital presenter delivers your script. It’s useful when you need regular content but can’t film often."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How many revisions do I get?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We agree this up front. The aim is a video you’re happy to post, so we revise based on your feedback."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you edit long videos too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Our focus is short-form, but tell us what you need and we’ll let you know if we’re the right fit."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Video editing"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Videos people watch to the end.",
+      "level": 1,
+      "eyebrow": "Personal branding",
+      "id": "hero",
+      "paragraphs": [
+        "We turn your raw clips into Reels, Shorts and AI avatar videos with strong hooks, tight pacing and captions that make people stay."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "The first three seconds decide everything.",
+      "level": 2,
+      "eyebrow": "Video editing",
+      "paragraphs": [
+        "Good ideas get lost in slow edits. If a video doesn’t grab attention straight away, people scroll past before they hear what you have to say.",
+        "We edit for short attention spans: a hook up front, no dead air, readable captions and visuals that support the point. When you’re short on time to film, AI avatar videos let you keep posting.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Reels, Shorts and TikTok-style videos",
+            "AI avatar videos",
+            "Captions and motion graphics",
+            "Hooks and script help"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Short-form editing",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Reels and Shorts cut for pace, with no dead air."
+        },
+        {
+          "title": "Hooks and structure",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Openings that earn attention and an order that keeps people watching."
+        },
+        {
+          "title": "Captions",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Clean, readable captions, since many people watch without sound."
+        },
+        {
+          "title": "Motion graphics",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Text, icons and simple animation that make the message clearer."
+        },
+        {
+          "title": "AI avatar videos",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Presenter-led videos made from a script when you can’t film."
+        },
+        {
+          "title": "Script support",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Help turning your ideas into short scripts that work on camera."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Brief",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn your style, audience and the kind of videos you like."
+        },
+        {
+          "title": "Footage or script",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "You send clips, or we write a script for an AI avatar video."
+        },
+        {
+          "title": "Edit",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We edit and send the first cut for feedback."
+        },
+        {
+          "title": "Deliver",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "Final videos sized and ready for each platform."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "What do I need to send you?",
+          "a": "Your raw clips, filmed on a phone is fine, plus any logos or brand colours. If you don’t have footage, we can work from a script with AI avatars."
+        },
+        {
+          "q": "What is an AI avatar video?",
+          "a": "A video where a realistic digital presenter delivers your script. It’s useful when you need regular content but can’t film often."
+        },
+        {
+          "q": "How many revisions do I get?",
+          "a": "We agree this up front. The aim is a video you’re happy to post, so we revise based on your feedback."
+        },
+        {
+          "q": "Can you edit long videos too?",
+          "a": "Our focus is short-form, but tell us what you need and we’ll let you know if we’re the right fit."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More personal branding services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#branding"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Content writing",
+          "titleTag": "h3",
+          "link": "/services/content-writing",
+          "linkLabel": "Explore service",
+          "text": "LinkedIn posts, articles and scripts written in your voice.",
+          "items": [
+            "LinkedIn posts and articles",
+            "Blogs and newsletters"
+          ]
+        },
+        {
+          "title": "Influencer marketing",
+          "titleTag": "h3",
+          "link": "/services/influencer-marketing",
+          "linkLabel": "Explore service",
+          "text": "Creators who already have your customers’ attention, working with you.",
+          "items": [
+            "Creator research and shortlisting",
+            "Briefs and content approvals"
+          ]
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/services/social-media-marketing",
+          "linkLabel": "Explore service",
+          "text": "Profiles and posts that build trust and give people a reason to get in touch.",
+          "items": [
+            "Instagram, Facebook and LinkedIn",
+            "Monthly content plans"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What do I need to send you?",
+      "a": "Your raw clips, filmed on a phone is fine, plus any logos or brand colours. If you don’t have footage, we can work from a script with AI avatars."
+    },
+    {
+      "q": "What is an AI avatar video?",
+      "a": "A video where a realistic digital presenter delivers your script. It’s useful when you need regular content but can’t film often."
+    },
+    {
+      "q": "How many revisions do I get?",
+      "a": "We agree this up front. The aim is a video you’re happy to post, so we revise based on your feedback."
+    },
+    {
+      "q": "Can you edit long videos too?",
+      "a": "Our focus is short-form, but tell us what you need and we’ll let you know if we’re the right fit."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/locations",
+    "/services/content-writing",
+    "/about",
+    "/#verdexo-results",
+    "/services#branding",
+    "/services/influencer-marketing",
+    "/services/social-media-marketing"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__video-editing.html"
+}

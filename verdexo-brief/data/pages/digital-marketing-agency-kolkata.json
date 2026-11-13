@@ -1,0 +1,666 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-kolkata",
+  "path": "/digital-marketing-agency-kolkata",
+  "slug": "digital-marketing-agency-kolkata",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Kolkata | Ads, SEO, AI | Verdexo",
+  "metaDescription": "Verdexo is a digital marketing agency in Kolkata near Esplanade. Digital marketing services in Kolkata: Google and Meta ads, SEO, reels and AI replies.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-kolkata",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Kolkata | Ads, SEO, AI | Verdexo",
+  "ogDescription": "Verdexo is a digital marketing agency in Kolkata near Esplanade. Digital marketing services in Kolkata: Google and Meta ads, SEO, reels and AI replies.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-kolkata#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-kolkata",
+          "name": "Digital Marketing Agency in Kolkata | Ads, SEO, AI | Verdexo",
+          "description": "Verdexo is a digital marketing agency in Kolkata near Esplanade. Digital marketing services in Kolkata: Google and Meta ads, SEO, reels and AI replies.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-kolkata#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Kolkata, digital marketing company in Kolkata, digital marketing services in Kolkata, advertising agency in Kolkata, online marketing agency in Kolkata"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-kolkata#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-kolkata#service",
+          "name": "Digital marketing in Kolkata",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-kolkata",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Kolkata",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "West Bengal"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services in Kolkata",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads and Meta ads",
+                  "url": "https://verdexoventures.com/google-ads-agency-kolkata"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO and local search",
+                  "url": "https://verdexoventures.com/seo-company-kolkata"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social media marketing",
+                  "url": "https://verdexoventures.com/social-media-marketing-agency-kolkata"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development",
+                  "url": "https://verdexoventures.com/website-development-company-kolkata"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI receptionist and WhatsApp automation",
+                  "url": "https://verdexoventures.com/ai-automation-agency-kolkata"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-kolkata#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Verdexo is a digital marketing agency in Kolkata with an office at 7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012. You’re welcome to visit. Call or WhatsApp first so the right person is there."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much do digital marketing services in Kolkata cost?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on what you need and how many services you combine. We give a clear monthly quote after the first call, and your ad spend is paid directly to Google or Meta, separate from our fee."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are you an advertising agency in Kolkata or a digital marketing company?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A bit of both. We plan and run advertising on Google, Facebook, Instagram and YouTube, and as a digital marketing company in Kolkata we also handle the SEO, content and automation around it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you run ads and reels in Bengali?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Bengali ad copy, captions and video scripts are a standard part of our digital marketing services in Kolkata, and we often run Bengali and English versions side by side to see which works better."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should a Kolkata business start its Puja campaigns?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Earlier than most do. People start looking for Puja offers, outfits and bookings weeks before Mahalaya, so as a digital marketing agency in Kolkata we like to have ads, posts and landing pages ready four to six weeks ahead."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you only work with businesses in Kolkata?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We’re an online marketing agency in Kolkata, but we work with businesses across India and in Australia. Most of our work happens over calls, WhatsApp and shared reports."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I meet you before signing up?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Of course. Book a discovery call, or visit our digital marketing agency in Kolkata if you’re nearby. We’ll look at what you’re doing now and tell you honestly where we’d start."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Kolkata",
+      "level": 1,
+      "eyebrow": "Kolkata · Head office",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency in Kolkata, on Grant Lane near Esplanade. We run ads, SEO, video and AI follow-up for Kolkata businesses, in Bengali, Hindi and English."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Why a digital marketing agency in Kolkata has to think differently",
+      "level": 2,
+      "eyebrow": "Why Kolkata is different",
+      "paragraphs": [
+        "Kolkata customers take their time. Before they call a clinic, a tutor or a caterer, they ask friends, read Google reviews, look through Instagram and send a WhatsApp message or two. A campaign here has to be there at each of those steps, not just at the moment someone clicks an ad. It’s the first thing we explain to anyone choosing a digital marketing company in Kolkata.",
+        "Language matters more than most agencies admit. A Bengali line often gets more attention from local families, Hindi tends to work better around Burrabazar and the trading belt, and English suits offices in Salt Lake and New Town. A good digital marketing agency in Kolkata writes ads, captions and scripts in whichever mix your customers use.",
+        "The calendar shapes the year. Durga Puja, Kali Puja and Diwali, Poila Baishakh, Christmas on Park Street and the winter wedding season all change what people look for and how much ads cost. We plan budgets around those weeks instead of being caught out by them, which is where an advertising agency in Kolkata earns its fee."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Many owners still like to meet their digital marketing company in Kolkata face to face. We’re on Grant Lane in Bow Barracks, close to Esplanade and Bowbazar, near Esplanade and Chandni Chowk metro. Call or WhatsApp before you come.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Kolkata are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Clinics and diagnostics",
+          "titleTag": "h3",
+          "text": "Doctors, dentists and test centres who want a digital marketing company in Kolkata that brings booked appointments, not just website visits. Reviews and Google Maps do a lot of the work."
+        },
+        {
+          "title": "Coaching and education",
+          "titleTag": "h3",
+          "text": "Tuition centres, coaching institutes and schools. Enquiries peak around results and admissions, and parents want quick answers on fees and batches."
+        },
+        {
+          "title": "Restaurants and cafés",
+          "titleTag": "h3",
+          "text": "From Park Street to Salt Lake. Reels, Google Maps and food-delivery listings matter more than a long website."
+        },
+        {
+          "title": "Retail, sarees and jewellery",
+          "titleTag": "h3",
+          "text": "Shops in Gariahat, New Market and Hatibagan that get footfall from Instagram and festival offers, and orders over WhatsApp: everyday work for an online marketing agency in Kolkata."
+        },
+        {
+          "title": "Real estate",
+          "titleTag": "h3",
+          "text": "Projects in New Town, Rajarhat and along the EM Bypass, where follow-up speed decides who books the site visit, not which advertising agency in Kolkata spent the most."
+        },
+        {
+          "title": "Trading and B2B",
+          "titleTag": "h3",
+          "text": "Wholesalers around Burrabazar and Canning Street, and IT and service firms in Sector V, selling to other businesses across India."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Digital marketing services in Kolkata",
+      "level": 2,
+      "eyebrow": "Services in Kolkata",
+      "paragraphs": [
+        "Start with the one that matters most to you, or let a single online marketing agency in Kolkata run them as one plan. Each page explains how we handle it here. Or browse all 15 services."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "all 15 services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "In your customers’ language",
+      "level": 2,
+      "eyebrow": "Languages",
+      "paragraphs": [
+        "For Kolkata we usually work in Bengali, Hindi and English, often mixing them in one campaign. Unlike many an advertising agency in Kolkata, we write Bengali copy ourselves instead of translating English ads. For customers elsewhere in India we write and produce in every major Indian language, including Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, Punjabi, Odia, Assamese and Urdu."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Areas we serve in Kolkata",
+      "level": 2,
+      "eyebrow": "Service areas",
+      "id": "areas",
+      "paragraphs": [
+        "As a digital marketing agency in Kolkata, we work with businesses all over the city and its suburbs. If your area isn’t listed, we probably still cover it. Just ask."
+      ],
+      "lists": [
+        [
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Burrabazar",
+            "href": "/digital-marketing-agency-burrabazar"
+          },
+          "College Street",
+          "Sealdah",
+          {
+            "text": "Park Street",
+            "href": "/digital-marketing-agency-park-street"
+          },
+          "Park Circus",
+          {
+            "text": "Ballygunge",
+            "href": "/digital-marketing-agency-ballygunge"
+          },
+          {
+            "text": "Gariahat",
+            "href": "/digital-marketing-agency-gariahat"
+          },
+          "Kasba",
+          "Jadavpur",
+          "Tollygunge",
+          "Behala",
+          "Alipore",
+          "Bhowanipore",
+          "Kalighat",
+          "Garia",
+          "Santoshpur",
+          "Joka",
+          {
+            "text": "Salt Lake",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "Sector V",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "New Town",
+            "href": "/digital-marketing-agency-new-town"
+          },
+          "Rajarhat",
+          "Lake Town",
+          "Ultadanga",
+          "Dum Dum",
+          "Baranagar",
+          "Shyambazar",
+          {
+            "text": "Hatibagan",
+            "href": "/digital-marketing-agency-hatibagan"
+          },
+          "Sovabazar",
+          {
+            "text": "Howrah",
+            "href": "/digital-marketing-agency-howrah"
+          },
+          "Shibpur",
+          "EM Bypass",
+          "Topsia",
+          "Barasat"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions from Kolkata businesses",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you have an office in Kolkata?",
+          "a": "Yes. Verdexo is a digital marketing agency in Kolkata with an office at 7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012. You’re welcome to visit. Call or WhatsApp first so the right person is there."
+        },
+        {
+          "q": "How much do digital marketing services in Kolkata cost?",
+          "a": "It depends on what you need and how many services you combine. We give a clear monthly quote after the first call, and your ad spend is paid directly to Google or Meta, separate from our fee."
+        },
+        {
+          "q": "Are you an advertising agency in Kolkata or a digital marketing company?",
+          "a": "A bit of both. We plan and run advertising on Google, Facebook, Instagram and YouTube, and as a digital marketing company in Kolkata we also handle the SEO, content and automation around it."
+        },
+        {
+          "q": "Can you run ads and reels in Bengali?",
+          "a": "Yes. Bengali ad copy, captions and video scripts are a standard part of our digital marketing services in Kolkata, and we often run Bengali and English versions side by side to see which works better."
+        },
+        {
+          "q": "When should a Kolkata business start its Puja campaigns?",
+          "a": "Earlier than most do. People start looking for Puja offers, outfits and bookings weeks before Mahalaya, so as a digital marketing agency in Kolkata we like to have ads, posts and landing pages ready four to six weeks ahead."
+        },
+        {
+          "q": "Do you only work with businesses in Kolkata?",
+          "a": "No. We’re an online marketing agency in Kolkata, but we work with businesses across India and in Australia. Most of our work happens over calls, WhatsApp and shared reports."
+        },
+        {
+          "q": "Can I meet you before signing up?",
+          "a": "Of course. Book a discovery call, or visit our digital marketing agency in Kolkata if you’re nearby. We’ll look at what you’re doing now and tell you honestly where we’d start."
+        }
+      ]
+    },
+    {
+      "heading": "We also work in",
+      "level": 2,
+      "eyebrow": "Other cities",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Bengaluru",
+            "href": "/digital-marketing-agency-bangalore"
+          },
+          {
+            "text": "Delhi NCR",
+            "href": "/digital-marketing-agency-delhi"
+          },
+          {
+            "text": "Mumbai",
+            "href": "/locations/mumbai"
+          },
+          {
+            "text": "Hyderabad",
+            "href": "/locations/hyderabad"
+          },
+          {
+            "text": "Pune",
+            "href": "/locations/pune"
+          },
+          {
+            "text": "Chennai",
+            "href": "/locations/chennai"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All locations",
+          "eyebrow": "Other cities",
+          "href": "/locations"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have an office in Kolkata?",
+      "a": "Yes. Verdexo is a digital marketing agency in Kolkata with an office at 7, Grant Ln, Esplanade, Bow Barracks, Kolkata 700012. You’re welcome to visit. Call or WhatsApp first so the right person is there."
+    },
+    {
+      "q": "How much do digital marketing services in Kolkata cost?",
+      "a": "It depends on what you need and how many services you combine. We give a clear monthly quote after the first call, and your ad spend is paid directly to Google or Meta, separate from our fee."
+    },
+    {
+      "q": "Are you an advertising agency in Kolkata or a digital marketing company?",
+      "a": "A bit of both. We plan and run advertising on Google, Facebook, Instagram and YouTube, and as a digital marketing company in Kolkata we also handle the SEO, content and automation around it."
+    },
+    {
+      "q": "Can you run ads and reels in Bengali?",
+      "a": "Yes. Bengali ad copy, captions and video scripts are a standard part of our digital marketing services in Kolkata, and we often run Bengali and English versions side by side to see which works better."
+    },
+    {
+      "q": "When should a Kolkata business start its Puja campaigns?",
+      "a": "Earlier than most do. People start looking for Puja offers, outfits and bookings weeks before Mahalaya, so as a digital marketing agency in Kolkata we like to have ads, posts and landing pages ready four to six weeks ahead."
+    },
+    {
+      "q": "Do you only work with businesses in Kolkata?",
+      "a": "No. We’re an online marketing agency in Kolkata, but we work with businesses across India and in Australia. Most of our work happens over calls, WhatsApp and shared reports."
+    },
+    {
+      "q": "Can I meet you before signing up?",
+      "a": "Of course. Book a discovery call, or visit our digital marketing agency in Kolkata if you’re nearby. We’ll look at what you’re doing now and tell you honestly where we’d start."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/services",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-burrabazar",
+    "/digital-marketing-agency-park-street",
+    "/digital-marketing-agency-ballygunge",
+    "/digital-marketing-agency-gariahat",
+    "/digital-marketing-agency-salt-lake",
+    "/digital-marketing-agency-new-town",
+    "/digital-marketing-agency-hatibagan",
+    "/digital-marketing-agency-howrah",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/mumbai",
+    "/locations/hyderabad",
+    "/locations/pune",
+    "/locations/chennai",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-kolkata.html"
+}

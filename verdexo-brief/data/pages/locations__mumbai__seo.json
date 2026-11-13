@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai/seo",
+  "path": "/locations/mumbai/seo",
+  "slug": "locations__mumbai__seo",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "SEO Company for Mumbai Businesses | Verdexo",
+  "metaDescription": "SEO for Mumbai businesses: Google Maps by suburb, East and West pages, reviews, directory listings and visibility in AI answers.",
+  "canonical": "https://verdexoventures.com/locations/mumbai/seo",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "SEO Company for Mumbai Businesses | Verdexo",
+  "ogDescription": "SEO for Mumbai businesses: Google Maps by suburb, East and West pages, reviews, directory listings and visibility in AI answers.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/seo#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai/seo",
+          "name": "SEO Company for Mumbai Businesses | Verdexo",
+          "description": "SEO for Mumbai businesses: Google Maps by suburb, East and West pages, reviews, directory listings and visibility in AI answers.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/mumbai/seo#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai/seo#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "SEO & local search",
+              "item": "https://verdexoventures.com/locations/mumbai/seo"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai/seo#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai/seo#service",
+          "name": "SEO and local search in Mumbai",
+          "serviceType": "SEO and local search",
+          "url": "https://verdexoventures.com/locations/mumbai/seo",
+          "description": "SEO for Mumbai businesses: Google Maps by suburb, East and West pages, reviews, directory listings and visibility in AI answers.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Search engine optimisation (SEO)",
+            "url": "https://verdexoventures.com/services/seo"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/seo#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do we need separate pages for East and West?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Only if you serve both and have something specific to say about each. Otherwise one strong page is better."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How quickly can we rank in Google Maps?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "With a complete profile and steady reviews, often within a few weeks to a couple of months."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you remove negative reviews?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not genuine ones. We help you reply well and fix the cause. Fake or abusive reviews can be reported."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do aggregator listings matter?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Many Mumbai customers check them, and consistent details help Google trust your business."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai",
+      "href": "/locations/mumbai"
+    },
+    {
+      "label": "SEO & local search"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "SEO in Mumbai",
+      "level": 1,
+      "eyebrow": "Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "\"East\" or \"West\" can decide who ranks",
+      "level": 2,
+      "eyebrow": "SEO and local search in Mumbai",
+      "paragraphs": [
+        "Mumbai searches are extremely local. People add \"Andheri West\", \"Powai\" or \"near Dadar station\" to what they type, and Google gives a lot of weight to distance. A clinic that ranks well in Andheri East may not appear for searches in Andheri West.",
+        "So we focus on the suburbs you really serve: a complete Business Profile per branch, reviews that mention the area, and a useful page for each important location rather than dozens of copies.",
+        "Mumbai customers also check aggregators and reviews heavily before calling. Consistent listings and a steady stream of genuine reviews make a visible difference.",
+        "The full service, wherever you are: Search engine optimisation (SEO)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Search engine optimisation (SEO)",
+          "href": "/services/seo"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Mumbai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Branch Business Profiles",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "One complete, verified profile per branch, with photos and services."
+        },
+        {
+          "title": "Suburb-level pages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Useful pages for the suburbs you serve, East and West where it matters."
+        },
+        {
+          "title": "Reviews that mention the area",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "A routine that brings in genuine, specific reviews."
+        },
+        {
+          "title": "Directory consistency",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Matching details across Justdial, Sulekha and industry sites."
+        },
+        {
+          "title": "Speed and mobile fixes",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "A site that loads fast on a crowded mobile network."
+        },
+        {
+          "title": "AI search readiness",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Clear facts and FAQs for ChatGPT and Gemini to pick up."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Where we’d start for a children’s clinic in Powai",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A Business Profile with doctors’ timings, vaccination services and real photos of the clinic. Pages answering the questions parents search, like vaccination schedules and what to do for a fever at night. Reviews from parents who’ve visited. Then pages for nearby Chandivali and Vikhroli, since families come from there too.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do we need separate pages for East and West?",
+          "a": "Only if you serve both and have something specific to say about each. Otherwise one strong page is better."
+        },
+        {
+          "q": "How quickly can we rank in Google Maps?",
+          "a": "With a complete profile and steady reviews, often within a few weeks to a couple of months."
+        },
+        {
+          "q": "Can you remove negative reviews?",
+          "a": "Not genuine ones. We help you reply well and fix the cause. Fake or abusive reviews can be reported."
+        },
+        {
+          "q": "Do aggregator listings matter?",
+          "a": "Yes. Many Mumbai customers check them, and consistent details help Google trust your business."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Mumbai",
+      "level": 2,
+      "eyebrow": "More in Mumbai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Mumbai.",
+        "SEO & local search in other cities: Kolkata · Bengaluru · Delhi NCR · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/google-ads",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/social-media-marketing",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/website-development",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/ai-automation",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Mumbai",
+          "href": "/locations/mumbai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/seo-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/seo-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/seo-company-delhi"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/seo"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/seo"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/seo"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need separate pages for East and West?",
+      "a": "Only if you serve both and have something specific to say about each. Otherwise one strong page is better."
+    },
+    {
+      "q": "How quickly can we rank in Google Maps?",
+      "a": "With a complete profile and steady reviews, often within a few weeks to a couple of months."
+    },
+    {
+      "q": "Can you remove negative reviews?",
+      "a": "Not genuine ones. We help you reply well and fix the cause. Fake or abusive reviews can be reported."
+    },
+    {
+      "q": "Do aggregator listings matter?",
+      "a": "Yes. Many Mumbai customers check them, and consistent details help Google trust your business."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/mumbai",
+    "/services/seo",
+    "/locations/mumbai/google-ads",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/mumbai/website-development",
+    "/locations/mumbai/ai-automation",
+    "/seo-company-kolkata",
+    "/seo-company-bangalore",
+    "/seo-company-delhi",
+    "/locations/hyderabad/seo",
+    "/locations/pune/seo",
+    "/locations/chennai/seo"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai__seo.html"
+}

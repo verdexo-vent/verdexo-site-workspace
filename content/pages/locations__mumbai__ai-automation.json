@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai/ai-automation",
+  "path": "/locations/mumbai/ai-automation",
+  "slug": "locations__mumbai__ai-automation",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "AI Receptionist & WhatsApp Automation for Mumbai | Verdexo",
+  "metaDescription": "AI receptionists and WhatsApp automation for Mumbai businesses: instant replies in English, Hindi, Marathi and Gujarati, bookings and reminders.",
+  "canonical": "https://verdexoventures.com/locations/mumbai/ai-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Receptionist & WhatsApp Automation for Mumbai | Verdexo",
+  "ogDescription": "AI receptionists and WhatsApp automation for Mumbai businesses: instant replies in English, Hindi, Marathi and Gujarati, bookings and reminders.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai/ai-automation",
+          "name": "AI Receptionist & WhatsApp Automation for Mumbai | Verdexo",
+          "description": "AI receptionists and WhatsApp automation for Mumbai businesses: instant replies in English, Hindi, Marathi and Gujarati, bookings and reminders.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & WhatsApp automation",
+              "item": "https://verdexoventures.com/locations/mumbai/ai-automation"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#service",
+          "name": "AI receptionist and WhatsApp automation in Mumbai",
+          "serviceType": "AI receptionist and WhatsApp automation",
+          "url": "https://verdexoventures.com/locations/mumbai/ai-automation",
+          "description": "AI receptionists and WhatsApp automation for Mumbai businesses: instant replies in English, Hindi, Marathi and Gujarati, bookings and reminders.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "AI customer support",
+            "url": "https://verdexoventures.com/services/ai-customer-support"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/ai-automation#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can it reply in Marathi and Gujarati?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It replies in the language each customer uses: English, Hindi, Marathi or Gujarati."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it work after business hours?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, 24 hours a day. Anything that needs a person is queued for your team the next morning."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it book site visits for real estate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It offers available slots, books them and sends reminders and directions before the visit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will it replace our front desk?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. It takes the routine questions off their hands so they can focus on customers who are in front of them."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai",
+      "href": "/locations/mumbai"
+    },
+    {
+      "label": "AI & WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "AI receptionist and WhatsApp automation in Mumbai",
+      "level": 1,
+      "eyebrow": "Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "A fast city expects fast replies",
+      "level": 2,
+      "eyebrow": "AI receptionist and WhatsApp automation in Mumbai",
+      "paragraphs": [
+        "Mumbai customers don’t wait. If a salon, clinic or developer doesn’t reply quickly, they message the next one, often within minutes. A large share of enquiries also arrive after hours, when nobody’s at the desk.",
+        "An AI receptionist answers every message instantly with the details people want: price, timings, availability and location, including the nearest station. Then it books a slot or takes their details.",
+        "For real estate, where buyers enquire with several projects at once, an instant reply with the brochure and a site-visit slot can be the difference between a visit and a lost lead.",
+        "The full service, wherever you are: AI customer support."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "AI customer support",
+          "href": "/services/ai-customer-support"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Mumbai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Instant replies, any hour",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Every message answered in seconds, including late at night."
+        },
+        {
+          "title": "Four languages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "English, Hindi, Marathi and Gujarati, matched to the customer."
+        },
+        {
+          "title": "Bookings and site visits",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Slots booked straight into your calendar or CRM."
+        },
+        {
+          "title": "Location help",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Directions and nearest station sent automatically."
+        },
+        {
+          "title": "Reminders",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Confirmations and reminders that cut no-shows."
+        },
+        {
+          "title": "Smooth hand-off",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Complex questions passed to your team with the full chat."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "For a residential project in Thane",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Buyers who click on ads message on WhatsApp asking about prices, carpet areas and possession dates. The AI replies at once with the brochure and price range in English, Hindi or Marathi, asks about budget and preferred configuration, and offers weekend site-visit slots. The sales team gets a list of booked visits with notes, and no-shows get a polite rebooking message.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can it reply in Marathi and Gujarati?",
+          "a": "Yes. It replies in the language each customer uses: English, Hindi, Marathi or Gujarati."
+        },
+        {
+          "q": "Does it work after business hours?",
+          "a": "Yes, 24 hours a day. Anything that needs a person is queued for your team the next morning."
+        },
+        {
+          "q": "Can it book site visits for real estate?",
+          "a": "Yes. It offers available slots, books them and sends reminders and directions before the visit."
+        },
+        {
+          "q": "Will it replace our front desk?",
+          "a": "No. It takes the routine questions off their hands so they can focus on customers who are in front of them."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Mumbai",
+      "level": 2,
+      "eyebrow": "More in Mumbai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Mumbai.",
+        "AI & WhatsApp automation in other cities: Kolkata · Bengaluru · Delhi NCR · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/google-ads",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/seo",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/social-media-marketing",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/website-development",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Mumbai",
+          "href": "/locations/mumbai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it reply in Marathi and Gujarati?",
+      "a": "Yes. It replies in the language each customer uses: English, Hindi, Marathi or Gujarati."
+    },
+    {
+      "q": "Does it work after business hours?",
+      "a": "Yes, 24 hours a day. Anything that needs a person is queued for your team the next morning."
+    },
+    {
+      "q": "Can it book site visits for real estate?",
+      "a": "Yes. It offers available slots, books them and sends reminders and directions before the visit."
+    },
+    {
+      "q": "Will it replace our front desk?",
+      "a": "No. It takes the routine questions off their hands so they can focus on customers who are in front of them."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/mumbai",
+    "/services/ai-customer-support",
+    "/locations/mumbai/google-ads",
+    "/locations/mumbai/seo",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/mumbai/website-development",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai__ai-automation.html"
+}

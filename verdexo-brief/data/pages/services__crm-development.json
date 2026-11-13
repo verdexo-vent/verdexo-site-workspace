@@ -1,0 +1,437 @@
+{
+  "url": "https://verdexoventures.com/services/crm-development",
+  "path": "/services/crm-development",
+  "slug": "services__crm-development",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "Custom CRM Development | Verdexo",
+  "metaDescription": "A custom CRM built around your sales process: your stages, fields and reports, connected to WhatsApp, website forms and ads.",
+  "canonical": "https://verdexoventures.com/services/crm-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Custom CRM Development | Verdexo",
+  "ogDescription": "A custom CRM built around your sales process: your stages, fields and reports, connected to WhatsApp, website forms and ads.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/crm-development#service",
+          "name": "CRM creation",
+          "description": "A custom CRM built around your sales process: your stages, fields and reports, connected to WhatsApp, website forms and ads.",
+          "url": "https://verdexoventures.com/services/crm-development",
+          "serviceType": "CRM creation",
+          "category": "Software",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "CRM creation",
+              "item": "https://verdexoventures.com/services/crm-development"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why build a CRM instead of buying one?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If existing tools don’t fit your process, a custom CRM can be simpler for your team and include exactly what you need. If an existing tool fits, we’ll tell you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you move my existing data?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can import contacts and deals from spreadsheets or your current CRM."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Who owns the CRM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We’ll agree ownership and hosting clearly before we start, so there are no surprises."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it grow with us?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build it so new stages, fields and features can be added later."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "CRM creation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "A CRM that fits the way you sell.",
+      "level": 1,
+      "eyebrow": "Software",
+      "id": "hero",
+      "paragraphs": [
+        "We build custom CRMs around your sales process, with the stages, fields and reports you actually need, connected to the tools you already use."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Off-the-shelf CRMs often fit nobody perfectly.",
+      "level": 2,
+      "eyebrow": "CRM creation",
+      "paragraphs": [
+        "Spreadsheets get messy as you grow, and big CRM products come with features you don’t need and gaps where you do. Teams end up working around the tool instead of with it.",
+        "We build a CRM around how your business really works: your stages, your data and your reports. It connects to WhatsApp, your website and your ads, so leads arrive on their own.",
+        "We’re based in Kolkata, near Esplanade, and work with businesses across India and Australia. See where we work."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Built around your process",
+            "Custom stages, fields and reports",
+            "WhatsApp, forms and ads connected",
+            "User roles and permissions"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "WhatsApp, your website and your ads",
+          "href": "/services/whatsapp-automation"
+        },
+        {
+          "text": "See where we work",
+          "href": "/locations"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Process mapping",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We map how leads and customers move through your business."
+        },
+        {
+          "title": "Custom pipeline",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Stages, fields and views designed for your team."
+        },
+        {
+          "title": "Integrations",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "WhatsApp, website forms, ads and email connected."
+        },
+        {
+          "title": "Automation",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Assignments, reminders and follow-ups built in."
+        },
+        {
+          "title": "Reports",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Dashboards that show what matters to you."
+        },
+        {
+          "title": "Access control",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Roles and permissions so people see what they need."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn your sales process and what’s not working today."
+        },
+        {
+          "title": "Design",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "Screens and workflows planned and shared with you."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We develop, connect your tools and test with real data."
+        },
+        {
+          "title": "Launch",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We move your data over, train your team and support the rollout."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Why build a CRM instead of buying one?",
+          "a": "If existing tools don’t fit your process, a custom CRM can be simpler for your team and include exactly what you need. If an existing tool fits, we’ll tell you."
+        },
+        {
+          "q": "Can you move my existing data?",
+          "a": "Yes. We can import contacts and deals from spreadsheets or your current CRM."
+        },
+        {
+          "q": "Who owns the CRM?",
+          "a": "We’ll agree ownership and hosting clearly before we start, so there are no surprises."
+        },
+        {
+          "q": "Can it grow with us?",
+          "a": "Yes. We build it so new stages, fields and features can be added later."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More software services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#software"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        },
+        {
+          "title": "Custom software",
+          "titleTag": "h3",
+          "link": "/services/custom-software",
+          "linkLabel": "Explore service",
+          "text": "Web apps, dashboards and internal tools built for how you work.",
+          "items": [
+            "Web apps and portals",
+            "Dashboards and reporting"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why build a CRM instead of buying one?",
+      "a": "If existing tools don’t fit your process, a custom CRM can be simpler for your team and include exactly what you need. If an existing tool fits, we’ll tell you."
+    },
+    {
+      "q": "Can you move my existing data?",
+      "a": "Yes. We can import contacts and deals from spreadsheets or your current CRM."
+    },
+    {
+      "q": "Who owns the CRM?",
+      "a": "We’ll agree ownership and hosting clearly before we start, so there are no surprises."
+    },
+    {
+      "q": "Can it grow with us?",
+      "a": "Yes. We build it so new stages, fields and features can be added later."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/services/whatsapp-automation",
+    "/locations",
+    "/services/crm-automation",
+    "/about",
+    "/#verdexo-results",
+    "/services#software",
+    "/services/custom-software"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__crm-development.html"
+}

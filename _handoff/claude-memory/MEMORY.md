@@ -1,0 +1,7 @@
+- [User & company](user-company-verdexo.md) — Verdexo Ventures Pvt Ltd (voice says "Vodexo"); wants short plain answers
+- [References are inspiration](references-are-inspiration.md) — borrow patterns from design refs, never copy colours/styles 1:1
+- [Verdexo website](verdexo-website-v2.md) — v2 and verdexo-site both trashed; restart from scratch with the old reference site
+- [Verdexo design taste](design-taste-verdexo.md) — clean, few cards, neutral palette + violet CTA only, conversion-first, fast
+- [kree8 skill](kree8-studio-skill.md) — measured kree8.studio design-language skill at ~/.claude/skills/kree8-studio
+- [No reusing rejected ideas](no-reusing-rejected-ideas.md) — "from scratch" means none of my earlier Verdexo motifs (painting, inbox, ring, logo tile, grey pills, fan, flow)
+- [Verdexo agency site](verdexo-agency-site.md) — v2 (3D logo hero, Apptics-level finish) in verdexo-fresh; v1 in concepts/v1; D kept for later

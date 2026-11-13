@@ -1,0 +1,499 @@
+{
+  "url": "https://verdexoventures.com/ai-automation-agency-delhi",
+  "path": "/ai-automation-agency-delhi",
+  "slug": "ai-automation-agency-delhi",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "AI Automation Agency in Delhi | WhatsApp Bots | Verdexo",
+  "metaDescription": "Verdexo is an AI automation agency in Delhi NCR clients work with remotely: WhatsApp automation in Delhi with Hinglish replies, lead scoring and bookings.",
+  "canonical": "https://verdexoventures.com/ai-automation-agency-delhi",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Automation Agency in Delhi | WhatsApp Bots | Verdexo",
+  "ogDescription": "Verdexo is an AI automation agency in Delhi NCR clients work with remotely: WhatsApp automation in Delhi with Hinglish replies, lead scoring and bookings.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/ai-automation-agency-delhi#webpage",
+          "url": "https://verdexoventures.com/ai-automation-agency-delhi",
+          "name": "AI Automation Agency in Delhi | WhatsApp Bots | Verdexo",
+          "description": "Verdexo is an AI automation agency in Delhi NCR clients work with remotely: WhatsApp automation in Delhi with Hinglish replies, lead scoring and bookings.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/ai-automation-agency-delhi#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/ai-automation-agency-delhi#breadcrumb"
+          },
+          "keywords": "AI automation agency in Delhi, WhatsApp automation in Delhi, AI chatbot company in Delhi, AI receptionist in Delhi NCR, AI automation company in Gurgaon"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Delhi NCR",
+              "item": "https://verdexoventures.com/digital-marketing-agency-delhi"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & WhatsApp automation",
+              "item": "https://verdexoventures.com/ai-automation-agency-delhi"
+            }
+          ],
+          "@id": "https://verdexoventures.com/ai-automation-agency-delhi#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/ai-automation-agency-delhi#service",
+          "name": "AI receptionist and WhatsApp automation in Delhi NCR",
+          "serviceType": "AI receptionist and WhatsApp automation",
+          "url": "https://verdexoventures.com/ai-automation-agency-delhi",
+          "description": "Verdexo is an AI automation agency in Delhi NCR clients work with remotely: WhatsApp automation in Delhi with Hinglish replies, lead scoring and bookings.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "National Capital Region (Delhi NCR)"
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "AI customer support",
+            "url": "https://verdexoventures.com/services/ai-customer-support"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/ai-automation-agency-delhi#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can it reply in Hinglish?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It understands and replies in Hindi, Hinglish and English, and Punjabi where needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How does it decide who’s serious?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "As your AI automation agency in Delhi, we agree a few simple questions with you, like budget, timeline or exam date, and it sorts leads by the answers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will it annoy customers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Not if it’s done well. Replies are short, helpful and honest about being automated, and people can ask for a person at any time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it handle multiple branches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It can route enquiries to the right branch based on location or the customer’s choice, whether the branch is in Delhi, Noida or Gurugram."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What should I ask an AI chatbot company in Delhi before hiring?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ask to test the bot in Hinglish, see what happens when it doesn’t know an answer, and check who reviews conversations after launch. A good AI chatbot company in Delhi will let you try all three."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work as an AI automation company in Gurgaon for real estate?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For Gurugram projects the bot shares brochures and price ranges, asks about budget and configuration, and books site visits, with every lead logged for the sales team."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is the AI receptionist in Delhi NCR set up remotely?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We’re based in Kolkata and set it up online. You test it on your own phone before it goes live to customers."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Delhi NCR",
+      "href": "/digital-marketing-agency-delhi"
+    },
+    {
+      "label": "AI & WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "AI automation agency in Delhi",
+      "level": 1,
+      "eyebrow": "Delhi NCR",
+      "id": "hero",
+      "paragraphs": [
+        "We’re an AI automation agency in Delhi NCR businesses work with remotely. Handle high enquiry volumes without hiring more people: instant replies in Hindi, Hinglish, English or Punjabi, with the serious leads sorted to the top."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Why WhatsApp automation in Delhi saves your team hours",
+      "level": 2,
+      "eyebrow": "AI receptionist and WhatsApp automation in Delhi NCR",
+      "paragraphs": [
+        "NCR ads can bring dozens of enquiries a day, and many are casual. Teams end up spending hours replying to people who were never going to buy, while serious leads wait. WhatsApp automation in Delhi fixes that first.",
+        "An AI receptionist in Delhi NCR answers everyone straight away, in Hindi, Hinglish, English or Punjabi, asks a few qualifying questions and sorts leads by how ready they are. Your team calls the hot ones first.",
+        "During peak seasons, like admissions, Diwali or the wedding months, message volumes can jump several times over. Automation keeps replies instant without adding staff, which is what you should expect from any AI chatbot company in Delhi.",
+        "The full service, wherever you are: AI customer support."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "AI customer support",
+          "href": "/services/ai-customer-support"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Delhi NCR",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Hindi and Hinglish replies",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Natural replies in the way each customer writes."
+        },
+        {
+          "title": "Lead scoring",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "A few questions that sort serious buyers from browsers, set up by an AI automation agency in Delhi that agrees them with you."
+        },
+        {
+          "title": "Callback booking",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Serious leads get a slot for a call from your team."
+        },
+        {
+          "title": "Peak-season handling",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Instant replies when volumes spike during admissions or festivals: WhatsApp automation in Delhi at its busiest."
+        },
+        {
+          "title": "Reminders",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Appointment, demo and payment reminders sent automatically."
+        },
+        {
+          "title": "Team dashboard",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "All conversations and lead stages in one place, the way an AI automation company in Gurgaon or Delhi should report them."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "An AI receptionist in Delhi NCR for a Laxmi Nagar coaching institute",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "During admissions, hundreds of students message about fees, batch timings and demo classes. The AI replies in Hinglish with the fee structure and next batch dates, asks which exam and attempt, and books a free demo class. Counsellors get a list of students who booked demos, with their answers, instead of a phone full of unread messages. That’s the kind of set-up an AI automation agency in Delhi should build first.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can it reply in Hinglish?",
+          "a": "Yes. It understands and replies in Hindi, Hinglish and English, and Punjabi where needed."
+        },
+        {
+          "q": "How does it decide who’s serious?",
+          "a": "As your AI automation agency in Delhi, we agree a few simple questions with you, like budget, timeline or exam date, and it sorts leads by the answers."
+        },
+        {
+          "q": "Will it annoy customers?",
+          "a": "Not if it’s done well. Replies are short, helpful and honest about being automated, and people can ask for a person at any time."
+        },
+        {
+          "q": "Can it handle multiple branches?",
+          "a": "Yes. It can route enquiries to the right branch based on location or the customer’s choice, whether the branch is in Delhi, Noida or Gurugram."
+        },
+        {
+          "q": "What should I ask an AI chatbot company in Delhi before hiring?",
+          "a": "Ask to test the bot in Hinglish, see what happens when it doesn’t know an answer, and check who reviews conversations after launch. A good AI chatbot company in Delhi will let you try all three."
+        },
+        {
+          "q": "Do you work as an AI automation company in Gurgaon for real estate?",
+          "a": "Yes. For Gurugram projects the bot shares brochures and price ranges, asks about budget and configuration, and books site visits, with every lead logged for the sales team."
+        },
+        {
+          "q": "Is the AI receptionist in Delhi NCR set up remotely?",
+          "a": "Yes. We’re based in Kolkata and set it up online. You test it on your own phone before it goes live to customers."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Delhi NCR",
+      "level": 2,
+      "eyebrow": "More in Delhi NCR",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Delhi NCR.",
+        "AI & WhatsApp automation in other cities: Kolkata · Bengaluru · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "City-by-city ads for Delhi, Gurugram and Noida, with tight cost control."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Rank city by city across NCR, including searches typed in Hinglish."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Hinglish reels and wedding-season content that turn followers into enquiries."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Trust-building sites with branch pages, Hindi where it helps and enquiry buttons everywhere."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Delhi NCR",
+          "href": "/digital-marketing-agency-delhi"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it reply in Hinglish?",
+      "a": "Yes. It understands and replies in Hindi, Hinglish and English, and Punjabi where needed."
+    },
+    {
+      "q": "How does it decide who’s serious?",
+      "a": "As your AI automation agency in Delhi, we agree a few simple questions with you, like budget, timeline or exam date, and it sorts leads by the answers."
+    },
+    {
+      "q": "Will it annoy customers?",
+      "a": "Not if it’s done well. Replies are short, helpful and honest about being automated, and people can ask for a person at any time."
+    },
+    {
+      "q": "Can it handle multiple branches?",
+      "a": "Yes. It can route enquiries to the right branch based on location or the customer’s choice, whether the branch is in Delhi, Noida or Gurugram."
+    },
+    {
+      "q": "What should I ask an AI chatbot company in Delhi before hiring?",
+      "a": "Ask to test the bot in Hinglish, see what happens when it doesn’t know an answer, and check who reviews conversations after launch. A good AI chatbot company in Delhi will let you try all three."
+    },
+    {
+      "q": "Do you work as an AI automation company in Gurgaon for real estate?",
+      "a": "Yes. For Gurugram projects the bot shares brochures and price ranges, asks about budget and configuration, and books site visits, with every lead logged for the sales team."
+    },
+    {
+      "q": "Is the AI receptionist in Delhi NCR set up remotely?",
+      "a": "Yes. We’re based in Kolkata and set it up online. You test it on your own phone before it goes live to customers."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-delhi",
+    "/services/ai-customer-support",
+    "/google-ads-agency-delhi",
+    "/seo-company-delhi",
+    "/social-media-marketing-agency-delhi",
+    "/website-development-company-delhi",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/ai-automation-agency-delhi.html"
+}

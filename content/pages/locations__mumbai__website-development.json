@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai/website-development",
+  "path": "/locations/mumbai/website-development",
+  "slug": "locations__mumbai__website-development",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Website Development for Mumbai Businesses | Verdexo",
+  "metaDescription": "Websites for Mumbai businesses: built for crowded mobile networks, branch pages, catalogues for traders and WhatsApp enquiries.",
+  "canonical": "https://verdexoventures.com/locations/mumbai/website-development",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development for Mumbai Businesses | Verdexo",
+  "ogDescription": "Websites for Mumbai businesses: built for crowded mobile networks, branch pages, catalogues for traders and WhatsApp enquiries.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/website-development#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai/website-development",
+          "name": "Website Development for Mumbai Businesses | Verdexo",
+          "description": "Websites for Mumbai businesses: built for crowded mobile networks, branch pages, catalogues for traders and WhatsApp enquiries.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/mumbai/website-development#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai/website-development#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/locations/mumbai/website-development"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai/website-development#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai/website-development#service",
+          "name": "Website development in Mumbai",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/locations/mumbai/website-development",
+          "description": "Websites for Mumbai businesses: built for crowded mobile networks, branch pages, catalogues for traders and WhatsApp enquiries.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/website-development#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can you build a product catalogue without online payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Many traders prefer enquiry-based catalogues with WhatsApp, and add payments later if needed."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will the site work on slow connections?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We test on slow mobile networks and keep pages light so they load quickly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can we have Gujarati or Marathi pages?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, written properly by people, with an easy switch between languages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you handle hosting?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can set up and look after hosting, or work with what you already have."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai",
+      "href": "/locations/mumbai"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development in Mumbai",
+      "level": 1,
+      "eyebrow": "Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Built for a phone on a busy network",
+      "level": 2,
+      "eyebrow": "Website development in Mumbai",
+      "paragraphs": [
+        "Many Mumbai visitors open your site on a phone, on the move, on a network that drops in and out. Heavy pages with big images and videos often never finish loading. We keep pages light and make the important parts appear first.",
+        "Businesses with several branches need a page for each, with the right address, timings and the nearest station. It helps customers and Google alike.",
+        "For traders and wholesalers, a clear online catalogue with enquiry buttons can replace a lot of phone calls and photos sent one by one on WhatsApp.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Mumbai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Light, fast pages",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Built to load quickly even on weak mobile signal."
+        },
+        {
+          "title": "Branch pages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "One page per branch, with address, timings and nearest station."
+        },
+        {
+          "title": "Catalogues for traders",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Products organised clearly, with an enquiry button on each."
+        },
+        {
+          "title": "WhatsApp-first enquiries",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Chat buttons that open with the product or service already mentioned."
+        },
+        {
+          "title": "Marathi, Hindi or Gujarati",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Extra language versions where your customers need them."
+        },
+        {
+          "title": "Tracking set up",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "See which pages bring calls, chats and forms."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A site for a jewellery wholesaler near Zaveri Bazaar",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A catalogue by category and weight range, with clear photos and a WhatsApp enquiry button on each design that sends the design code automatically. A page for retailers outside Mumbai explaining ordering and delivery. Pages in Gujarati and Hindi for long-time trade customers. Everything built to load fast for buyers checking designs on their phones.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can you build a product catalogue without online payments?",
+          "a": "Yes. Many traders prefer enquiry-based catalogues with WhatsApp, and add payments later if needed."
+        },
+        {
+          "q": "Will the site work on slow connections?",
+          "a": "Yes. We test on slow mobile networks and keep pages light so they load quickly."
+        },
+        {
+          "q": "Can we have Gujarati or Marathi pages?",
+          "a": "Yes, written properly by people, with an easy switch between languages."
+        },
+        {
+          "q": "Do you handle hosting?",
+          "a": "We can set up and look after hosting, or work with what you already have."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Mumbai",
+      "level": 2,
+      "eyebrow": "More in Mumbai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Mumbai.",
+        "Websites in other cities: Kolkata · Bengaluru · Delhi NCR · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/google-ads",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/seo",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/social-media-marketing",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/ai-automation",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Mumbai",
+          "href": "/locations/mumbai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/website-development-company-delhi"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can you build a product catalogue without online payments?",
+      "a": "Yes. Many traders prefer enquiry-based catalogues with WhatsApp, and add payments later if needed."
+    },
+    {
+      "q": "Will the site work on slow connections?",
+      "a": "Yes. We test on slow mobile networks and keep pages light so they load quickly."
+    },
+    {
+      "q": "Can we have Gujarati or Marathi pages?",
+      "a": "Yes, written properly by people, with an easy switch between languages."
+    },
+    {
+      "q": "Do you handle hosting?",
+      "a": "We can set up and look after hosting, or work with what you already have."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/mumbai",
+    "/services/website-development",
+    "/locations/mumbai/google-ads",
+    "/locations/mumbai/seo",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/mumbai/ai-automation",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/website-development-company-delhi",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai__website-development.html"
+}

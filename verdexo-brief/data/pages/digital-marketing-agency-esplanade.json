@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-esplanade",
+  "path": "/digital-marketing-agency-esplanade",
+  "slug": "digital-marketing-agency-esplanade",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Esplanade, Kolkata | Verdexo",
+  "metaDescription": "Verdexo is a digital marketing agency in Esplanade, Kolkata, helping hotels, eateries and shops win walk-ins through Google Maps and reviews.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-esplanade",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Esplanade, Kolkata | Verdexo",
+  "ogDescription": "Verdexo is a digital marketing agency in Esplanade, Kolkata, helping hotels, eateries and shops win walk-ins through Google Maps and reviews.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-esplanade",
+          "name": "Digital Marketing Agency in Esplanade, Kolkata | Verdexo",
+          "description": "Verdexo is a digital marketing agency in Esplanade, Kolkata, helping hotels, eateries and shops win walk-ins through Google Maps and reviews.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Esplanade, digital marketing company in Esplanade, digital marketing services in Esplanade, SEO services in Esplanade, social media marketing in Esplanade"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Esplanade",
+              "item": "https://verdexoventures.com/digital-marketing-agency-esplanade"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#service",
+          "name": "Digital marketing in Esplanade",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-esplanade",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Esplanade, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-esplanade#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is your office really in Esplanade?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We’re at 7, Grant Ln, Bow Barracks, by Esplanade. Call or WhatsApp before you come so the right person is there."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a small hotel get direct bookings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Some, yes. A good Business Profile, a simple booking page and quick replies win guests who prefer to deal with you directly."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do SEO services in Esplanade work for shops with tourists?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Visitors rely on Google Maps more than locals, so a complete, well-reviewed profile matters even more."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does social media marketing in Esplanade look like?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Short, honest videos of your place and offers, posted regularly, with a WhatsApp link for questions."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Esplanade"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Esplanade",
+      "level": 1,
+      "eyebrow": "Kolkata · Central",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency in Esplanade itself, on Grant Lane in Bow Barracks. We help the hotels, eateries, electronics shops and travel businesses around Dharmatala reach the crowds passing through."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing at Kolkata’s busiest crossing",
+      "level": 2,
+      "eyebrow": "Esplanade",
+      "paragraphs": [
+        "Esplanade, or Dharmatala, is where much of Kolkata changes buses, trams and metro lines. Thousands of people pass through every day, many from outside the city: shoppers, students, patients and travellers. For a digital marketing agency in Esplanade, that passing crowd is the opportunity.",
+        "A lot of them are searching on their phones as they walk: \"budget hotel near Esplanade\", \"mobile repair Dharmatala\", \"restaurant near New Market\". Businesses that show up in those searches, with clear directions and a call button, get the visit. A digital marketing company in Esplanade should treat Google Maps as the main storefront.",
+        "Visitors also compare reviews quickly, often while standing outside. Recent photos, honest prices and quick replies on WhatsApp decide who gets the customer. Our SEO services in Esplanade focus on exactly those moments."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Our office is on Grant Lane in Bow Barracks, right by Esplanade. You’re welcome to drop in.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Esplanade are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Hotels and guesthouses",
+          "titleTag": "h3",
+          "text": "Budget and mid-range stays that want direct bookings instead of only paying aggregators."
+        },
+        {
+          "title": "Restaurants and eateries",
+          "titleTag": "h3",
+          "text": "Places near Dharmatala and New Market competing for walk-in diners."
+        },
+        {
+          "title": "Electronics and mobile shops",
+          "titleTag": "h3",
+          "text": "Sellers and repair shops whose customers search with a specific model in mind."
+        },
+        {
+          "title": "Travel agents and tour operators",
+          "titleTag": "h3",
+          "text": "Businesses serving visitors who arrive by bus and train."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in Esplanade",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Map rankings for ’near me’",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Complete profiles and fresh photos, the heart of our SEO services in Esplanade."
+        },
+        {
+          "title": "Directions-first ads",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Search ads with location extensions so people can walk straight in."
+        },
+        {
+          "title": "Direct booking pages",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Simple pages for hotels that take bookings or enquiries without commission."
+        },
+        {
+          "title": "Quick reels of the place",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Social media marketing in Esplanade that shows the room, the dish or the shop as it is."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a guesthouse near Esplanade",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A complete Business Profile with room photos, prices and the nearest metro exit. A one-page site with a WhatsApp booking button and clear house rules. Google ads for \"hotel near Esplanade\" aimed at people searching the same day. Replies to every review, good or bad. These digital marketing services in Esplanade aim to shift some bookings from aggregators to direct ones. As a digital marketing company in Esplanade, we’d review bookings every week and adjust.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Esplanade",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Esplanade",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Is your office really in Esplanade?",
+          "a": "Yes. We’re at 7, Grant Ln, Bow Barracks, by Esplanade. Call or WhatsApp before you come so the right person is there."
+        },
+        {
+          "q": "Can a small hotel get direct bookings?",
+          "a": "Some, yes. A good Business Profile, a simple booking page and quick replies win guests who prefer to deal with you directly."
+        },
+        {
+          "q": "Do SEO services in Esplanade work for shops with tourists?",
+          "a": "Yes. Visitors rely on Google Maps more than locals, so a complete, well-reviewed profile matters even more."
+        },
+        {
+          "q": "What does social media marketing in Esplanade look like?",
+          "a": "Short, honest videos of your place and offers, posted regularly, with a WhatsApp link for questions."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Park Street",
+            "href": "/digital-marketing-agency-park-street"
+          },
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is your office really in Esplanade?",
+      "a": "Yes. We’re at 7, Grant Ln, Bow Barracks, by Esplanade. Call or WhatsApp before you come so the right person is there."
+    },
+    {
+      "q": "Can a small hotel get direct bookings?",
+      "a": "Some, yes. A good Business Profile, a simple booking page and quick replies win guests who prefer to deal with you directly."
+    },
+    {
+      "q": "Do SEO services in Esplanade work for shops with tourists?",
+      "a": "Yes. Visitors rely on Google Maps more than locals, so a complete, well-reviewed profile matters even more."
+    },
+    {
+      "q": "What does social media marketing in Esplanade look like?",
+      "a": "Short, honest videos of your place and offers, posted regularly, with a WhatsApp link for questions."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-park-street",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-esplanade.html"
+}

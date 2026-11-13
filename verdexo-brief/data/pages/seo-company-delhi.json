@@ -1,0 +1,499 @@
+{
+  "url": "https://verdexoventures.com/seo-company-delhi",
+  "path": "/seo-company-delhi",
+  "slug": "seo-company-delhi",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "SEO Company in Delhi | Local SEO, Gurgaon & Noida | Verdexo",
+  "metaDescription": "Verdexo is an SEO company in Delhi NCR clients work with remotely: SEO services in Delhi, Gurugram and Noida, with Maps, Hinglish keywords and AI search.",
+  "canonical": "https://verdexoventures.com/seo-company-delhi",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "SEO Company in Delhi | Local SEO, Gurgaon & Noida | Verdexo",
+  "ogDescription": "Verdexo is an SEO company in Delhi NCR clients work with remotely: SEO services in Delhi, Gurugram and Noida, with Maps, Hinglish keywords and AI search.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/seo-company-delhi#webpage",
+          "url": "https://verdexoventures.com/seo-company-delhi",
+          "name": "SEO Company in Delhi | Local SEO, Gurgaon & Noida | Verdexo",
+          "description": "Verdexo is an SEO company in Delhi NCR clients work with remotely: SEO services in Delhi, Gurugram and Noida, with Maps, Hinglish keywords and AI search.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/seo-company-delhi#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/seo-company-delhi#breadcrumb"
+          },
+          "keywords": "SEO company in Delhi, SEO agency in Delhi, SEO services in Delhi, local SEO in Delhi NCR, SEO company in Gurgaon"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Delhi NCR",
+              "item": "https://verdexoventures.com/digital-marketing-agency-delhi"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "SEO & local search",
+              "item": "https://verdexoventures.com/seo-company-delhi"
+            }
+          ],
+          "@id": "https://verdexoventures.com/seo-company-delhi#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/seo-company-delhi#service",
+          "name": "SEO and local search in Delhi NCR",
+          "serviceType": "SEO and local search",
+          "url": "https://verdexoventures.com/seo-company-delhi",
+          "description": "Verdexo is an SEO company in Delhi NCR clients work with remotely: SEO services in Delhi, Gurugram and Noida, with Maps, Hinglish keywords and AI search.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "National Capital Region (Delhi NCR)"
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Search engine optimisation (SEO)",
+            "url": "https://verdexoventures.com/services/seo"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/seo-company-delhi#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "We have branches in Delhi and Gurugram. Do we need separate profiles?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, one verified Business Profile per real location, each with its own reviews and posts. Any SEO company in Gurgaon or Delhi should insist on it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Google understand Hinglish searches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. As an SEO company in Delhi, we check how your customers search and use those words naturally in your profile and pages."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you get us into the top three on Google Maps?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We can’t promise positions, but a complete profile, steady reviews and consistent listings usually move businesses up within a few months."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is SEO worth it with such strong competition?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, if it’s focused. Ranking for specific services in specific areas is realistic and brings steady, free enquiries, which is why SEO services in Delhi pay off over time."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does an SEO agency in Delhi need from us to start?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Access to your Business Profile and website, a list of services and areas you cover, and a few happy customers willing to leave reviews. An SEO agency in Delhi can do the rest."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work as an SEO company in Gurgaon for corporate firms?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For Gurugram consultancies and B2B firms we focus on service pages, case-style content and LinkedIn-friendly landing pages, plus Maps for walk-in offices."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is local SEO in Delhi NCR done remotely?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We’re based in Kolkata, and almost all SEO work happens online anyway: your profile, website, listings and reviews. You get a monthly report on rankings and enquiries."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Delhi NCR",
+      "href": "/digital-marketing-agency-delhi"
+    },
+    {
+      "label": "SEO & local search"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "SEO company in Delhi",
+      "level": 1,
+      "eyebrow": "Delhi NCR",
+      "id": "hero",
+      "paragraphs": [
+        "We’re an SEO company in Delhi NCR businesses work with remotely. We help you rank in the cities and sectors you actually serve, from Google Maps in Gurugram to searches typed in Hinglish across Delhi."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Local SEO in Delhi NCR is really several local searches",
+      "level": 2,
+      "eyebrow": "SEO and local search in Delhi NCR",
+      "paragraphs": [
+        "Google treats Delhi, Gurugram, Noida, Ghaziabad and Faridabad as separate places, and so do your customers. A business can rank well in Noida and be invisible in Gurugram. Our SEO services in Delhi start by deciding which cities and sectors matter most, and build from there.",
+        "A lot of searches here are in Hinglish, or in Hindi typed with English letters: \"best skin doctor in Rohini\", \"sasta sofa Kirti Nagar\". Your profile and pages need to match how people actually type, not just formal keywords. A good SEO agency in Delhi plans for both.",
+        "Directories are also crowded and competitive in NCR. Accurate, matching listings on Justdial, Sulekha, IndiaMART and industry sites still help Google trust your details, which is basic local SEO in Delhi NCR that many businesses skip.",
+        "The full service, wherever you are: Search engine optimisation (SEO)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Search engine optimisation (SEO)",
+          "href": "/services/seo"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Delhi NCR",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "City-by-city Maps work",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Business Profiles and posts tuned for each city or branch, the heart of local SEO in Delhi NCR."
+        },
+        {
+          "title": "Hinglish keyword research",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "The real phrases people type, including Hindi in English letters."
+        },
+        {
+          "title": "Pages for key sectors and colonies",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Useful pages only for the places you really serve, from an SEO company in Delhi that won’t mass-produce them."
+        },
+        {
+          "title": "Directory clean-up",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Matching details on Justdial, Sulekha, IndiaMART and others."
+        },
+        {
+          "title": "Review routine",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "A steady flow of genuine reviews, and replies to each one."
+        },
+        {
+          "title": "AI search (GEO)",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Clear answers and trusted mentions for ChatGPT and Gemini, part of our SEO services in Delhi."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Where an SEO company in Delhi NCR would start for a Noida CA firm",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take a CA firm in Noida. A Business Profile listing each service (GST filing, audits, company registration) with prices where possible. A page per service that answers the questions small business owners ask, written plainly. Reviews from existing clients. Listings on business directories. Then pages for nearby Ghaziabad and Greater Noida, since many clients are spread across the area. A Gurugram firm would need a different plan, which is why an SEO company in Gurgaon looks at that city on its own.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "We have branches in Delhi and Gurugram. Do we need separate profiles?",
+          "a": "Yes, one verified Business Profile per real location, each with its own reviews and posts. Any SEO company in Gurgaon or Delhi should insist on it."
+        },
+        {
+          "q": "Does Google understand Hinglish searches?",
+          "a": "Yes. As an SEO company in Delhi, we check how your customers search and use those words naturally in your profile and pages."
+        },
+        {
+          "q": "Can you get us into the top three on Google Maps?",
+          "a": "We can’t promise positions, but a complete profile, steady reviews and consistent listings usually move businesses up within a few months."
+        },
+        {
+          "q": "Is SEO worth it with such strong competition?",
+          "a": "Yes, if it’s focused. Ranking for specific services in specific areas is realistic and brings steady, free enquiries, which is why SEO services in Delhi pay off over time."
+        },
+        {
+          "q": "What does an SEO agency in Delhi need from us to start?",
+          "a": "Access to your Business Profile and website, a list of services and areas you cover, and a few happy customers willing to leave reviews. An SEO agency in Delhi can do the rest."
+        },
+        {
+          "q": "Do you work as an SEO company in Gurgaon for corporate firms?",
+          "a": "Yes. For Gurugram consultancies and B2B firms we focus on service pages, case-style content and LinkedIn-friendly landing pages, plus Maps for walk-in offices."
+        },
+        {
+          "q": "Is local SEO in Delhi NCR done remotely?",
+          "a": "Yes. We’re based in Kolkata, and almost all SEO work happens online anyway: your profile, website, listings and reviews. You get a monthly report on rankings and enquiries."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Delhi NCR",
+      "level": 2,
+      "eyebrow": "More in Delhi NCR",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Delhi NCR.",
+        "SEO & local search in other cities: Kolkata · Bengaluru · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "City-by-city ads for Delhi, Gurugram and Noida, with tight cost control."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Hinglish reels and wedding-season content that turn followers into enquiries."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Trust-building sites with branch pages, Hindi where it helps and enquiry buttons everywhere."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Instant Hinglish replies that sort serious leads to the top."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Delhi NCR",
+          "href": "/digital-marketing-agency-delhi"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/seo-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/seo-company-bangalore"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/seo"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/seo"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/seo"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/seo"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "We have branches in Delhi and Gurugram. Do we need separate profiles?",
+      "a": "Yes, one verified Business Profile per real location, each with its own reviews and posts. Any SEO company in Gurgaon or Delhi should insist on it."
+    },
+    {
+      "q": "Does Google understand Hinglish searches?",
+      "a": "Yes. As an SEO company in Delhi, we check how your customers search and use those words naturally in your profile and pages."
+    },
+    {
+      "q": "Can you get us into the top three on Google Maps?",
+      "a": "We can’t promise positions, but a complete profile, steady reviews and consistent listings usually move businesses up within a few months."
+    },
+    {
+      "q": "Is SEO worth it with such strong competition?",
+      "a": "Yes, if it’s focused. Ranking for specific services in specific areas is realistic and brings steady, free enquiries, which is why SEO services in Delhi pay off over time."
+    },
+    {
+      "q": "What does an SEO agency in Delhi need from us to start?",
+      "a": "Access to your Business Profile and website, a list of services and areas you cover, and a few happy customers willing to leave reviews. An SEO agency in Delhi can do the rest."
+    },
+    {
+      "q": "Do you work as an SEO company in Gurgaon for corporate firms?",
+      "a": "Yes. For Gurugram consultancies and B2B firms we focus on service pages, case-style content and LinkedIn-friendly landing pages, plus Maps for walk-in offices."
+    },
+    {
+      "q": "Is local SEO in Delhi NCR done remotely?",
+      "a": "Yes. We’re based in Kolkata, and almost all SEO work happens online anyway: your profile, website, listings and reviews. You get a monthly report on rankings and enquiries."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-delhi",
+    "/services/seo",
+    "/google-ads-agency-delhi",
+    "/social-media-marketing-agency-delhi",
+    "/website-development-company-delhi",
+    "/ai-automation-agency-delhi",
+    "/seo-company-kolkata",
+    "/seo-company-bangalore",
+    "/locations/mumbai/seo",
+    "/locations/hyderabad/seo",
+    "/locations/pune/seo",
+    "/locations/chennai/seo"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/seo-company-delhi.html"
+}

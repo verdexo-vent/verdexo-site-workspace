@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/mumbai/google-ads",
+  "path": "/locations/mumbai/google-ads",
+  "slug": "locations__mumbai__google-ads",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Google Ads & Meta Ads Agency for Mumbai | Verdexo",
+  "metaDescription": "Google and Meta ads for Mumbai, Thane and Navi Mumbai: pin-code targeting, commute-time scheduling and reels-first creative.",
+  "canonical": "https://verdexoventures.com/locations/mumbai/google-ads",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Google Ads & Meta Ads Agency for Mumbai | Verdexo",
+  "ogDescription": "Google and Meta ads for Mumbai, Thane and Navi Mumbai: pin-code targeting, commute-time scheduling and reels-first creative.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/google-ads#webpage",
+          "url": "https://verdexoventures.com/locations/mumbai/google-ads",
+          "name": "Google Ads & Meta Ads Agency for Mumbai | Verdexo",
+          "description": "Google and Meta ads for Mumbai, Thane and Navi Mumbai: pin-code targeting, commute-time scheduling and reels-first creative.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/mumbai/google-ads#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/mumbai/google-ads#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Mumbai",
+              "item": "https://verdexoventures.com/locations/mumbai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Google & Meta ads",
+              "item": "https://verdexoventures.com/locations/mumbai/google-ads"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/mumbai/google-ads#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/mumbai/google-ads#service",
+          "name": "Google Ads and Meta ads in Mumbai",
+          "serviceType": "Google Ads and Meta ads",
+          "url": "https://verdexoventures.com/locations/mumbai/google-ads",
+          "description": "Google and Meta ads for Mumbai, Thane and Navi Mumbai: pin-code targeting, commute-time scheduling and reels-first creative.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Mumbai",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Performance marketing (PPC)",
+            "url": "https://verdexoventures.com/services/performance-marketing"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/mumbai/google-ads#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How big should our target area be?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually small, a few kilometres or a handful of pin codes around each branch. We widen it only if results support it."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are Mumbai clicks expensive?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In many categories, yes. That’s why tight targeting and good tracking matter so much here."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we advertise during Ganeshotsav?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It depends on your business. Some do very well, others see attention drop. We look at your past numbers and decide together."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you manage ads for multiple branches?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with separate budgets and reports per branch, so each one is judged on its own results."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Mumbai",
+      "href": "/locations/mumbai"
+    },
+    {
+      "label": "Google & Meta ads"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Google Ads and Meta ads in Mumbai",
+      "level": 1,
+      "eyebrow": "Mumbai",
+      "id": "hero",
+      "paragraphs": [
+        "Ads targeted to the few stations and pin codes your customers really come from, timed for when Mumbai is actually scrolling."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Mumbai customers won’t travel far",
+      "level": 2,
+      "eyebrow": "Google Ads and Meta ads in Mumbai",
+      "paragraphs": [
+        "A customer in Borivali is very unlikely to visit a salon in Colaba, however good the ad. Targeting the whole city wastes most of the budget, so we set tight areas around your branches, often by pin code or a short radius.",
+        "Timing matters as much as place. Commute hours on trains and in cabs are prime scrolling time for Meta ads, while Google searches for services peak at lunch and in the evening. We schedule each accordingly.",
+        "Reels-style vertical videos usually beat static images here, as long as they make the point in the first second and work without sound.",
+        "The full service, wherever you are: Performance marketing (PPC)."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Performance marketing (PPC)",
+          "href": "/services/performance-marketing"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Mumbai",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Pin-code targeting",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Campaigns around the stations and pin codes near each branch."
+        },
+        {
+          "title": "Commute-time scheduling",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Meta ads timed for train and cab hours, search for when people decide."
+        },
+        {
+          "title": "Vertical video ads",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Short, sound-off videos that stop the scroll."
+        },
+        {
+          "title": "Branch-level reporting",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Results per branch, so you know which ones need more support."
+        },
+        {
+          "title": "Monsoon adjustments",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Budgets and messages changed as footfall shifts in the rains."
+        },
+        {
+          "title": "Call and WhatsApp tracking",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Every enquiry counted, whichever way it comes in."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "A first campaign for a salon in Bandra",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Search ads for specific services, like keratin, bridal make-up and hair colour, within a few kilometres of Bandra and Khar. Instagram reels of real transformations, shown to women within the same area during evening commute hours, with a WhatsApp booking button. Weekday-afternoon offers to fill quiet slots. Each week we compare bookings by service and cut what isn’t paying.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How big should our target area be?",
+          "a": "Usually small, a few kilometres or a handful of pin codes around each branch. We widen it only if results support it."
+        },
+        {
+          "q": "Are Mumbai clicks expensive?",
+          "a": "In many categories, yes. That’s why tight targeting and good tracking matter so much here."
+        },
+        {
+          "q": "Should we advertise during Ganeshotsav?",
+          "a": "It depends on your business. Some do very well, others see attention drop. We look at your past numbers and decide together."
+        },
+        {
+          "q": "Do you manage ads for multiple branches?",
+          "a": "Yes, with separate budgets and reports per branch, so each one is judged on its own results."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Mumbai",
+      "level": 2,
+      "eyebrow": "More in Mumbai",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Mumbai.",
+        "Google & Meta ads in other cities: Kolkata · Bengaluru · Delhi NCR · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/seo",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Be the business that shows up when someone in your suburb searches, on Google, in Google Maps and in AI answers."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/social-media-marketing",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Reels made for the commute, content that feels like Mumbai, and creators whose followers are actually your customers."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/website-development",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Light, fast websites that load on a crowded train network, with branch pages, catalogues and WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/mumbai/ai-automation",
+          "linkLabel": "See how we do it in Mumbai",
+          "text": "Answer every message in seconds, book appointments and site visits, and keep customers informed, in English, Hindi, Marathi or Gujarati."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Mumbai",
+          "href": "/locations/mumbai"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/google-ads-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/google-ads-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/google-ads-agency-delhi"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/google-ads"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/google-ads"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/google-ads"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How big should our target area be?",
+      "a": "Usually small, a few kilometres or a handful of pin codes around each branch. We widen it only if results support it."
+    },
+    {
+      "q": "Are Mumbai clicks expensive?",
+      "a": "In many categories, yes. That’s why tight targeting and good tracking matter so much here."
+    },
+    {
+      "q": "Should we advertise during Ganeshotsav?",
+      "a": "It depends on your business. Some do very well, others see attention drop. We look at your past numbers and decide together."
+    },
+    {
+      "q": "Do you manage ads for multiple branches?",
+      "a": "Yes, with separate budgets and reports per branch, so each one is judged on its own results."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/mumbai",
+    "/services/performance-marketing",
+    "/locations/mumbai/seo",
+    "/locations/mumbai/social-media-marketing",
+    "/locations/mumbai/website-development",
+    "/locations/mumbai/ai-automation",
+    "/google-ads-agency-kolkata",
+    "/google-ads-agency-bangalore",
+    "/google-ads-agency-delhi",
+    "/locations/hyderabad/google-ads",
+    "/locations/pune/google-ads",
+    "/locations/chennai/google-ads"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__mumbai__google-ads.html"
+}

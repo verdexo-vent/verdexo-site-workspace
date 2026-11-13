@@ -1,0 +1,499 @@
+{
+  "url": "https://verdexoventures.com/website-development-company-delhi",
+  "path": "/website-development-company-delhi",
+  "slug": "website-development-company-delhi",
+  "type": "Keyword landing pages (service + city)",
+  "template": "static-vx",
+  "title": "Website Development Company in Delhi | Web Design | Verdexo",
+  "metaDescription": "Verdexo is a website development company in Delhi NCR clients work with remotely: trust-building web design, Hindi pages and branch pages for every city.",
+  "canonical": "https://verdexoventures.com/website-development-company-delhi",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Website Development Company in Delhi | Web Design | Verdexo",
+  "ogDescription": "Verdexo is a website development company in Delhi NCR clients work with remotely: trust-building web design, Hindi pages and branch pages for every city.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/website-development-company-delhi#webpage",
+          "url": "https://verdexoventures.com/website-development-company-delhi",
+          "name": "Website Development Company in Delhi | Web Design | Verdexo",
+          "description": "Verdexo is a website development company in Delhi NCR clients work with remotely: trust-building web design, Hindi pages and branch pages for every city.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/website-development-company-delhi#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/website-development-company-delhi#breadcrumb"
+          },
+          "keywords": "website development company in Delhi, web design company in Delhi, website designing company in Delhi, web development services in Delhi NCR, website development company in Noida"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Delhi NCR",
+              "item": "https://verdexoventures.com/digital-marketing-agency-delhi"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Websites",
+              "item": "https://verdexoventures.com/website-development-company-delhi"
+            }
+          ],
+          "@id": "https://verdexoventures.com/website-development-company-delhi#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/website-development-company-delhi#service",
+          "name": "Website development in Delhi NCR",
+          "serviceType": "Website development",
+          "url": "https://verdexoventures.com/website-development-company-delhi",
+          "description": "Verdexo is a website development company in Delhi NCR clients work with remotely: trust-building web design, Hindi pages and branch pages for every city.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "AdministrativeArea",
+            "name": "National Capital Region (Delhi NCR)"
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "Website development",
+            "url": "https://verdexoventures.com/services/website-development"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/website-development-company-delhi#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do we need separate pages for each branch?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, if you have more than one. Each page helps that branch show up in its own area."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should our site be in Hindi?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For local, family-focused businesses, a Hindi version often helps. For corporate clients, English is usually enough."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you add online payments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, with UPI and cards, as part of our web development services in Delhi NCR. For many businesses, WhatsApp orders plus UPI links work just as well."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do we know the site is working?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "As a website development company in Delhi, we set up tracking for calls, WhatsApp clicks and forms, so you can see enquiries by page and source."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How is a website designing company in Delhi priced?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Usually by the number of pages, languages and features such as catalogues or bookings. We give a fixed quote after a short call, so there are no surprises later."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are you a website development company in Noida as well?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We build sites for businesses across Noida and Greater Noida, often with separate pages for the sectors or areas they serve."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can a web design company in Delhi work with us remotely?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We’re based in Kolkata and work through calls, shared drafts and WhatsApp. You approve each page before it goes live."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Delhi NCR",
+      "href": "/digital-marketing-agency-delhi"
+    },
+    {
+      "label": "Websites"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Website development company in Delhi",
+      "level": 1,
+      "eyebrow": "Delhi NCR",
+      "id": "hero",
+      "paragraphs": [
+        "We’re a website development company in Delhi NCR businesses work with remotely. Our sites build trust quickly, with pages for each city or branch, Hindi where it helps, and enquiry buttons on every screen."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "What a web design company in Delhi has to get right first",
+      "level": 2,
+      "eyebrow": "Website development in Delhi NCR",
+      "paragraphs": [
+        "NCR customers compare several options before they call, and they’re wary of businesses that look fly-by-night. Real photos, a physical address, reviews and clear prices do more for enquiries than fancy design, and any website designing company in Delhi should start there.",
+        "Many businesses here serve more than one city or have several branches. Separate pages for each, with the right address, timings and map, help both customers and Google. It’s standard in our web development services in Delhi NCR, whether you’re in Gurugram or need a website development company in Noida.",
+        "Hindi pages are worth considering for family-focused and local businesses. Done well, written by people rather than auto-translated, they make older customers far more comfortable. Not every web design company in Delhi offers them properly.",
+        "The full service, wherever you are: Website development."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Website development",
+          "href": "/services/website-development"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Delhi NCR",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Trust signals",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Real photos, address, reviews, certifications and clear pricing where possible."
+        },
+        {
+          "title": "Branch and city pages",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "One page per location, each with its own map and timings, which is why many clients also use us as a website development company in Noida."
+        },
+        {
+          "title": "Hindi and English",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Properly written Hindi pages, a standard part of our web development services in Delhi NCR."
+        },
+        {
+          "title": "Enquiry everywhere",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "WhatsApp, call and form on every page, not hidden in a menu."
+        },
+        {
+          "title": "Fast on mobile",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Built to load quickly on phones, where most visitors arrive."
+        },
+        {
+          "title": "SEO basics included",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "Titles, structured data and Business Profile links set up from day one by a website development company in Delhi that does SEO too."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How a website development company in Delhi would build a showroom site",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Take a furniture showroom in Kirti Nagar. A catalogue organised by room, with price ranges and real showroom photos, and a WhatsApp button on every product so people can ask about fabric and delivery. A page with directions and parking, since Kirti Nagar is busy. Separate delivery-area pages for Gurugram and Noida buyers. A short Hindi section for customers who prefer it. That’s what a website designing company in Delhi should deliver for a local showroom.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do we need separate pages for each branch?",
+          "a": "Yes, if you have more than one. Each page helps that branch show up in its own area."
+        },
+        {
+          "q": "Should our site be in Hindi?",
+          "a": "For local, family-focused businesses, a Hindi version often helps. For corporate clients, English is usually enough."
+        },
+        {
+          "q": "Can you add online payments?",
+          "a": "Yes, with UPI and cards, as part of our web development services in Delhi NCR. For many businesses, WhatsApp orders plus UPI links work just as well."
+        },
+        {
+          "q": "How do we know the site is working?",
+          "a": "As a website development company in Delhi, we set up tracking for calls, WhatsApp clicks and forms, so you can see enquiries by page and source."
+        },
+        {
+          "q": "How is a website designing company in Delhi priced?",
+          "a": "Usually by the number of pages, languages and features such as catalogues or bookings. We give a fixed quote after a short call, so there are no surprises later."
+        },
+        {
+          "q": "Are you a website development company in Noida as well?",
+          "a": "Yes. We build sites for businesses across Noida and Greater Noida, often with separate pages for the sectors or areas they serve."
+        },
+        {
+          "q": "Can a web design company in Delhi work with us remotely?",
+          "a": "Yes. We’re based in Kolkata and work through calls, shared drafts and WhatsApp. You approve each page before it goes live."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Delhi NCR",
+      "level": 2,
+      "eyebrow": "More in Delhi NCR",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Delhi NCR.",
+        "Websites in other cities: Kolkata · Bengaluru · Mumbai · Hyderabad · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "City-by-city ads for Delhi, Gurugram and Noida, with tight cost control."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Rank city by city across NCR, including searches typed in Hinglish."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Hinglish reels and wedding-season content that turn followers into enquiries."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-delhi",
+          "linkLabel": "See how we do it in Delhi NCR",
+          "text": "Instant Hinglish replies that sort serious leads to the top."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Delhi NCR",
+          "href": "/digital-marketing-agency-delhi"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/website-development-company-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/website-development-company-bangalore"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/website-development"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/website-development"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/website-development"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/website-development"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do we need separate pages for each branch?",
+      "a": "Yes, if you have more than one. Each page helps that branch show up in its own area."
+    },
+    {
+      "q": "Should our site be in Hindi?",
+      "a": "For local, family-focused businesses, a Hindi version often helps. For corporate clients, English is usually enough."
+    },
+    {
+      "q": "Can you add online payments?",
+      "a": "Yes, with UPI and cards, as part of our web development services in Delhi NCR. For many businesses, WhatsApp orders plus UPI links work just as well."
+    },
+    {
+      "q": "How do we know the site is working?",
+      "a": "As a website development company in Delhi, we set up tracking for calls, WhatsApp clicks and forms, so you can see enquiries by page and source."
+    },
+    {
+      "q": "How is a website designing company in Delhi priced?",
+      "a": "Usually by the number of pages, languages and features such as catalogues or bookings. We give a fixed quote after a short call, so there are no surprises later."
+    },
+    {
+      "q": "Are you a website development company in Noida as well?",
+      "a": "Yes. We build sites for businesses across Noida and Greater Noida, often with separate pages for the sectors or areas they serve."
+    },
+    {
+      "q": "Can a web design company in Delhi work with us remotely?",
+      "a": "Yes. We’re based in Kolkata and work through calls, shared drafts and WhatsApp. You approve each page before it goes live."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-delhi",
+    "/services/website-development",
+    "/google-ads-agency-delhi",
+    "/seo-company-delhi",
+    "/social-media-marketing-agency-delhi",
+    "/ai-automation-agency-delhi",
+    "/website-development-company-kolkata",
+    "/website-development-company-bangalore",
+    "/locations/mumbai/website-development",
+    "/locations/hyderabad/website-development",
+    "/locations/pune/website-development",
+    "/locations/chennai/website-development"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/website-development-company-delhi.html"
+}

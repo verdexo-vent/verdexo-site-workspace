@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-burrabazar",
+  "path": "/digital-marketing-agency-burrabazar",
+  "slug": "digital-marketing-agency-burrabazar",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in Burrabazar, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in Burrabazar, Kolkata, for wholesalers: B2B search, IndiaMART and WhatsApp catalogues in Hindi and English.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-burrabazar",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in Burrabazar, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in Burrabazar, Kolkata, for wholesalers: B2B search, IndiaMART and WhatsApp catalogues in Hindi and English.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-burrabazar",
+          "name": "Digital Marketing Agency in Burrabazar, Kolkata | Verdexo",
+          "description": "Digital marketing agency in Burrabazar, Kolkata, for wholesalers: B2B search, IndiaMART and WhatsApp catalogues in Hindi and English.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#breadcrumb"
+          },
+          "keywords": "digital marketing agency in Burrabazar, digital marketing company in Burrabazar, digital marketing services in Burrabazar, SEO services in Burrabazar, social media marketing in Burrabazar"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Burrabazar",
+              "item": "https://verdexoventures.com/digital-marketing-agency-burrabazar"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#service",
+          "name": "Digital marketing in Burrabazar",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-burrabazar",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Burrabazar, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-burrabazar#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do wholesalers really need a website?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A simple catalogue site helps a lot, because retailers check it before calling. It also makes you look more established than a listing alone."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is IndiaMART better than Google?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Both matter. IndiaMART brings ready buyers, and Google brings retailers who search directly. We usually set up both and track which brings better orders."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can SEO services in Burrabazar reach buyers in other states?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Product pages can rank for searches from anywhere, and ads can target specific states."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is social media marketing in Burrabazar useful for B2B?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, in a practical way: WhatsApp status and simple posts of new stock keep regular retailers ordering."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "Burrabazar"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in Burrabazar",
+      "level": 1,
+      "eyebrow": "Kolkata · Wholesale market",
+      "id": "hero",
+      "paragraphs": [
+        "Looking for a digital marketing agency in Burrabazar? We help wholesalers and traders reach retailers across eastern and north-eastern India, with search, WhatsApp catalogues and B2B listings."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing for one of India’s biggest wholesale markets",
+      "level": 2,
+      "eyebrow": "Burrabazar",
+      "paragraphs": [
+        "Burrabazar is one of the largest wholesale markets in the country, with textiles, sarees, spices, dry fruits, cosmetics and hardware sold to retailers from across Bengal, Bihar, Odisha, Assam and beyond. Many firms here are family businesses run by trading communities for generations. A digital marketing agency in Burrabazar has to understand how that trade really works.",
+        "Most buyers aren’t consumers but shop owners, and they increasingly find new suppliers online: on Google, IndiaMART and through WhatsApp. A digital marketing company in Burrabazar should focus on those channels rather than glossy brand ads.",
+        "Language matters too. Hindi and Marwari are as common as Bengali and English in these lanes, and buyers from other states often search in Hindi or simple English. Our SEO services in Burrabazar cover Hindi and English searches for that reason."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Burrabazar is a short drive from our office in Bow Barracks, so we can meet you at your shop.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in Burrabazar are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Textile and saree wholesalers",
+          "titleTag": "h3",
+          "text": "Firms selling to retailers across eastern India and the north-east."
+        },
+        {
+          "title": "Spice and dry fruit traders",
+          "titleTag": "h3",
+          "text": "Wholesalers who want bulk enquiries from shops and caterers."
+        },
+        {
+          "title": "Cosmetics and FMCG distributors",
+          "titleTag": "h3",
+          "text": "Distributors looking for new retailers and sub-dealers."
+        },
+        {
+          "title": "Hardware and packaging suppliers",
+          "titleTag": "h3",
+          "text": "Traders whose buyers search for specific products and quantities."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in Burrabazar",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "B2B search and IndiaMART",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Listings and product pages that rank, a big part of our SEO services in Burrabazar."
+        },
+        {
+          "title": "WhatsApp catalogues",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Prices, MOQs and photos shared in one tap with retailers anywhere."
+        },
+        {
+          "title": "Hindi and English content",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Product pages and replies in the languages buyers actually use."
+        },
+        {
+          "title": "Trade-focused posts",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Social media marketing in Burrabazar that shows stock, new lots and dispatch, not lifestyle."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a saree wholesaler in Burrabazar",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A clean IndiaMART and Justdial presence with real photos and minimum order quantities. A simple website with a catalogue by fabric and price band, and a WhatsApp enquiry on every product. Google search ads for \"saree wholesaler Kolkata\" aimed at retailers in Bengal, Bihar and Odisha. These digital marketing services in Burrabazar aim for bulk enquiries, not likes. A digital marketing company in Burrabazar should measure bulk orders, and we report exactly that.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in Burrabazar",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in Burrabazar",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do wholesalers really need a website?",
+          "a": "A simple catalogue site helps a lot, because retailers check it before calling. It also makes you look more established than a listing alone."
+        },
+        {
+          "q": "Is IndiaMART better than Google?",
+          "a": "Both matter. IndiaMART brings ready buyers, and Google brings retailers who search directly. We usually set up both and track which brings better orders."
+        },
+        {
+          "q": "Can SEO services in Burrabazar reach buyers in other states?",
+          "a": "Yes. Product pages can rank for searches from anywhere, and ads can target specific states."
+        },
+        {
+          "q": "Is social media marketing in Burrabazar useful for B2B?",
+          "a": "Yes, in a practical way: WhatsApp status and simple posts of new stock keep regular retailers ordering."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Lalbazar",
+            "href": "/digital-marketing-agency-lalbazar"
+          },
+          {
+            "text": "BBD Bagh",
+            "href": "/digital-marketing-agency-bbd-bagh"
+          },
+          {
+            "text": "Bowbazar",
+            "href": "/digital-marketing-agency-bowbazar"
+          },
+          {
+            "text": "Howrah",
+            "href": "/digital-marketing-agency-howrah"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do wholesalers really need a website?",
+      "a": "A simple catalogue site helps a lot, because retailers check it before calling. It also makes you look more established than a listing alone."
+    },
+    {
+      "q": "Is IndiaMART better than Google?",
+      "a": "Both matter. IndiaMART brings ready buyers, and Google brings retailers who search directly. We usually set up both and track which brings better orders."
+    },
+    {
+      "q": "Can SEO services in Burrabazar reach buyers in other states?",
+      "a": "Yes. Product pages can rank for searches from anywhere, and ads can target specific states."
+    },
+    {
+      "q": "Is social media marketing in Burrabazar useful for B2B?",
+      "a": "Yes, in a practical way: WhatsApp status and simple posts of new stock keep regular retailers ordering."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-lalbazar",
+    "/digital-marketing-agency-bbd-bagh",
+    "/digital-marketing-agency-bowbazar",
+    "/digital-marketing-agency-howrah",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-burrabazar.html"
+}

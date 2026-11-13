@@ -1,0 +1,1 @@
+[{"js":"document.querySelectorAll('.rv').forEach(e=>e.classList.add('seen'));document.querySelector('.feature').scrollIntoView({block:'center'})"},{"wait":2800},{"shot":"feat"}]

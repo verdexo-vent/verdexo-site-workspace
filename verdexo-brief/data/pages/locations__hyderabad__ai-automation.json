@@ -1,0 +1,454 @@
+{
+  "url": "https://verdexoventures.com/locations/hyderabad/ai-automation",
+  "path": "/locations/hyderabad/ai-automation",
+  "slug": "locations__hyderabad__ai-automation",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "AI Receptionist & WhatsApp Automation in Hyderabad | Verdexo",
+  "metaDescription": "AI receptionists and WhatsApp automation for Hyderabad: replies in Telugu, Urdu, Hindi and English, appointments, reminders and follow-ups.",
+  "canonical": "https://verdexoventures.com/locations/hyderabad/ai-automation",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Receptionist & WhatsApp Automation in Hyderabad | Verdexo",
+  "ogDescription": "AI receptionists and WhatsApp automation for Hyderabad: replies in Telugu, Urdu, Hindi and English, appointments, reminders and follow-ups.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#webpage",
+          "url": "https://verdexoventures.com/locations/hyderabad/ai-automation",
+          "name": "AI Receptionist & WhatsApp Automation in Hyderabad | Verdexo",
+          "description": "AI receptionists and WhatsApp automation for Hyderabad: replies in Telugu, Urdu, Hindi and English, appointments, reminders and follow-ups.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Hyderabad",
+              "item": "https://verdexoventures.com/locations/hyderabad"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "AI & WhatsApp automation",
+              "item": "https://verdexoventures.com/locations/hyderabad/ai-automation"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#service",
+          "name": "AI receptionist and WhatsApp automation in Hyderabad",
+          "serviceType": "AI receptionist and WhatsApp automation",
+          "url": "https://verdexoventures.com/locations/hyderabad/ai-automation",
+          "description": "AI receptionists and WhatsApp automation for Hyderabad: replies in Telugu, Urdu, Hindi and English, appointments, reminders and follow-ups.",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Hyderabad",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Telangana"
+            }
+          },
+          "isRelatedTo": {
+            "@type": "Service",
+            "name": "AI customer support",
+            "url": "https://verdexoventures.com/services/ai-customer-support"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/hyderabad/ai-automation#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can it reply in Telugu and Urdu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It replies in Telugu, Urdu, Hindi or English, depending on how the patient writes."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is patient information kept private?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We keep the AI to scheduling and general questions, and pass anything medical or personal to your staff. We’ll go through data handling with you before launch."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it book for different doctors and departments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. It can work from each doctor’s schedule and book the right slot."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it work with our hospital system?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Often, yes. If direct integration isn’t possible, bookings can go to a shared calendar or sheet your team uses."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Hyderabad",
+      "href": "/locations/hyderabad"
+    },
+    {
+      "label": "AI & WhatsApp automation"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "AI receptionist and WhatsApp automation in Hyderabad",
+      "level": 1,
+      "eyebrow": "Hyderabad",
+      "id": "hero",
+      "paragraphs": [
+        "Reply to every patient and customer in seconds, in Telugu, Urdu, Hindi or English, and book appointments without tying up your front desk."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Front desks can’t keep up with every message",
+      "level": 2,
+      "eyebrow": "AI receptionist and WhatsApp automation in Hyderabad",
+      "paragraphs": [
+        "Hospitals, clinics and diagnostic centres in Hyderabad get a constant stream of WhatsApp messages: doctor availability, fees, reports, directions. Front-desk staff juggle these with patients standing in front of them, and messages wait.",
+        "An AI receptionist replies instantly in the language each person writes in, whether Telugu, Urdu, Hindi or English, with timings, fees and available slots, and books the appointment.",
+        "For patients travelling from other towns, it can also share directions, nearby stay options and what to bring, so their first visit goes smoothly.",
+        "The full service, wherever you are: AI customer support."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "AI customer support",
+          "href": "/services/ai-customer-support"
+        }
+      ]
+    },
+    {
+      "heading": "What you get in Hyderabad",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Four-language replies",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Telugu, Urdu, Hindi and English, matched to each person."
+        },
+        {
+          "title": "Appointment booking",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Slots booked by doctor and department, straight into your system."
+        },
+        {
+          "title": "Visiting-patient help",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Directions, stay suggestions and what to bring, sent automatically."
+        },
+        {
+          "title": "Reminders",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Appointment and follow-up reminders that reduce no-shows."
+        },
+        {
+          "title": "Report and billing hand-off",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Sensitive questions passed to staff with the full chat."
+        },
+        {
+          "title": "Weekly improvements",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "We review conversations and improve answers every week."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "For a hospital outpatient desk in Secunderabad",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "Patients message to ask which day a specialist sees patients and how to book. The AI replies in Telugu, Hindi or English with the doctor’s days and the consultation fee, books the next free slot, and sends a reminder the evening before with directions and a list of documents to bring. Questions about reports or bills go to the front desk with the chat attached.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Can it reply in Telugu and Urdu?",
+          "a": "Yes. It replies in Telugu, Urdu, Hindi or English, depending on how the patient writes."
+        },
+        {
+          "q": "Is patient information kept private?",
+          "a": "We keep the AI to scheduling and general questions, and pass anything medical or personal to your staff. We’ll go through data handling with you before launch."
+        },
+        {
+          "q": "Can it book for different doctors and departments?",
+          "a": "Yes. It can work from each doctor’s schedule and book the right slot."
+        },
+        {
+          "q": "Does it work with our hospital system?",
+          "a": "Often, yes. If direct integration isn’t possible, bookings can go to a shared calendar or sheet your team uses."
+        }
+      ]
+    },
+    {
+      "heading": "Other services in Hyderabad",
+      "level": 2,
+      "eyebrow": "More in Hyderabad",
+      "paragraphs": [
+        "Or go back to digital marketing agency in Hyderabad.",
+        "AI & WhatsApp automation in other cities: Kolkata · Bengaluru · Delhi NCR · Mumbai · Pune · Chennai"
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/google-ads",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Campaigns that know which Hyderabad they’re talking to, the IT corridor or the old city, and can reach customers from other towns and states too."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/seo",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Get found by people nearby and by those travelling to Hyderabad for treatment, training or business, on Google, Maps and AI tools."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/social-media-marketing",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Content that tastes like Hyderabad: food, festivals and Telugu or Urdu flavour, planned to turn followers into orders and bookings."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/hyderabad/website-development",
+          "linkLabel": "See how we do it in Hyderabad",
+          "text": "Websites that earn trust quickly, whether you’re a hospital welcoming patients from other states or a supplier selling to manufacturers."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Hyderabad",
+          "href": "/locations/hyderabad"
+        },
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can it reply in Telugu and Urdu?",
+      "a": "Yes. It replies in Telugu, Urdu, Hindi or English, depending on how the patient writes."
+    },
+    {
+      "q": "Is patient information kept private?",
+      "a": "We keep the AI to scheduling and general questions, and pass anything medical or personal to your staff. We’ll go through data handling with you before launch."
+    },
+    {
+      "q": "Can it book for different doctors and departments?",
+      "a": "Yes. It can work from each doctor’s schedule and book the right slot."
+    },
+    {
+      "q": "Does it work with our hospital system?",
+      "a": "Often, yes. If direct integration isn’t possible, bookings can go to a shared calendar or sheet your team uses."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/locations/hyderabad",
+    "/services/ai-customer-support",
+    "/locations/hyderabad/google-ads",
+    "/locations/hyderabad/seo",
+    "/locations/hyderabad/social-media-marketing",
+    "/locations/hyderabad/website-development",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__hyderabad__ai-automation.html"
+}

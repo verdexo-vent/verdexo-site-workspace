@@ -1,0 +1,463 @@
+{
+  "url": "https://verdexoventures.com/services/ai-customer-support",
+  "path": "/services/ai-customer-support",
+  "slug": "services__ai-customer-support",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "AI Customer Support & AI Receptionist | Verdexo",
+  "metaDescription": "An AI receptionist that answers routine calls and chats, books appointments and passes complex questions to your team, 24/7.",
+  "canonical": "https://verdexoventures.com/services/ai-customer-support",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Customer Support & AI Receptionist | Verdexo",
+  "ogDescription": "An AI receptionist that answers routine calls and chats, books appointments and passes complex questions to your team, 24/7.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/ai-customer-support#service",
+          "name": "AI customer support",
+          "description": "An AI receptionist that answers routine calls and chats, books appointments and passes complex questions to your team, 24/7.",
+          "url": "https://verdexoventures.com/services/ai-customer-support",
+          "serviceType": "AI customer support",
+          "category": "AI automation",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AI customer support",
+              "item": "https://verdexoventures.com/services/ai-customer-support"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will customers know it’s AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We recommend being open that it’s an assistant. Most people just want a fast, correct answer, and they can always reach a person."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens with complex questions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The AI hands them to your team with a summary, so nobody has to repeat themselves."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does it work outside business hours?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it works day and night, which is when many enquiries come in."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it speak more than one language?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tell us which languages your customers use and we’ll check what works well for your case."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "AI customer support"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Fast replies without hiring more staff.",
+      "level": 1,
+      "eyebrow": "AI automation",
+      "id": "hero",
+      "paragraphs": [
+        "Our AI receptionist answers routine questions on calls and chats, books appointments and passes anything complex to your team."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Every slow reply is a customer who might go elsewhere.",
+      "level": 2,
+      "eyebrow": "AI customer support",
+      "paragraphs": [
+        "Your team answers the same questions every day: timings, prices, locations, availability. Meanwhile, new enquiries wait, and some of them don’t wait for long.",
+        "An AI receptionist takes the routine questions off your plate, around the clock. Your team gets fewer interruptions and only handles the conversations that need a person.",
+        "Our AI receptionist in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "AI receptionist for calls and chats",
+            "Answers routine questions 24/7",
+            "Books appointments",
+            "Escalates to your team"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Support review",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We look at the questions you get most and how they’re handled now."
+        },
+        {
+          "title": "AI receptionist",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "An assistant that answers calls or chats in a friendly, natural way."
+        },
+        {
+          "title": "Knowledge base",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Your FAQs, policies and service details organised for the AI."
+        },
+        {
+          "title": "Booking and routing",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Appointments booked, and complex cases routed to the right person."
+        },
+        {
+          "title": "Summaries",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Short notes of each conversation, so your team has context."
+        },
+        {
+          "title": "Ongoing tuning",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "We review conversations and keep improving the replies."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Review",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We map the questions and requests your team handles."
+        },
+        {
+          "title": "Set up",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We configure the AI receptionist and its knowledge."
+        },
+        {
+          "title": "Test",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We run real scenarios before switching it on."
+        },
+        {
+          "title": "Improve",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We monitor, adjust and expand what it can handle."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Will customers know it’s AI?",
+          "a": "We recommend being open that it’s an assistant. Most people just want a fast, correct answer, and they can always reach a person."
+        },
+        {
+          "q": "What happens with complex questions?",
+          "a": "The AI hands them to your team with a summary, so nobody has to repeat themselves."
+        },
+        {
+          "q": "Does it work outside business hours?",
+          "a": "Yes, it works day and night, which is when many enquiries come in."
+        },
+        {
+          "q": "Can it speak more than one language?",
+          "a": "Tell us which languages your customers use and we’ll check what works well for your case."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More ai automation services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#automation"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "AI chatbots",
+          "titleTag": "h3",
+          "link": "/services/ai-chatbots",
+          "linkLabel": "Explore service",
+          "text": "A chatbot on your website that answers questions and captures leads 24/7.",
+          "items": [
+            "Trained on your own information",
+            "Lead capture and booking"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        },
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will customers know it’s AI?",
+      "a": "We recommend being open that it’s an assistant. Most people just want a fast, correct answer, and they can always reach a person."
+    },
+    {
+      "q": "What happens with complex questions?",
+      "a": "The AI hands them to your team with a summary, so nobody has to repeat themselves."
+    },
+    {
+      "q": "Does it work outside business hours?",
+      "a": "Yes, it works day and night, which is when many enquiries come in."
+    },
+    {
+      "q": "Can it speak more than one language?",
+      "a": "Tell us which languages your customers use and we’ll check what works well for your case."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation",
+    "/services/ai-chatbots",
+    "/about",
+    "/#verdexo-results",
+    "/services#automation",
+    "/services/whatsapp-automation",
+    "/services/crm-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__ai-customer-support.html"
+}

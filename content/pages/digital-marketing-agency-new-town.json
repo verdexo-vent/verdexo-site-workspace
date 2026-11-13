@@ -1,0 +1,473 @@
+{
+  "url": "https://verdexoventures.com/digital-marketing-agency-new-town",
+  "path": "/digital-marketing-agency-new-town",
+  "slug": "digital-marketing-agency-new-town",
+  "type": "Area pages (digital marketing agency in ...)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency in New Town, Kolkata | Verdexo",
+  "metaDescription": "Digital marketing agency in New Town, Kolkata, for real estate, schools and clinics: Maps for new residents and site-visit campaigns.",
+  "canonical": "https://verdexoventures.com/digital-marketing-agency-new-town",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency in New Town, Kolkata | Verdexo",
+  "ogDescription": "Digital marketing agency in New Town, Kolkata, for real estate, schools and clinics: Maps for new residents and site-visit campaigns.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#webpage",
+          "url": "https://verdexoventures.com/digital-marketing-agency-new-town",
+          "name": "Digital Marketing Agency in New Town, Kolkata | Verdexo",
+          "description": "Digital marketing agency in New Town, Kolkata, for real estate, schools and clinics: Maps for new residents and site-visit campaigns.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#service"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#breadcrumb"
+          },
+          "keywords": "digital marketing agency in New Town, digital marketing company in New Town, digital marketing services in New Town, SEO services in New Town, social media marketing in New Town"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Kolkata",
+              "item": "https://verdexoventures.com/digital-marketing-agency-kolkata"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "New Town",
+              "item": "https://verdexoventures.com/digital-marketing-agency-new-town"
+            }
+          ],
+          "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#service",
+          "name": "Digital marketing in New Town",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/digital-marketing-agency-new-town",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "New Town, Kolkata",
+            "containedInPlace": {
+              "@type": "City",
+              "name": "Kolkata"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/digital-marketing-agency-new-town#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "How do we reach people who just moved to New Town?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Google Maps first, because new residents search there for everything. Then local social media and community groups."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do real estate ads bring junk leads?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "They can. Qualifying questions and instant WhatsApp follow-up filter most of them out before your sales team calls."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are SEO services in New Town worth it for a new clinic?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Being one of the first well-reviewed clinics people find gives you an advantage that lasts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What does social media marketing in New Town look like for a café?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Opening offers, weekend specials, local events and reels of the space, aimed at residents nearby."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Kolkata",
+      "href": "/digital-marketing-agency-kolkata"
+    },
+    {
+      "label": "New Town"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing agency in New Town",
+      "level": 1,
+      "eyebrow": "Kolkata · Rajarhat",
+      "id": "hero",
+      "paragraphs": [
+        "Verdexo is a digital marketing agency for New Town’s real estate developers, schools, clinics and new businesses, working from our office near Esplanade. We help you reach the families moving in."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Marketing in a fast-growing township",
+      "level": 2,
+      "eyebrow": "New Town",
+      "paragraphs": [
+        "New Town, next to Rajarhat, is a planned township that has grown quickly, with apartment complexes, IT parks, Eco Park and new schools, hospitals and cafés. Many residents have moved in recently and don’t yet have a regular doctor, tutor or favourite restaurant. For a digital marketing agency in New Town, that’s a rare chance to get in early.",
+        "New residents search for almost everything on Google Maps: \"pediatrician near me\", \"cake shop New Town\", \"school in Action Area 1\". Businesses that show up early with good reviews become the default choice. A digital marketing company in New Town should help you win that first search. Our SEO services in New Town focus on winning those first searches.",
+        "Real estate is a big part of the local economy, and buyers research projects heavily online before any site visit. Social media marketing in New Town can show projects and neighbourhood life side by side."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "New Town is about 45 minutes from our office near Esplanade, and we’re happy to visit.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Who our digital marketing services in New Town are for",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Real estate developers",
+          "titleTag": "h3",
+          "text": "Projects that need qualified site visits from serious buyers."
+        },
+        {
+          "title": "Schools and preschools",
+          "titleTag": "h3",
+          "text": "Institutions that new families compare online before admissions."
+        },
+        {
+          "title": "Clinics and hospitals",
+          "titleTag": "h3",
+          "text": "Healthcare providers that residents search for nearby."
+        },
+        {
+          "title": "Cafés and restaurants",
+          "titleTag": "h3",
+          "text": "New food businesses that need regulars in a growing neighbourhood."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What tends to work in New Town",
+      "level": 2,
+      "eyebrow": "What works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Maps for new residents",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "Complete profiles and early reviews, the start of our SEO services in New Town."
+        },
+        {
+          "title": "Site-visit campaigns",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Ads and WhatsApp follow-up that book real estate visits, not just leads."
+        },
+        {
+          "title": "Admission-season ads",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "School and preschool campaigns timed to the admission calendar."
+        },
+        {
+          "title": "Community content",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Social media marketing in New Town around local events, Eco Park and new openings."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "How we’d start for a residential project in New Town",
+      "level": 2,
+      "eyebrow": "Example",
+      "paragraphs": [
+        "A fast project page with floor plans, price range and travel times to Sector V and the airport. Google and Meta ads aimed at people researching flats in New Town and Rajarhat. Instant WhatsApp replies with the brochure and weekend site-visit slots. These digital marketing services in New Town aim for booked visits from people who can actually buy. As a digital marketing company in New Town, we’d report visits booked each week.",
+        "An illustration of how we'd approach it, not a client case study."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "SEO, ads and social media marketing in New Town",
+      "level": 2,
+      "eyebrow": "Services",
+      "paragraphs": [
+        "See how we run each one across Kolkata, or go back to our digital marketing agency in Kolkata page."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/google-ads-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Google and Meta ads that bring calls, chats and bookings from your part of Kolkata."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/seo-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Rank in Google Maps and search when people nearby look for you."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/social-media-marketing-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Bengali reels and festival content that turn followers into messages."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/website-development-company-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Fast, phone-friendly sites in Bengali and English, with WhatsApp built in."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/ai-automation-agency-kolkata",
+          "linkLabel": "See how we do it in Kolkata",
+          "text": "Instant replies and bookings on WhatsApp, in Bengali, Hindi and English."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "digital marketing agency in Kolkata",
+          "href": "/digital-marketing-agency-kolkata"
+        }
+      ]
+    },
+    {
+      "heading": "Questions for a digital marketing agency in New Town",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "How do we reach people who just moved to New Town?",
+          "a": "Google Maps first, because new residents search there for everything. Then local social media and community groups."
+        },
+        {
+          "q": "Do real estate ads bring junk leads?",
+          "a": "They can. Qualifying questions and instant WhatsApp follow-up filter most of them out before your sales team calls."
+        },
+        {
+          "q": "Are SEO services in New Town worth it for a new clinic?",
+          "a": "Yes. Being one of the first well-reviewed clinics people find gives you an advantage that lasts."
+        },
+        {
+          "q": "What does social media marketing in New Town look like for a café?",
+          "a": "Opening offers, weekend specials, local events and reels of the space, aimed at residents nearby."
+        }
+      ]
+    },
+    {
+      "heading": "Nearby areas we cover",
+      "level": 2,
+      "eyebrow": "Nearby",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Salt Lake Sector V",
+            "href": "/digital-marketing-agency-salt-lake"
+          },
+          {
+            "text": "Hatibagan",
+            "href": "/digital-marketing-agency-hatibagan"
+          },
+          {
+            "text": "Esplanade",
+            "href": "/digital-marketing-agency-esplanade"
+          },
+          {
+            "text": "Howrah",
+            "href": "/digital-marketing-agency-howrah"
+          },
+          {
+            "text": "All Kolkata areas",
+            "href": "/digital-marketing-agency-kolkata#areas"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do we reach people who just moved to New Town?",
+      "a": "Google Maps first, because new residents search there for everything. Then local social media and community groups."
+    },
+    {
+      "q": "Do real estate ads bring junk leads?",
+      "a": "They can. Qualifying questions and instant WhatsApp follow-up filter most of them out before your sales team calls."
+    },
+    {
+      "q": "Are SEO services in New Town worth it for a new clinic?",
+      "a": "Yes. Being one of the first well-reviewed clinics people find gives you an advantage that lasts."
+    },
+    {
+      "q": "What does social media marketing in New Town look like for a café?",
+      "a": "Opening offers, weekend specials, local events and reels of the space, aimed at residents nearby."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/digital-marketing-agency-kolkata",
+    "/google-ads-agency-kolkata",
+    "/seo-company-kolkata",
+    "/social-media-marketing-agency-kolkata",
+    "/website-development-company-kolkata",
+    "/ai-automation-agency-kolkata",
+    "/digital-marketing-agency-salt-lake",
+    "/digital-marketing-agency-hatibagan",
+    "/digital-marketing-agency-esplanade",
+    "/digital-marketing-agency-howrah",
+    "/digital-marketing-agency-kolkata#areas"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/digital-marketing-agency-new-town.html"
+}

@@ -1,0 +1,581 @@
+{
+  "url": "https://verdexoventures.com/locations/pune",
+  "path": "/locations/pune",
+  "slug": "locations__pune",
+  "type": "City pages (Chennai, Hyderabad, Mumbai, Pune)",
+  "template": "static-vx",
+  "title": "Digital Marketing Agency for Pune Businesses | Verdexo",
+  "metaDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Pune and Pimpri-Chinchwad: education, IT, manufacturing, cafés and real estate.",
+  "canonical": "https://verdexoventures.com/locations/pune",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "Digital Marketing Agency for Pune Businesses | Verdexo",
+  "ogDescription": "Google and Meta ads, SEO, reels, websites and AI replies for Pune and Pimpri-Chinchwad: education, IT, manufacturing, cafés and real estate.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://verdexoventures.com/locations/pune#webpage",
+          "url": "https://verdexoventures.com/locations/pune",
+          "name": "Digital Marketing Agency for Pune Businesses | Verdexo",
+          "description": "Google and Meta ads, SEO, reels, websites and AI replies for Pune and Pimpri-Chinchwad: education, IT, manufacturing, cafés and real estate.",
+          "inLanguage": "en",
+          "about": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "breadcrumb": {
+            "@id": "https://verdexoventures.com/locations/pune#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Locations",
+              "item": "https://verdexoventures.com/locations"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Pune",
+              "item": "https://verdexoventures.com/locations/pune"
+            }
+          ],
+          "@id": "https://verdexoventures.com/locations/pune#breadcrumb"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/locations/pune#service",
+          "name": "Digital marketing in Pune",
+          "serviceType": "Digital marketing",
+          "url": "https://verdexoventures.com/locations/pune",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": {
+            "@type": "City",
+            "name": "Pune",
+            "containedInPlace": {
+              "@type": "State",
+              "name": "Maharashtra"
+            }
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Services in Pune",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Google Ads and Meta ads",
+                  "url": "https://verdexoventures.com/locations/pune/google-ads"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "SEO and local search",
+                  "url": "https://verdexoventures.com/locations/pune/seo"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Social media marketing",
+                  "url": "https://verdexoventures.com/locations/pune/social-media-marketing"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Website development",
+                  "url": "https://verdexoventures.com/locations/pune/website-development"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "AI receptionist and WhatsApp automation",
+                  "url": "https://verdexoventures.com/locations/pune/ai-automation"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://verdexoventures.com/locations/pune#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Do you have an office in Pune?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. We’re based in Kolkata and work with Pune businesses remotely: video calls, WhatsApp and a shared dashboard."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should education businesses start advertising?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Before results and admissions, usually from April and May, with a second push in June and July when new students arrive in the city."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do you work with manufacturers in Pimpri-Chinchwad?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. For B2B we focus on Google search, a clear website with product details, and fast follow-up on enquiries, which matters more than social media for most suppliers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Should we use Marathi in our marketing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "For local, family-focused businesses, often yes. For IT-park audiences, English usually works best. We test when it isn’t obvious."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How do you handle Ganeshotsav?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We plan content and ads well ahead, because the city slows down for ten days and attention shifts. For some businesses it’s the best time to be visible; for others it’s better to pause."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Locations",
+      "href": "/locations"
+    },
+    {
+      "label": "Pune"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Digital marketing for Pune businesses",
+      "level": 1,
+      "eyebrow": "Pune · Pimpri-Chinchwad",
+      "id": "hero",
+      "paragraphs": [
+        "Pune mixes students, IT professionals, factories and old Pune families. We help you reach the right ones, in English, Marathi or Hindi."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Students, techies, factories and old Pune",
+      "level": 2,
+      "eyebrow": "Why Pune is different",
+      "paragraphs": [
+        "Pune has one of the largest student populations in India, and a big share of the city turns over every academic year. Businesses that serve students, from coaching to PGs and cafés, need to show up fresh each June and July, when new arrivals start searching.",
+        "The IT belt in Hinjewadi, Kharadi, Baner and Magarpatta has its own audience: salaried professionals who book online and compare reviews. A few kilometres away, Pimpri-Chinchwad, Chakan and Bhosari are full of manufacturers selling to other businesses, where the buyer is a purchase manager, not a consumer.",
+        "And then there’s old Pune, around Sadashiv Peth, Deccan and Kothrud, where Marathi, trust and word of mouth matter most. Ganeshotsav is huge here, and campaigns that feel local do far better than generic ones."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Our Kolkata office",
+          "titleTag": "h3",
+          "address": "7, Grant Ln, Esplanade, Bow Barracks, Kolkata, West Bengal 700012",
+          "text": "Our office is in Kolkata. We work with Pune businesses over video calls, WhatsApp and shared dashboards, so you get the same team and the same reporting wherever you are.",
+          "links": [
+            {
+              "label": "Get directions",
+              "href": "https://share.google/WbLYNF1B6xNtk5aRm"
+            },
+            {
+              "label": "Call +91 98300 92595",
+              "href": "tel:+919830092595"
+            }
+          ]
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Pune businesses we work with",
+      "level": 2,
+      "eyebrow": "Who we help",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Education and coaching",
+          "titleTag": "h3",
+          "text": "Institutes, test prep and skill courses that need enquiries before each batch starts."
+        },
+        {
+          "title": "Student housing and PGs",
+          "titleTag": "h3",
+          "text": "Hostels and PGs near colleges and IT parks, busiest at the start of every academic year."
+        },
+        {
+          "title": "Manufacturing and B2B",
+          "titleTag": "h3",
+          "text": "Suppliers in Pimpri-Chinchwad, Chakan and Bhosari selling to factories and distributors."
+        },
+        {
+          "title": "Cafés and restaurants",
+          "titleTag": "h3",
+          "text": "From Koregaon Park to FC Road, where students and young professionals eat out often."
+        },
+        {
+          "title": "Real estate",
+          "titleTag": "h3",
+          "text": "Projects in Wakad, Hinjewadi, Kharadi and Undri aimed at IT families buying their first home."
+        },
+        {
+          "title": "Clinics and fitness",
+          "titleTag": "h3",
+          "text": "Doctors, physios and gyms in Baner, Aundh, Viman Nagar and Kothrud."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "What we do for Pune businesses",
+      "level": 2,
+      "eyebrow": "Services in Pune",
+      "paragraphs": [
+        "Pick the service that matters most right now. Each page explains how we’d handle it in Pune. Or browse all 15 services."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Google Ads and Meta ads",
+          "titleTag": "h3",
+          "link": "/locations/pune/google-ads",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Campaigns timed to Pune’s year, from admissions to Ganeshotsav, and targeted to the student areas, IT parks or industrial belts where your customers are."
+        },
+        {
+          "title": "SEO and local search",
+          "titleTag": "h3",
+          "link": "/locations/pune/seo",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Rank for the searches that bring you business, whether that’s \"physio near Baner\" or \"CNC machining supplier Pune\"."
+        },
+        {
+          "title": "Social media marketing",
+          "titleTag": "h3",
+          "link": "/locations/pune/social-media-marketing",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Content for a young, student-heavy city, with reels, local creators and Ganeshotsav plans that bring people through the door."
+        },
+        {
+          "title": "Website development",
+          "titleTag": "h3",
+          "link": "/locations/pune/website-development",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Websites built around what your visitors need to decide, whether that’s floor plans, product specs or course fees."
+        },
+        {
+          "title": "AI receptionist and WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/locations/pune/ai-automation",
+          "linkLabel": "See how we do it in Pune",
+          "text": "Answer the flood of student, patient and buyer enquiries instantly, in English, Marathi or Hindi, and book visits without extra staff."
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "all 15 services",
+          "href": "/services"
+        }
+      ]
+    },
+    {
+      "heading": "English, Marathi and Hindi",
+      "level": 2,
+      "eyebrow": "Languages",
+      "paragraphs": [
+        "Most Pune campaigns run in English, with Marathi for local families and neighbourhood businesses and Hindi for many students and workers from other states. We write in every major Indian language when your audience needs it."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Areas we cover in Pune",
+      "level": 2,
+      "eyebrow": "Service areas",
+      "id": "areas",
+      "paragraphs": [
+        "We plan targeting area by area, from the IT belt to Pimpri-Chinchwad. If yours isn’t here, we still cover it."
+      ],
+      "lists": [
+        [
+          "Koregaon Park",
+          "Kalyani Nagar",
+          "Viman Nagar",
+          "Kharadi",
+          "Hadapsar",
+          "Magarpatta",
+          "Wakad",
+          "Hinjewadi",
+          "Baner",
+          "Balewadi",
+          "Aundh",
+          "Pashan",
+          "Bavdhan",
+          "Kothrud",
+          "Karve Nagar",
+          "Warje",
+          "Deccan",
+          "FC Road",
+          "Shivajinagar",
+          "Sadashiv Peth",
+          "Camp",
+          "Swargate",
+          "Sinhagad Road",
+          "Katraj",
+          "Kondhwa",
+          "Undri",
+          "Wanowrie",
+          "Yerawada",
+          "Vishrantwadi",
+          "Pimple Saudagar",
+          "Pimpri",
+          "Chinchwad",
+          "Bhosari",
+          "Nigdi",
+          "Chakan",
+          "Talegaon"
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": "Questions from Pune businesses",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Do you have an office in Pune?",
+          "a": "No. We’re based in Kolkata and work with Pune businesses remotely: video calls, WhatsApp and a shared dashboard."
+        },
+        {
+          "q": "When should education businesses start advertising?",
+          "a": "Before results and admissions, usually from April and May, with a second push in June and July when new students arrive in the city."
+        },
+        {
+          "q": "Do you work with manufacturers in Pimpri-Chinchwad?",
+          "a": "Yes. For B2B we focus on Google search, a clear website with product details, and fast follow-up on enquiries, which matters more than social media for most suppliers."
+        },
+        {
+          "q": "Should we use Marathi in our marketing?",
+          "a": "For local, family-focused businesses, often yes. For IT-park audiences, English usually works best. We test when it isn’t obvious."
+        },
+        {
+          "q": "How do you handle Ganeshotsav?",
+          "a": "We plan content and ads well ahead, because the city slows down for ten days and attention shifts. For some businesses it’s the best time to be visible; for others it’s better to pause."
+        }
+      ]
+    },
+    {
+      "heading": "We also work in",
+      "level": 2,
+      "eyebrow": "Other cities",
+      "paragraphs": [],
+      "lists": [
+        [
+          {
+            "text": "Kolkata",
+            "href": "/digital-marketing-agency-kolkata"
+          },
+          {
+            "text": "Bengaluru",
+            "href": "/digital-marketing-agency-bangalore"
+          },
+          {
+            "text": "Delhi NCR",
+            "href": "/digital-marketing-agency-delhi"
+          },
+          {
+            "text": "Mumbai",
+            "href": "/locations/mumbai"
+          },
+          {
+            "text": "Hyderabad",
+            "href": "/locations/hyderabad"
+          },
+          {
+            "text": "Chennai",
+            "href": "/locations/chennai"
+          }
+        ]
+      ],
+      "cards": [],
+      "ctas": []
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "All locations",
+          "eyebrow": "Other cities",
+          "href": "/locations"
+        },
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you have an office in Pune?",
+      "a": "No. We’re based in Kolkata and work with Pune businesses remotely: video calls, WhatsApp and a shared dashboard."
+    },
+    {
+      "q": "When should education businesses start advertising?",
+      "a": "Before results and admissions, usually from April and May, with a second push in June and July when new students arrive in the city."
+    },
+    {
+      "q": "Do you work with manufacturers in Pimpri-Chinchwad?",
+      "a": "Yes. For B2B we focus on Google search, a clear website with product details, and fast follow-up on enquiries, which matters more than social media for most suppliers."
+    },
+    {
+      "q": "Should we use Marathi in our marketing?",
+      "a": "For local, family-focused businesses, often yes. For IT-park audiences, English usually works best. We test when it isn’t obvious."
+    },
+    {
+      "q": "How do you handle Ganeshotsav?",
+      "a": "We plan content and ads well ahead, because the city slows down for ten days and attention shifts. For some businesses it’s the best time to be visible; for others it’s better to pause."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/locations",
+    "/services",
+    "/locations/pune/google-ads",
+    "/locations/pune/seo",
+    "/locations/pune/social-media-marketing",
+    "/locations/pune/website-development",
+    "/locations/pune/ai-automation",
+    "/digital-marketing-agency-kolkata",
+    "/digital-marketing-agency-bangalore",
+    "/digital-marketing-agency-delhi",
+    "/locations/mumbai",
+    "/locations/hyderabad",
+    "/locations/chennai",
+    "/about",
+    "/#verdexo-results"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/locations__pune.html"
+}

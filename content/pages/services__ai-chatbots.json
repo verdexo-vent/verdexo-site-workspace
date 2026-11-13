@@ -1,0 +1,463 @@
+{
+  "url": "https://verdexoventures.com/services/ai-chatbots",
+  "path": "/services/ai-chatbots",
+  "slug": "services__ai-chatbots",
+  "type": "Service pages",
+  "template": "static-vx",
+  "title": "AI Chatbots for Business Websites | Verdexo",
+  "metaDescription": "AI chatbots that answer questions, capture leads and book appointments on your website day and night, then hand off to your team.",
+  "canonical": "https://verdexoventures.com/services/ai-chatbots",
+  "ogImage": "https://verdexoventures.com/media/brand/og-image.jpg",
+  "ogTitle": "AI Chatbots for Business Websites | Verdexo",
+  "ogDescription": "AI chatbots that answer questions, capture leads and book appointments on your website day and night, then hand off to your team.",
+  "robots": "index, follow, max-image-preview:large",
+  "jsonLd": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Service",
+          "@id": "https://verdexoventures.com/services/ai-chatbots#service",
+          "name": "AI chatbots",
+          "description": "AI chatbots that answer questions, capture leads and book appointments on your website day and night, then hand off to your team.",
+          "url": "https://verdexoventures.com/services/ai-chatbots",
+          "serviceType": "AI chatbots",
+          "category": "AI automation",
+          "provider": {
+            "@id": "https://verdexoventures.com/#organization"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://verdexoventures.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Services",
+              "item": "https://verdexoventures.com/services"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "AI chatbots",
+              "item": "https://verdexoventures.com/services/ai-chatbots"
+            }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will it give wrong answers?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We train it only on your information and set clear limits. When it isn’t sure, it hands the conversation to your team instead of guessing."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it book appointments?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, it can connect to your booking calendar."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where do the leads go?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "To your email, WhatsApp or CRM, whichever suits you."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can it work on WhatsApp too?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. We can use the same knowledge for WhatsApp automation."
+              }
+            }
+          ]
+        },
+        {
+          "@type": [
+            "Organization",
+            "ProfessionalService"
+          ],
+          "@id": "https://verdexoventures.com/#organization",
+          "name": "Verdexo Ventures",
+          "alternateName": "Verdexo",
+          "url": "https://verdexoventures.com/",
+          "logo": "https://verdexoventures.com/media/brand/icon-round.png",
+          "image": "https://verdexoventures.com/media/brand/og-image.jpg",
+          "email": "verdexoworks1@gmail.com",
+          "telephone": "+91 98300 92595",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7, Grant Lane, Bow Barracks, Esplanade",
+            "addressLocality": "Kolkata",
+            "addressRegion": "West Bengal",
+            "postalCode": "700012",
+            "addressCountry": "IN"
+          },
+          "hasMap": "https://www.google.com/maps/search/?api=1&query=Verdexo+Ventures+7+Grant+Ln+Bow+Barracks+Kolkata+700012",
+          "priceRange": "₹₹",
+          "sameAs": [
+            "https://www.instagram.com/verdexomedia/",
+            "https://share.google/WbLYNF1B6xNtk5aRm",
+            "https://www.google.com/search?kgmid=/g/11m7643bx6"
+          ],
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "India"
+            },
+            {
+              "@type": "Country",
+              "name": "Australia"
+            }
+          ],
+          "knowsLanguage": [
+            "English",
+            "Hindi",
+            "Bengali",
+            "Tamil",
+            "Telugu",
+            "Kannada",
+            "Malayalam",
+            "Marathi",
+            "Gujarati",
+            "Punjabi",
+            "Odia",
+            "Assamese",
+            "Urdu"
+          ]
+        }
+      ]
+    }
+  ],
+  "breadcrumbs": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "AI chatbots"
+    }
+  ],
+  "onPageNav": null,
+  "sections": [
+    {
+      "heading": "Answer every visitor, even when you’re closed.",
+      "level": 1,
+      "eyebrow": "AI automation",
+      "id": "hero",
+      "paragraphs": [
+        "We set up AI chatbots that answer common questions, collect enquiry details and book appointments on your website, day and night."
+      ],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Book a discovery call",
+          "href": "/contact"
+        },
+        {
+          "label": "Chat on WhatsApp",
+          "href": "https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20and%20would%20like%20to%20know%20more."
+        }
+      ]
+    },
+    {
+      "heading": "Visitors don’t wait until you’re free.",
+      "level": 2,
+      "eyebrow": "AI chatbots",
+      "paragraphs": [
+        "Someone lands on your site at 11pm with a question. If there’s no quick answer, they close the tab and probably don’t come back.",
+        "An AI chatbot trained on your services, pricing and FAQs can answer straight away, take their details and book a slot. Anything it can’t handle is passed to you with the full conversation.",
+        "AI chatbots and WhatsApp automation in your city: Kolkata · Bengaluru · Delhi NCR · Mumbai · Hyderabad · Pune · Chennai."
+      ],
+      "lists": [],
+      "cards": [
+        {
+          "title": "At a glance",
+          "titleTag": "h3",
+          "text": "",
+          "items": [
+            "Trained on your own information",
+            "Lead capture and booking",
+            "Hand-off to your team",
+            "Works on your website and more"
+          ]
+        }
+      ],
+      "ctas": [],
+      "inlineLinks": [
+        {
+          "text": "Kolkata",
+          "href": "/ai-automation-agency-kolkata"
+        },
+        {
+          "text": "Bengaluru",
+          "href": "/ai-automation-agency-bangalore"
+        },
+        {
+          "text": "Delhi NCR",
+          "href": "/ai-automation-agency-delhi"
+        },
+        {
+          "text": "Mumbai",
+          "href": "/locations/mumbai/ai-automation"
+        },
+        {
+          "text": "Hyderabad",
+          "href": "/locations/hyderabad/ai-automation"
+        },
+        {
+          "text": "Pune",
+          "href": "/locations/pune/ai-automation"
+        },
+        {
+          "text": "Chennai",
+          "href": "/locations/chennai/ai-automation"
+        }
+      ]
+    },
+    {
+      "heading": "What you get",
+      "level": 2,
+      "eyebrow": "What's included",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Knowledge setup",
+          "titleTag": "h3",
+          "number": "01",
+          "text": "We train the chatbot on your services, FAQs and policies."
+        },
+        {
+          "title": "Conversation design",
+          "titleTag": "h3",
+          "number": "02",
+          "text": "Friendly flows that answer questions and guide people to the next step."
+        },
+        {
+          "title": "Lead capture",
+          "titleTag": "h3",
+          "number": "03",
+          "text": "Names, numbers and details collected and sent to you or your CRM."
+        },
+        {
+          "title": "Booking",
+          "titleTag": "h3",
+          "number": "04",
+          "text": "Appointments booked straight into your calendar."
+        },
+        {
+          "title": "Human hand-off",
+          "titleTag": "h3",
+          "number": "05",
+          "text": "Tricky questions passed to your team with the full chat history."
+        },
+        {
+          "title": "Monitoring",
+          "titleTag": "h3",
+          "number": "06",
+          "text": "We review conversations and improve the answers over time."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "From first call to results",
+      "level": 2,
+      "eyebrow": "How it works",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "Discovery",
+          "titleTag": "h3",
+          "eyebrow": "1",
+          "text": "We learn the questions you get most and what a good lead looks like."
+        },
+        {
+          "title": "Build",
+          "titleTag": "h3",
+          "eyebrow": "2",
+          "text": "We set up and train the chatbot on your information."
+        },
+        {
+          "title": "Test",
+          "titleTag": "h3",
+          "eyebrow": "3",
+          "text": "We test it with real questions before it goes live."
+        },
+        {
+          "title": "Improve",
+          "titleTag": "h3",
+          "eyebrow": "4",
+          "text": "We review conversations and keep improving the answers."
+        }
+      ],
+      "ctas": []
+    },
+    {
+      "heading": "Questions people ask",
+      "level": 2,
+      "eyebrow": "FAQ",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [],
+      "faqs": [
+        {
+          "q": "Will it give wrong answers?",
+          "a": "We train it only on your information and set clear limits. When it isn’t sure, it hands the conversation to your team instead of guessing."
+        },
+        {
+          "q": "Can it book appointments?",
+          "a": "Yes, it can connect to your booking calendar."
+        },
+        {
+          "q": "Where do the leads go?",
+          "a": "To your email, WhatsApp or CRM, whichever suits you."
+        },
+        {
+          "q": "Can it work on WhatsApp too?",
+          "a": "Yes. We can use the same knowledge for WhatsApp automation."
+        }
+      ]
+    },
+    {
+      "heading": null,
+      "level": null,
+      "paragraphs": [],
+      "lists": [],
+      "cards": [],
+      "ctas": [
+        {
+          "label": "Meet the team",
+          "eyebrow": "Who does the work",
+          "href": "/about"
+        },
+        {
+          "label": "See real campaign results",
+          "eyebrow": "Proof first?",
+          "href": "/#verdexo-results"
+        },
+        {
+          "label": "More ai automation services",
+          "eyebrow": "Keep exploring",
+          "href": "/services#automation"
+        }
+      ]
+    },
+    {
+      "heading": "Works well with",
+      "level": 2,
+      "eyebrow": "Related services",
+      "paragraphs": [],
+      "lists": [],
+      "cards": [
+        {
+          "title": "AI customer support",
+          "titleTag": "h3",
+          "link": "/services/ai-customer-support",
+          "linkLabel": "Explore service",
+          "text": "An AI receptionist that handles routine questions so your team can focus.",
+          "items": [
+            "AI receptionist for calls and chats",
+            "Answers routine questions 24/7"
+          ]
+        },
+        {
+          "title": "WhatsApp automation",
+          "titleTag": "h3",
+          "link": "/services/whatsapp-automation",
+          "linkLabel": "Explore service",
+          "text": "Instant replies, reminders and follow-ups on the app your customers use.",
+          "items": [
+            "Instant auto replies",
+            "Lead qualification flows"
+          ]
+        },
+        {
+          "title": "CRM automation",
+          "titleTag": "h3",
+          "link": "/services/crm-automation",
+          "linkLabel": "Explore service",
+          "text": "Leads captured, assigned and followed up automatically, so none go cold.",
+          "items": [
+            "Lead capture from every source",
+            "Automatic assignment"
+          ]
+        }
+      ],
+      "ctas": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Will it give wrong answers?",
+      "a": "We train it only on your information and set clear limits. When it isn’t sure, it hands the conversation to your team instead of guessing."
+    },
+    {
+      "q": "Can it book appointments?",
+      "a": "Yes, it can connect to your booking calendar."
+    },
+    {
+      "q": "Where do the leads go?",
+      "a": "To your email, WhatsApp or CRM, whichever suits you."
+    },
+    {
+      "q": "Can it work on WhatsApp too?",
+      "a": "Yes. We can use the same knowledge for WhatsApp automation."
+    }
+  ],
+  "stats": [],
+  "internalLinks": [
+    "/contact",
+    "/",
+    "/services",
+    "/ai-automation-agency-kolkata",
+    "/ai-automation-agency-bangalore",
+    "/ai-automation-agency-delhi",
+    "/locations/mumbai/ai-automation",
+    "/locations/hyderabad/ai-automation",
+    "/locations/pune/ai-automation",
+    "/locations/chennai/ai-automation",
+    "/services/crm-automation",
+    "/services/ai-customer-support",
+    "/about",
+    "/#verdexo-results",
+    "/services#automation",
+    "/services/whatsapp-automation"
+  ],
+  "images": [],
+  "videos": [],
+  "source": "raw/rendered/services__ai-chatbots.html"
+}
