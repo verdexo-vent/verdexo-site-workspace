@@ -12,7 +12,7 @@ Nothing has been deployed. The live site at verdexoventures.com is unchanged.
 
 | Repo | What it holds |
 |---|---|
-| **This repo** (`verdexo-vent/verdexo-site-workspace`, private) | The new site builds, the content brief, plans, media sources, QA tools, Claude's memory notes and the kree8 skill |
+| **This repo** (`verdexo-vent/verdexo-site-workspace`, public) | The new site builds, the content brief, plans, media sources, QA tools, Claude's memory notes and the kree8 skill |
 | `verdexo-vent/verdexolandingpage` (also at `Taranveersingh04/verdexolandingpage`) | The live paid-traffic landing page at `/landing-page`, plus `lead.php`, `/leads/` and `lp-chat.php`. **Must keep working unchanged** |
 | `verdexo-vent/verdexo-website` | Older site attempt, abandoned. Reference only |
 
