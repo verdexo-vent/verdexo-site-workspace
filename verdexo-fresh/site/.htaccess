@@ -1,0 +1,30 @@
+Options -MultiViews
+DirectorySlash Off
+RewriteEngine On
+
+# old URLs (301)
+Redirect 301 /locations/kolkata /digital-marketing-agency-kolkata
+Redirect 301 /locations/bengaluru /digital-marketing-agency-bangalore
+Redirect 301 /locations/delhi-ncr /digital-marketing-agency-delhi
+Redirect 301 /locations/kolkata/seo /seo-company-kolkata
+Redirect 301 /locations/kolkata/google-ads /google-ads-agency-kolkata
+Redirect 301 /locations/kolkata/ai-automation /ai-automation-agency-kolkata
+Redirect 301 /locations/kolkata/social-media-marketing /social-media-marketing-agency-kolkata
+Redirect 301 /locations/kolkata/website-development /website-development-company-kolkata
+Redirect 301 /locations/bengaluru/seo /seo-company-bangalore
+Redirect 301 /locations/bengaluru/google-ads /google-ads-agency-bangalore
+Redirect 301 /locations/bengaluru/ai-automation /ai-automation-agency-bangalore
+Redirect 301 /locations/bengaluru/social-media-marketing /social-media-marketing-agency-bangalore
+Redirect 301 /locations/bengaluru/website-development /website-development-company-bangalore
+Redirect 301 /locations/delhi-ncr/seo /seo-company-delhi
+Redirect 301 /locations/delhi-ncr/google-ads /google-ads-agency-delhi
+Redirect 301 /locations/delhi-ncr/ai-automation /ai-automation-agency-delhi
+Redirect 301 /locations/delhi-ncr/social-media-marketing /social-media-marketing-agency-delhi
+Redirect 301 /locations/delhi-ncr/website-development /website-development-company-delhi
+
+# serve /path from /path/index.html without a trailing slash
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteCond %{REQUEST_FILENAME}/index.html -f
+RewriteRule ^(.+?)/?$ $1/index.html [L]
+
+ErrorDocument 404 /404.html

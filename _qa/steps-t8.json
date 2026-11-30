@@ -1,0 +1,1 @@
+[{"wait":1000},{"js":"document.querySelector(\".trio\").scrollIntoView()"},{"wait":1500},{"js":"[...document.querySelectorAll(\".trio img\")].map(i=>[i.currentSrc,i.naturalWidth,i.complete,getComputedStyle(i).height,getComputedStyle(i.parentNode).height])","as":"t"}]

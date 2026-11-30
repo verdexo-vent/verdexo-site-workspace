@@ -1,0 +1,1 @@
+[{"wait":2500},{"js":"(()=>{const s=document.querySelector(\".c-hero .step\");const r=s.getBoundingClientRect();const cs=getComputedStyle(s);return {top:r.top,h:r.height,op:getComputedStyle(s).opacity,disp:cs.display,col:cs.color}})()","as":"p"}]

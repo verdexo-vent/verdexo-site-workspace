@@ -1,0 +1,1 @@
+[{"wait":900},{"js":"JSON.stringify({ow:document.documentElement.scrollWidth-innerWidth,empty:[...document.querySelectorAll(\"h1,h2,h3\")].filter(e=>!e.textContent.trim()).length})"}]

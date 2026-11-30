@@ -1,0 +1,1 @@
+[{"wait":1500},{"js":"({hidden:[...document.querySelectorAll(\"[data-reveal],[data-stagger]>*,.fcard,.chip,.hero-copy>*\")].filter(e=>+getComputedStyle(e).opacity<0.99).length, vid:!!document.querySelector(\"[data-hero-video]\").getAttribute(\"src\"), marquee:document.querySelector(\"[data-marquee]\").className})","as":"r"}]

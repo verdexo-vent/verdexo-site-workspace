@@ -1,10 +1,14 @@
 // Headless Chrome over CDP for page checks. Usage: STEPS_FILE=steps.json node drive.mjs URL OUTDIR [W H PORT]
 import { spawn } from "node:child_process";
+import { tmpdir } from "node:os";
+import { join, dirname, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+const HERE = dirname(fileURLToPath(import.meta.url));
 import { writeFileSync, mkdirSync, readFileSync } from "node:fs";
-const CH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const CH = process.env.CHROME || (process.platform === "win32" ? "C:/Program Files/Google/Chrome/Application/chrome.exe" : process.platform === "darwin" ? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" : "google-chrome");
 const [url, outDir, w = "1440", h = "900", port = "9333"] = process.argv.slice(2);
 mkdirSync(outDir, { recursive: true });
-const proc = spawn(CH, ["--headless=new", "--use-angle=metal", "--ignore-gpu-blocklist", "--enable-gpu", "--hide-scrollbars", "--mute-audio", `--window-size=${w},${h}`, `--remote-debugging-port=${port}`, `--user-data-dir=/private/tmp/claude-501/cdp-${port}`, "--autoplay-policy=no-user-gesture-required", "about:blank"], { stdio: "ignore" });
+const proc = spawn(CH, ["--headless=new", ...(process.platform === "darwin" ? ["--use-angle=metal"] : []), "--ignore-gpu-blocklist", "--enable-gpu", "--hide-scrollbars", "--mute-audio", `--window-size=${w},${h}`, `--remote-debugging-port=${port}`, `--user-data-dir=${join(tmpdir(), "cdp-" + port)}`, "--autoplay-policy=no-user-gesture-required", "about:blank"], { stdio: "ignore" });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let ws;
 for (let i = 0; i < 60; i++) { try { const l = await (await fetch(`http://127.0.0.1:${port}/json`)).json(); const p = l.find((x) => x.type === "page"); if (p) { ws = new WebSocket(p.webSocketDebuggerUrl); break; } } catch {} await sleep(250); }
@@ -25,11 +29,14 @@ await send("Page.enable"); await send("Runtime.enable"); await send("Network.ena
 const mobile = +w <= 820;
 await send("Emulation.setDeviceMetricsOverride", { width: +w, height: +h, deviceScaleFactor: 1, mobile });
 if (mobile) { await send("Emulation.setUserAgentOverride", { userAgent: "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1" }); await send("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 }); }
+// REDUCE=1 emulates prefers-reduced-motion; NOJS=1 turns JavaScript off for the page
+if (process.env.REDUCE) await send("Emulation.setEmulatedMedia", { features: [{ name: "prefers-reduced-motion", value: "reduce" }] });
+if (process.env.NOJS) await send("Emulation.setScriptExecutionDisabled", { value: true });
 await send("Page.navigate", { url }); await sleep(+process.env.LOAD || 6000);
 const steps = JSON.parse(readFileSync(process.env.STEPS_FILE, "utf8"));
 const out = {};
 for (const s of steps) {
-  if (s.file) out[s.as] = await ev(readFileSync(s.file, "utf8"));
+  if (s.file) out[s.as] = await ev(readFileSync(resolve(HERE, s.file), "utf8"));
   if (s.js) out[s.as ?? "r" + Object.keys(out).length] = await ev(s.js);
   if (s.wait) await sleep(s.wait);
   if (s.shot) await shot(s.shot);

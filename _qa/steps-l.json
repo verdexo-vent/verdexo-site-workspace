@@ -1,0 +1,1 @@
+[{"wait":2000},{"js":"document.documentElement.style.scrollBehavior='auto';scrollTo(0,document.querySelector('.s7').offsetTop-100)"},{"wait":1000},{"shot":"l0"},{"js":"JSON.stringify([...document.querySelectorAll('.settle')].map(e=>getComputedStyle(e).transform))"}]

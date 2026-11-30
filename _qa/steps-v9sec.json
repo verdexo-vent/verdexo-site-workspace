@@ -1,0 +1,12 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto'"},{"wait":2500},
+{"js":"scrollTo(0,document.getElementById('s3').offsetTop-60)"},{"wait":1300},{"shot":"s3"},
+{"js":"scrollTo(0,document.getElementById('s4').offsetTop-40)"},{"wait":1300},{"shot":"s4a"},
+{"js":"scrollTo(0,document.getElementById('s4').offsetTop+560)"},{"wait":1300},{"shot":"s4b"},
+{"js":"scrollTo(0,document.getElementById('results').offsetTop-40)"},{"wait":1500},{"shot":"s5"},
+{"js":"scrollTo(0,document.getElementById('process').offsetTop-40)"},{"wait":1300},{"shot":"s6a"},
+{"js":"scrollTo(0,document.querySelector('.ways').getBoundingClientRect().top+scrollY-120)"},{"wait":1300},{"shot":"s6b"},
+{"js":"scrollTo(0,document.querySelector('.s7').getBoundingClientRect().top+scrollY-40)"},{"wait":1500},{"shot":"s7"},
+{"js":"scrollTo(0,document.getElementById('faq').offsetTop-40)"},{"wait":1300},{"shot":"faq"},
+{"js":"scrollTo(0,document.getElementById('contact').offsetTop-20)"},{"wait":1500},{"shot":"s8a"},
+{"js":"scrollTo(0,document.body.scrollHeight)"},{"wait":1300},{"shot":"s8b"},
+{"js":"({sw:document.documentElement.scrollWidth,on:document.querySelectorAll('.node.on').length+'/'+document.querySelectorAll('.node').length})","as":"st"}]

@@ -1,0 +1,4 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto'"},{"wait":3500},{"shot":"hero"},
+{"js":"document.querySelector('[data-layer=\"3\"]').dispatchEvent(new Event('mouseenter'))"},{"wait":900},{"shot":"hero-hot"},
+{"js":"document.querySelector('[data-layer=\"3\"]').dispatchEvent(new Event('mouseleave'));scrollTo(0,document.getElementById('s3').offsetTop-70)"},{"wait":1500},{"shot":"s3"},
+{"js":"scrollTo(0,document.getElementById('process').offsetTop-40)"},{"wait":1400},{"shot":"s6"}]

@@ -1,0 +1,1 @@
+[{"file":"form-test-v8.js","as":"f"},{"js":"(async()=>{const rows=[...document.querySelectorAll(\"[data-row]\")];rows[3].click();await new Promise(r=>setTimeout(r,700));return {cur:rows.map(r=>r.getAttribute(\"aria-current\")).indexOf(\"true\"),img:document.querySelector(\"[data-r-img]\").getAttribute(\"src\"),dock:document.querySelectorAll(\".dock\").length}})()","as":"rows"}]

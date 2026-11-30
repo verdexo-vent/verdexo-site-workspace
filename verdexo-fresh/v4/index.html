@@ -10,13 +10,14 @@
 <meta property="og:title" content="Verdexo Ventures | Ads, reels and AI that bring you enquiries">
 <meta property="og:description" content="Google and Meta ads, short-form video and AI receptionists, planned as one. Kolkata, working with businesses in India and Australia.">
 <meta property="og:image" content="https://verdexoventures.com/og-image.jpg">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f3f6fa">
 <link rel="icon" href="/media/brand/icon-round.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/vendor/lenis.css">
-<link rel="stylesheet" href="/v4/v4.css?v=2">
-<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="/v4/v4.css?v=6">
+<script>document.documentElement.classList.add("js");if(new URLSearchParams(location.search).get("hero")==="loop")document.documentElement.classList.add("hero-loop")</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Verdexo Ventures Private Limited","alternateName":"Verdexo","url":"https://verdexoventures.com/","telephone":"+919830092595","email":"verdexoworks1@gmail.com","priceRange":"₹₹",
 "address":{"@type":"PostalAddress","streetAddress":"7, Grant Ln, Esplanade, Bow Barracks","addressLocality":"Kolkata","addressRegion":"West Bengal","postalCode":"700012","addressCountry":"IN"},
@@ -73,14 +74,14 @@
   <nav class="nav" aria-label="Main">
     <a class="brand" href="/" aria-label="Verdexo, home"><img src="/media/brand/logo-dark.png" alt="Verdexo Ventures" width="126" height="22"><img class="logo-alt" src="/media/brand/logo-light.png" alt="" width="126" height="22"></a>
     <div class="links">
-      <a href="#results">Results</a><a href="#services">Services</a><a href="#work">Work</a><a href="#process">How it works</a><a href="#faq">FAQ</a>
+      <a href="#results">Results</a><a href="#services">Services</a><a href="#reels">Work</a><a href="#process">How it works</a><a href="#faq">FAQ</a>
     </div>
     <a class="nav-call" href="tel:+919830092595" data-call="header"><svg><use href="#i-phone"/></svg>+91 98300 92595</a>
     <button class="btn btn-blue btn-sm" type="button" data-plan="header">Free growth plan</button>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i></button>
   </nav>
   <div class="menu" id="menu" hidden>
-    <a href="#results">Results</a><a href="#services">Services</a><a href="#work">Work</a><a href="#process">How it works</a><a href="#faq">FAQ</a>
+    <a href="#results">Results</a><a href="#services">Services</a><a href="#reels">Work</a><a href="#process">How it works</a><a href="#faq">FAQ</a>
     <div class="menu-contact">
       <a class="btn btn-white" href="tel:+919830092595" data-call="menu"><svg class="bi"><use href="#i-phone"/></svg>Call us</a>
       <a class="btn btn-white" href="https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20%28menu%29%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener" data-wa="menu"><svg class="bi"><use href="#l-wa"/></svg>WhatsApp</a>
@@ -101,7 +102,38 @@
     </div>
     <p class="assure in" style="--d:.2s">Free, no obligation. We reply within one working day, and your ad budget goes straight to Google and Meta.</p>
   </div>
-  <div class="plats-wrap in" style="--d:.25s">
+  <div class="stage in" id="reels" style="--d:.25s" data-stage>
+    <p class="hand hand-hero">drag to spin <svg class="hand-arr" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C42 4 22 10 12 30"/><path d="M4 24l8 8 8-7"/></svg></p>
+    <div class="arc-stage" data-arc-stage>
+      <div class="arc" data-arc></div>
+      <div class="arc-floor" aria-hidden="true"></div>
+    </div>
+    <!-- To add a reel: put name.mp4 and name.jpg in /media/reels/ and add a line here. -->
+    <script type="application/json" id="reel-list">[
+      {"file": "billboard", "label": "AI avatar explainer"},
+      {"file": "prachi", "label": "Personal brand"},
+      {"file": "same", "label": "AI avatar ad"},
+      {"file": "immunitywize", "label": "Brand story"},
+      {"file": "get-found", "label": "AI avatar ad"},
+      {"file": "verdexo", "label": "Our own reel"}
+    ]</script>
+    
+    <div class="loop-stage" data-loop-stage hidden>
+      <ul class="flow flow-in" aria-label="Where enquiries come from">
+        <li style="--i:0"><span class="lt"><svg><use href="#l-google"/></svg></span>Google Ads</li>
+        <li style="--i:1"><span class="lt"><svg><use href="#l-meta"/></svg></span>Meta Ads</li>
+        <li style="--i:2"><span class="lt"><svg><use href="#l-ig"/></svg></span>Instagram</li>
+        <li style="--i:3"><span class="lt"><svg><use href="#l-yt"/></svg></span>YouTube</li>
+      </ul>
+      <div class="infinity" data-infinity data-twist="1"><img class="inf-fallback" src="/media/brand/icon-round.png" alt="" width="192" height="192"></div>
+      <ul class="flow flow-out" aria-label="What they turn into">
+        <li style="--i:0"><span class="lt"><svg><use href="#i-phone"/></svg></span>Calls</li>
+        <li style="--i:1"><span class="lt"><svg><use href="#l-wa"/></svg></span>WhatsApp chats</li>
+        <li style="--i:2"><span class="lt"><svg><use href="#i-cal"/></svg></span>Bookings</li>
+      </ul>
+    </div>
+  </div>
+  <div class="plats-wrap in" style="--d:.3s">
     <p>We run campaigns and automations on the platforms your customers already use</p>
     <ul class="plats">
       <li><svg><use href="#l-google"/></svg>Google Ads</li><li><svg><use href="#l-meta"/></svg>Meta Ads</li><li><svg><use href="#l-ig"/></svg>Instagram</li><li><svg><use href="#l-wa"/></svg>WhatsApp Business</li><li><svg><use href="#l-yt"/></svg>YouTube Shorts</li><li><svg><use href="#l-fb"/></svg>Facebook</li><li><svg><use href="#l-maps"/></svg>Google Maps</li><li><svg><use href="#l-gem"/></svg>Gemini &amp; ChatGPT search</li>
@@ -115,7 +147,7 @@
     <div class="res-head rv">
       <div>
         <p class="eyebrow eb-light"><i class="gi gi-xs gi-blue"><svg><use href="#i-chart"/></svg></i>Results</p>
-        <h2 class="h2">Real dashboards, <br><span class="tone">real enquiries</span></h2>
+        <h2 class="h2">Real dashboards, <br><span class="accent">real enquiries</span></h2>
       </div>
       <p class="res-intro">Screenshots straight from our clients' Google Ads and Meta Ads accounts. We hide the names, not the numbers.</p>
     </div>
@@ -130,7 +162,7 @@
       </figure>
       <div class="feature-copy">
         <p class="meta"><span class="lt"><svg><use href="#l-meta"/></svg></span>Meta Ads · local business, India · 13 Jul – 11 Aug 2026</p>
-        <p class="big"><span class="ringed">628<svg class="ring" viewBox="0 0 220 120" aria-hidden="true" preserveAspectRatio="none"><path d="M110 8c58 0 102 20 102 52s-46 54-104 52C50 110 8 90 8 58 8 30 46 10 98 9c40-1 76 8 96 24"/></svg></span><span class="big-l">WhatsApp chats in 30 days</span></p>
+        <p class="big"><span class="ringed">628<span class="hand hand-res">straight from<br>the dashboard <svg class="hand-arr" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C42 4 22 10 12 30"/><path d="M4 24l8 8 8-7"/></svg></span><svg class="ring" viewBox="0 0 220 120" aria-hidden="true" preserveAspectRatio="none"><path d="M110 8c58 0 102 20 102 52s-46 54-104 52C50 110 8 90 8 58 8 30 46 10 98 9c40-1 76 8 96 24"/></svg></span><span class="big-l">WhatsApp chats in 30 days</span></p>
         <p>Click-to-WhatsApp ads on Facebook and Instagram. Every chat was someone asking about the business, at ₹86.74 each. ₹54,472 spent in total.</p>
         <div class="feature-cta"><button class="btn btn-blue" type="button" data-plan="results_featured">Get a plan like this</button><span>Free, and we reply within one working day</span></div>
       </div>
@@ -158,6 +190,8 @@
   <p class="wrap res-note">Results vary by budget, market and offer. A conversion is any action the business chose to track, like a call, form or sign-up.</p>
 </section>
 
+<div class="chapter wrap rv"><span>What we do</span></div>
+
 <!-- ============ STORY: why enquiries get lost ============ -->
 <section class="sec story">
   <div class="letter rv">
@@ -175,8 +209,7 @@
 <section class="sec" id="services">
   <div class="wrap">
     <div class="head rv">
-      <p class="eyebrow"><i class="gi gi-xs gi-blue"><svg><use href="#i-grid"/></svg></i>What we do</p>
-      <h2 class="h2">Everything between the ad <br><span class="tone">and the booking</span></h2>
+      <h2 class="h2">Everything between the ad <br>and the <span class="accent">booking</span></h2>
       <p class="sub">Most businesses juggle an ads person, a video editor and a web developer. We do all of it as one team, so every part pushes toward more people getting in touch.</p>
     </div>
 
@@ -214,7 +247,7 @@
           <div class="sp-copy">
             <h3 class="h3">Content built on <br>what people ask you</h3>
             <p>We turn the questions your customers keep asking into hooks and scripts, then shoot or make AI avatar videos, edit and caption them. Nothing posts until you've signed off.</p>
-            <div class="sp-links"><a class="btn btn-blue btn-sm" href="/services/video-editing">Explore content <svg class="arr"><use href="#i-arrow"/></svg></a><a class="txt-link" href="#work">Watch our reels <svg><use href="#i-down"/></svg></a></div>
+            <div class="sp-links"><a class="btn btn-blue btn-sm" href="/services/video-editing">Explore content <svg class="arr"><use href="#i-arrow"/></svg></a><a class="txt-link" href="#reels">Watch our reels <svg><use href="#i-down"/></svg></a></div>
           </div>
           <div class="sp-art art-plan">
             <div class="ui plan-ui">
@@ -254,7 +287,7 @@
 <section class="sec bento-sec">
   <div class="wrap">
     <div class="head rv">
-      <h2 class="h2">The rest of your growth, <br><span class="tone">handled in one place</span></h2>
+      <h2 class="h2">The rest of your growth, <br><span class="accent">handled in one place</span></h2>
     </div>
     <div class="bento">
       <a class="card c-wide rv" href="/services/website-development">
@@ -334,28 +367,15 @@
 </section>
 
 <!-- ============ WORK: the reel wall ============ -->
+<div class="chapter wrap rv"><span>Our work</span></div>
 <section class="sec work" id="work">
   <div class="wrap">
     <div class="head rv">
-      <p class="eyebrow"><i class="gi gi-xs gi-orange"><svg><use href="#i-play"/></svg></i>Our work</p>
-      <h2 class="h2">Made to be watched, <br><span class="tone">built to be booked</span></h2>
-      <p class="sub">Reels, Shorts and AI avatar videos we've made for clients and for ourselves. Drag to spin.</p>
+      <h2 class="h2">Made to be watched, <br><span class="accent">built to be booked</span></h2>
+      <p class="sub">The reels spinning at the top of this page are ours: Reels, Shorts and AI avatar videos we've made for clients and for ourselves.</p>
     </div>
   </div>
-  <div class="arc-stage" data-arc-stage>
-    <div class="arc" data-arc></div>
-    <div class="arc-floor" aria-hidden="true"></div>
-  </div>
-  <!-- To add a reel: put name.mp4 and name.jpg in /media/reels/ and add a line here. -->
-  <script type="application/json" id="reel-list">[
-    {"file": "billboard", "label": "AI avatar explainer"},
-    {"file": "prachi", "label": "Personal brand"},
-    {"file": "same", "label": "AI avatar ad"},
-    {"file": "immunitywize", "label": "Brand story"},
-    {"file": "get-found", "label": "AI avatar ad"},
-    {"file": "verdexo", "label": "Our own reel"}
-  ]</script>
-  <div class="wrap work-foot rv">
+<div class="wrap work-foot rv">
     <button class="btn btn-blue" type="button" data-plan="work">Let's plan your next reel</button>
   </div>
 </section>
@@ -364,7 +384,7 @@
 <section class="sec who">
   <div class="wrap who-grid">
     <div class="who-copy rv">
-      <h2 class="h2">Built for businesses <br><span class="tone">that live on enquiries</span></h2>
+      <h2 class="h2">Built for businesses <br><span class="accent">that live on enquiries</span></h2>
       <p class="sub">Not sure you fit? Ask us. If we're not the right partner, we'll say so on the first call and point you somewhere better.</p>
       <button class="btn btn-blue" type="button" data-plan="who">Ask us if we're a fit</button>
     </div>
@@ -383,7 +403,7 @@
   <div class="wrap proc-grid">
     <div class="proc-copy">
       <p class="eyebrow"><i class="gi gi-xs gi-green"><svg><use href="#i-cal"/></svg></i>How it works</p>
-      <h2 class="h2">From first call <br><span class="tone">to more enquiries</span></h2>
+      <h2 class="h2">From first call <br>to <span class="accent">more enquiries</span></h2>
       <p class="sub">Four steps, in plain language, so you always know what happens next.</p>
       <button class="btn btn-blue" type="button" data-plan="process">Start with step one</button>
     </div>
@@ -398,14 +418,16 @@
 </section>
 
 <!-- ============ PLANS ============ -->
+<div class="chapter wrap rv"><span>Working with us</span></div>
 <section class="sec plans">
   <div class="wrap">
     <div class="head rv">
-      <h2 class="h2">One job, or <br><span class="tone">the whole thing every month</span></h2>
+      <h2 class="h2">One job, or <br><span class="accent">the whole thing every month</span></h2>
       <p class="sub">No fixed packages. We quote each job once we understand your business, and you know the number before anything starts.</p>
     </div>
     <div class="plan-grid">
       <article class="plan rv">
+        <p class="hand hand-plan">a good place to start <svg class="hand-arr" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C42 4 22 10 12 30"/><path d="M4 24l8 8 8-7"/></svg></p>
         <p class="plan-tag">Custom quote</p>
         <h3>Project</h3>
         <p class="plan-d">One job: a new website, a launch campaign, a batch of videos or a single automation.</p>
@@ -432,7 +454,7 @@
 <section class="sec team">
   <div class="wrap team-grid">
     <div class="team-copy rv">
-      <h2 class="h2">A small team, <br><span class="tone">no hand-offs</span></h2>
+      <h2 class="h2">A small team, <br><span class="accent">no hand-offs</span></h2>
       <div class="note">
         <p>Likes and views are nice to see, but they don't pay your bills. Calls, WhatsApp chats and bookings do.</p>
         <p>So we measure our work by the enquiries you receive. You talk to the people who plan and run your work, and if a campaign isn't working, you'll hear it from us first, with the fix.</p>
@@ -452,7 +474,7 @@
 <section class="sec faq" id="faq">
   <div class="wrap faq-wrap">
     <div class="head rv">
-      <h2 class="h2">Got questions? <br><span class="tone">Here are straight answers</span></h2>
+      <h2 class="h2">Got questions? <br><span class="accent">Here are straight answers</span></h2>
       <p class="sub">Anything else? <a class="ul" href="https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20%28faq%29%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener" data-wa="faq">Ask us on WhatsApp</a>.</p>
     </div>
     <div class="qs rv">
@@ -471,6 +493,7 @@
 <section class="final" id="contact">
   <div class="final-sky">
     <div class="final-copy rv">
+      <div class="final-loop" data-loop-slot aria-hidden="true"></div>
       <h2 class="h2">Let's get you more <br>calls and bookings</h2>
       <p>Tell us what you need in two quick steps. We'll look at how customers find and contact you today, and send you a plan. No hard sell.</p>
       <ol class="final-steps" aria-label="What happens next">
@@ -481,6 +504,7 @@
       <p class="final-alt">Prefer to talk? Call <a href="tel:+919830092595" data-call="final">+91 98300 92595</a> or <a href="https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20%28final%20section%29%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener" data-wa="final">WhatsApp us</a></p>
     </div>
     <div class="form-slot" data-form-home>
+      <p class="hand hand-form">it's free, and takes a minute <svg class="hand-arr" viewBox="0 0 60 40" aria-hidden="true"><path d="M56 6C42 4 22 10 12 30"/><path d="M4 24l8 8 8-7"/></svg></p>
       <div class="plan-form" id="plan-form-home">
         <div class="pf" data-pf>
           <div class="pf-head"><h3>Get your free growth plan</h3><span class="pf-step" data-pf-stepno>Step 1 of 2</span></div>
@@ -531,7 +555,7 @@
         <a class="glass-row" data-wa="footer" href="https://wa.me/919830092595?text=Hi%20Verdexo%2C%20I%20found%20you%20on%20your%20website%20%28footer%29%20and%20would%20like%20to%20know%20more." target="_blank" rel="noopener"><span class="lt lt-row"><svg><use href="#l-wa"/></svg></span>Message us on WhatsApp</a>
       </div>
       <nav class="foot-col" aria-label="Services"><b>Services</b><a href="/services/performance-marketing">Google &amp; Meta ads</a><a href="/services/video-editing">Reels &amp; video</a><a href="/services/ai-customer-support">AI receptionist</a><a href="/services/whatsapp-automation">WhatsApp automation</a><a href="/services/website-development">Websites</a><a href="/services/seo">SEO &amp; AI search</a></nav>
-      <nav class="foot-col" aria-label="Company"><b>Company</b><a href="/about">About</a><a href="#results">Results</a><a href="#work">Work</a><a href="/locations">Locations</a><a href="/contact/">Contact</a><a href="/privacy">Privacy policy</a></nav>
+      <nav class="foot-col" aria-label="Company"><b>Company</b><a href="/about">About</a><a href="#results">Results</a><a href="#reels">Work</a><a href="/locations">Locations</a><a href="/contact/">Contact</a><a href="/privacy">Privacy policy</a></nav>
       <div class="foot-col"><b>Visit or call</b><address>7, Grant Ln, Esplanade, <br>Bow Barracks, Kolkata 700012</address><a href="tel:+919830092595">+91 98300 92595</a><a href="mailto:verdexoworks1@gmail.com">verdexoworks1@gmail.com</a><a href="https://www.instagram.com/verdexomedia/" target="_blank" rel="noopener">Instagram @verdexomedia</a></div>
     </div>
     <div class="wrap foot-base"><span>© 2026 Verdexo Ventures Private Limited</span><span>Kolkata · India and Australia</span></div>
@@ -553,6 +577,6 @@
 </dialog>
 
 <script src="/vendor/lenis.min.js" defer></script>
-<script src="/v4/v4.js?v=1" defer></script>
+<script src="/v4/v4.js?v=5" defer></script>
 </body>
 </html>

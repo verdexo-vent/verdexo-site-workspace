@@ -1,0 +1,1 @@
+[{"wait":1500},{"js":"document.querySelectorAll('[data-in]').forEach(e=>e.classList.add('in'));document.documentElement.classList.remove('fx')"},{"wait":600},{"full":"full"}]

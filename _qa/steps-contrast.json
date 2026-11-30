@@ -1,0 +1,1 @@
+[{"js":"document.querySelectorAll(\".rv\").forEach(e=>e.classList.add(\"seen\"))"},{"wait":900},{"file":"contrast.js","as":"c"}]

@@ -1,0 +1,1 @@
+[{"wait":3000},{"shot":"hero"},{"js":"document.documentElement.style.scrollBehavior=\"auto\";document.querySelectorAll(\"[data-in]\").forEach(e=>e.classList.add(\"in\"));document.querySelectorAll(\"img[loading=lazy]\").forEach(i=>i.loading=\"eager\")"},{"wait":2500},{"js":"document.documentElement.scrollHeight","as":"h"},{"full":"full"}]

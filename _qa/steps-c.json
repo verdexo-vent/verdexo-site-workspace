@@ -1,1 +1,1 @@
-[{"file":"/Users/taranveersinghbagga/Library/Application Support/Claude/scratch-workspaces/29c6a832-6963-4744-a8f6-48f793f755d2/e56e9d0e-65ec-45b2-b0c9-3ce6f94c071c/scratch-2026-10-19-cea4aa/_qa/audit.js","as":"a"},{"shot":"top"},{"js":"document.querySelector('.final').scrollIntoView({block:'start'})"},{"wait":800},{"shot":"final"}]
+[{"file":"audit.js","as":"a"},{"shot":"top"},{"js":"document.querySelector('.final').scrollIntoView({block:'start'})"},{"wait":800},{"shot":"final"}]

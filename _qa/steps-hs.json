@@ -1,0 +1,7 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto'"},{"wait":3000},{"shot":"f0"},
+{"js":"scrollTo(0,160)"},{"wait":500},{"shot":"f1"},
+{"js":"scrollTo(0,320)"},{"wait":500},{"shot":"f2"},
+{"js":"scrollTo(0,480)"},{"wait":500},{"shot":"f3"},
+{"js":"scrollTo(0,640)"},{"wait":500},{"shot":"f4"},
+{"js":"scrollTo(0,800)"},{"wait":500},{"shot":"f5"},
+{"js":"scrollTo(0,1000)"},{"wait":500},{"shot":"f6"}]

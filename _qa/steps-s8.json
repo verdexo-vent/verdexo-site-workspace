@@ -1,0 +1,1 @@
+[{"wait":3000},{"shot":"hero"},{"js":"document.documentElement.style.scrollBehavior=\"auto\";scrollTo(0,document.getElementById(\"work\").offsetTop-60)"},{"wait":1500},{"shot":"work"},{"js":"scrollTo(0,document.querySelector(\".founders\").offsetTop-120)"},{"wait":1500},{"shot":"team"}]

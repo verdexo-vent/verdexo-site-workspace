@@ -14,6 +14,25 @@ if (!still && window.Lenis) new Lenis({ lerp: 0.09, wheelMultiplier: 0.9, autoRa
 
 let arcVisible = false, scrollShift = 0;
 
+// ---------- Hero switch: reel wall (default) or the 3D loop at ?hero=loop ----------
+// three.js only loads for the loop: in the hero for ?hero=loop, otherwise once the final section is near.
+const loopHost = $("[data-infinity]");
+const loadLoop = () => import("/hero3d.js?v=16").catch(() => loopHost?.classList.add("no-3d"));
+if (loopHost) {
+  if (root.classList.contains("hero-loop")) {
+    $("[data-loop-stage]").hidden = false;
+    const band = $("#work .head"), wall = $("[data-arc-stage]");
+    if (band && wall) band.after(wall);
+    loadLoop();
+  } else {
+    const slot = $("[data-loop-slot]");
+    if (slot) {
+      slot.append(loopHost);
+      new IntersectionObserver(([e], o) => { if (e.isIntersecting) { o.disconnect(); loadLoop(); } }, { rootMargin: "600px 0px" }).observe(slot);
+    }
+  }
+}
+
 // ---------- Tracking: the page announces moments, Google Tag Manager decides what to send ----------
 const announce = (data) => { (window.dataLayer = window.dataLayer || []).push(data); if (!LIVE) console.debug("[dataLayer]", data); };
 $$("[data-wa]").forEach((a) => a.addEventListener("click", () => announce({ event: "whatsapp_click", where: a.dataset.wa })));

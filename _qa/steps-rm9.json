@@ -1,0 +1,1 @@
+[{"wait":1200},{"js":"({hidden:[...document.querySelectorAll(\"[data-in],.tale li,.settle,.hero-copy>*\")].filter(e=>+getComputedStyle(e).opacity<0.99).length, fx:document.documentElement.className, thread:getComputedStyle(document.querySelector(\".thread\")).display, u:getComputedStyle(document.querySelector(\".stage\")).getPropertyValue(\"--u\")})","as":"r"},{"full":"full"}]

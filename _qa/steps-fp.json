@@ -1,0 +1,1 @@
+[{"wait":1500},{"js":"performance.getEntriesByType(\"paint\").map(e=>e.name+\"=\"+Math.round(e.startTime))","as":"p"}]

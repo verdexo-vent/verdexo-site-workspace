@@ -1,0 +1,1 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto';document.querySelectorAll('img[loading=lazy]').forEach(i=>i.loading='eager')"},{"wait":3500},{"js":"document.documentElement.scrollHeight","as":"h"},{"js":"[...document.querySelectorAll('.station,.final,.hero')].map(s=>s.id+':'+Math.round(s.getBoundingClientRect().top+scrollY))","as":"tops"}]

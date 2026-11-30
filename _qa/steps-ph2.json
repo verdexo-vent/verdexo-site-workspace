@@ -1,0 +1,2 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto'"},{"wait":3000},{"shot":"hero"},
+{"js":"scrollTo(0,document.getElementById('work').offsetTop-40)"},{"wait":2500},{"shot":"arc"}]

@@ -1,0 +1,1 @@
+[{"wait":4500},{"js":"scrollTo(0,420)"},{"wait":800},{"shot":"t0"},{"js":"window.dispatchEvent(new PointerEvent('pointermove',{clientX:100,clientY:80}))"},{"wait":800},{"shot":"t1"},{"js":"JSON.stringify(getComputedStyle(document.querySelector('[data-stack]')).transform)"}]

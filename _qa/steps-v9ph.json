@@ -1,0 +1,7 @@
+[{"js":"document.documentElement.style.scrollBehavior='auto'"},{"wait":2800},{"shot":"hero"},
+{"js":"scrollTo(0,document.getElementById('work').offsetTop+120)"},{"wait":1500},{"shot":"s2"},
+{"js":"scrollTo(0,document.getElementById('s3').offsetTop-40)"},{"wait":1300},{"shot":"s3"},
+{"js":"scrollTo(0,document.getElementById('s4').offsetTop+300)"},{"wait":1300},{"shot":"s4"},
+{"js":"scrollTo(0,document.getElementById('results').offsetTop+120)"},{"wait":1500},{"shot":"s5"},
+{"js":"scrollTo(0,document.querySelector('.s7').getBoundingClientRect().top+scrollY+40)"},{"wait":1500},{"shot":"s7"},
+{"js":"scrollTo(0,document.getElementById('contact').offsetTop+60)"},{"wait":1500},{"shot":"s8"}]

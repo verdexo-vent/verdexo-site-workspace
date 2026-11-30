@@ -1,0 +1,1 @@
+[{"wait":3500},{"shot":"hero"},{"js":"({fan:getComputedStyle(document.querySelector(\".f2\")).transform, op:getComputedStyle(document.querySelector(\".f2\")).opacity, stageH:document.querySelector(\".stage\").offsetHeight, vid:document.querySelector(\"[data-hero-video]\").className, vsrc:document.querySelector(\"[data-hero-video]\").src})","as":"st"}]
